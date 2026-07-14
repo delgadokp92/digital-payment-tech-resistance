@@ -1,0 +1,10 @@
+﻿Theme,Sentences (n),Papers (primary),Papers (any coverage),BERTopic IDs,Top representative terms,Primary paper IDs
+Adoption resistance,190,29,43,"0, 2, 5, 6, 7, 11 (+5 more)","mobile, mobile payment, payment, mobile payments, payments, use mobile","P01, P04, P05, P06, P09, P10, P11, P13, P14, P15, P16, P17, P18, P21, P22, P23, P25, P26, P27, P31, P35, P36, P38, P40, P43, P44, P48, P52, P55"
+IRT framework / barrier typology,79,7,32,"1, 10, 12, 20, 23, 29","wallet, wallets, mobile, inhibitors, adoption mobile, adoption","P02, P03, P08, P33, P46, P50, P54"
+"Trust, privacy, security",31,3,11,"4, 22","trust, perceived, privacy, initial trust, initial, security","P30, P34, P37"
+Technology anxiety & acceptance,31,3,11,"9, 14","recognition, face recognition, face, facial, facial recognition, recognition payment","P20, P39, P53"
+Financial inclusion & equity,60,5,21,"3, 17, 21, 24, 26","financial, fintech, services, inclusion, digital, financial services","P07, P19, P29, P49, P51"
+Demographic / age barriers,27,2,9,"18, 27","low, women, technology, technology adoption, income, fostering","P32, P42"
+Pandemic context,9,0,7,28,"covid, digital payments, digital, covid 19, 19, payments",
+Sentiment & NLP methods,16,2,4,8,"social media, qris, media, indonesian, topic, positive","P47, P56"
+MCDM & expert-based methods,11,1,4,16,"ism, micmac, expert, analysis, promethee, power",P12

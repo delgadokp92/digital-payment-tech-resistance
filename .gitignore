@@ -1,0 +1,20 @@
+# Local environment
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Claude Code project config
+.claude/
+CLAUDE.md
+
+# Excluded from public dataset repo (manuscript under review / not part of dataset)
+manuscript/
+for_submission/
+
+# Unrelated personal files
+pubs/
+
+# Copyrighted full-text PDFs — not redistributed; see results/table1_final.csv for DOIs
+corpus/pdfs/

@@ -1,0 +1,1063 @@
+﻿{
+	"network": {
+		"items": [
+			{
+				"id": 1,
+				"label": "adoption",
+				"x": -0.2198,
+				"y": 0.6649,
+				"cluster": 5,
+				"weights": {
+					"Links": 7.0000,
+					"Total link strength": 7.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2023.0000
+				}
+			},
+			{
+				"id": 10,
+				"label": "barriers",
+				"x": -0.1450,
+				"y": 0.9559,
+				"cluster": 5,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2023.0000
+				}
+			},
+			{
+				"id": 18,
+				"label": "china",
+				"x": -0.8393,
+				"y": 0.2706,
+				"cluster": 1,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 5.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2022.0000
+				}
+			},
+			{
+				"id": 22,
+				"label": "consumer behavior",
+				"x": -0.3977,
+				"y": 0.4736,
+				"cluster": 1,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 9.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2023.0000
+				}
+			},
+			{
+				"id": 32,
+				"label": "costs",
+				"x": 0.0643,
+				"y": -0.5377,
+				"cluster": 3,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 6.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2024.5000
+				}
+			},
+			{
+				"id": 35,
+				"label": "credit cards",
+				"x": 0.8044,
+				"y": -0.3496,
+				"cluster": 2,
+				"weights": {
+					"Links": 7.0000,
+					"Total link strength": 7.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2014.5000
+				}
+			},
+			{
+				"id": 49,
+				"label": "digital payment adoption",
+				"x": -0.3550,
+				"y": -0.9081,
+				"cluster": 3,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2025.0000
+				}
+			},
+			{
+				"id": 53,
+				"label": "digital payments",
+				"x": -0.4090,
+				"y": -0.8200,
+				"cluster": 3,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2025.3333
+				}
+			},
+			{
+				"id": 54,
+				"label": "digitalization",
+				"x": 0.9368,
+				"y": -0.2679,
+				"cluster": 2,
+				"weights": {
+					"Links": 7.0000,
+					"Total link strength": 8.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2024.0000
+				}
+			},
+			{
+				"id": 65,
+				"label": "face recognition",
+				"x": 0.6080,
+				"y": 0.5831,
+				"cluster": 4,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 5.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2021.0000
+				}
+			},
+			{
+				"id": 72,
+				"label": "finance",
+				"x": -0.2779,
+				"y": -0.7696,
+				"cluster": 3,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 4.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2025.0000
+				}
+			},
+			{
+				"id": 73,
+				"label": "financial inclusion",
+				"x": 0.6057,
+				"y": -0.4057,
+				"cluster": 2,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 9.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2024.6667
+				}
+			},
+			{
+				"id": 74,
+				"label": "financial services",
+				"x": -0.2582,
+				"y": -0.3234,
+				"cluster": 3,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 5.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2023.0000
+				}
+			},
+			{
+				"id": 76,
+				"label": "fintech",
+				"x": 0.3685,
+				"y": 0.1139,
+				"cluster": 2,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 6.0000,
+					"Occurrences": 4.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2024.2500
+				}
+			},
+			{
+				"id": 92,
+				"label": "information system success model",
+				"x": -1.1054,
+				"y": -0.1431,
+				"cluster": 1,
+				"weights": {
+					"Links": 1.0000,
+					"Total link strength": 2.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2019.0000
+				}
+			},
+			{
+				"id": 94,
+				"label": "inhibitors",
+				"x": 0.2603,
+				"y": -0.3393,
+				"cluster": 6,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 6.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2015.6667
+				}
+			},
+			{
+				"id": 98,
+				"label": "innovation resistance theory",
+				"x": -0.3337,
+				"y": 0.1435,
+				"cluster": 1,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 11.0000,
+					"Occurrences": 5.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2022.2000
+				}
+			},
+			{
+				"id": 99,
+				"label": "innovation resistance theory (irt)",
+				"x": 0.0362,
+				"y": 0.6893,
+				"cluster": 5,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 9.0000,
+					"Occurrences": 4.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2023.0000
+				}
+			},
+			{
+				"id": 105,
+				"label": "intention to use",
+				"x": 0.3957,
+				"y": 0.5287,
+				"cluster": 4,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 7.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2022.3333
+				}
+			},
+			{
+				"id": 110,
+				"label": "irt",
+				"x": -0.0869,
+				"y": 0.6027,
+				"cluster": 5,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 5.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2025.0000
+				}
+			},
+			{
+				"id": 112,
+				"label": "italy",
+				"x": -0.6686,
+				"y": 0.2711,
+				"cluster": 1,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 6.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2023.0000
+				}
+			},
+			{
+				"id": 115,
+				"label": "m-payment",
+				"x": -0.1751,
+				"y": 0.8716,
+				"cluster": 5,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2025.0000
+				}
+			},
+			{
+				"id": 118,
+				"label": "mcdm",
+				"x": 0.4322,
+				"y": -0.4974,
+				"cluster": 6,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 5.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2024.0000
+				}
+			},
+			{
+				"id": 125,
+				"label": "mobile payment",
+				"x": -0.7917,
+				"y": -0.1009,
+				"cluster": 1,
+				"weights": {
+					"Links": 12.0000,
+					"Total link strength": 15.0000,
+					"Occurrences": 9.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2022.0000
+				}
+			},
+			{
+				"id": 129,
+				"label": "mobile payments",
+				"x": -0.2607,
+				"y": 0.4032,
+				"cluster": 1,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 10.0000,
+					"Occurrences": 4.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2022.2500
+				}
+			},
+			{
+				"id": 130,
+				"label": "mobile wallet",
+				"x": 0.8899,
+				"y": -0.4507,
+				"cluster": 2,
+				"weights": {
+					"Links": 7.0000,
+					"Total link strength": 7.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2024.0000
+				}
+			},
+			{
+				"id": 131,
+				"label": "mobile wallets",
+				"x": 0.0306,
+				"y": -0.2011,
+				"cluster": 6,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2019.5000
+				}
+			},
+			{
+				"id": 149,
+				"label": "privacy",
+				"x": 0.6238,
+				"y": -0.0825,
+				"cluster": 4,
+				"weights": {
+					"Links": 13.0000,
+					"Total link strength": 14.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2023.0000
+				}
+			},
+			{
+				"id": 157,
+				"label": "resistance",
+				"x": 0.1641,
+				"y": 0.2012,
+				"cluster": 4,
+				"weights": {
+					"Links": 15.0000,
+					"Total link strength": 18.0000,
+					"Occurrences": 5.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2022.0000
+				}
+			},
+			{
+				"id": 167,
+				"label": "security",
+				"x": 0.8801,
+				"y": -0.1664,
+				"cluster": 2,
+				"weights": {
+					"Links": 7.0000,
+					"Total link strength": 7.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2024.5000
+				}
+			},
+			{
+				"id": 179,
+				"label": "social influence",
+				"x": -0.7578,
+				"y": -0.7124,
+				"cluster": 3,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 3.0000,
+					"Occurrences": 3.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2024.6667
+				}
+			},
+			{
+				"id": 190,
+				"label": "technological innovation",
+				"x": 0.6145,
+				"y": 0.4487,
+				"cluster": 4,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 7.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2022.5000
+				}
+			},
+			{
+				"id": 191,
+				"label": "technology acceptance model",
+				"x": -0.8673,
+				"y": -0.6510,
+				"cluster": 3,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 2.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2023.0000
+				}
+			},
+			{
+				"id": 208,
+				"label": "urban areas",
+				"x": 0.8386,
+				"y": 0.0198,
+				"cluster": 2,
+				"weights": {
+					"Links": 9.0000,
+					"Total link strength": 9.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2024.0000
+				}
+			},
+			{
+				"id": 212,
+				"label": "use intention",
+				"x": -0.6046,
+				"y": 0.4851,
+				"cluster": 1,
+				"weights": {
+					"Links": 6.0000,
+					"Total link strength": 6.0000,
+					"Occurrences": 2.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2021.0000
+				}
+			}
+		],
+		"links": [
+			{
+				"source_id": 1,
+				"target_id": 10,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 74,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 110,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 115,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 125,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 1,
+				"target_id": 157,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 10,
+				"target_id": 115,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 98,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 112,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 125,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 18,
+				"target_id": 212,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 98,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 99,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 105,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 112,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 125,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 129,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 157,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 22,
+				"target_id": 212,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 74,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 94,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 118,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 149,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 32,
+				"target_id": 157,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 54,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 73,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 94,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 130,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 149,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 167,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 35,
+				"target_id": 208,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 53,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 72,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 73,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 53,
+				"target_id": 179,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 73,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 76,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 130,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 149,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 167,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 208,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 105,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 149,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 157,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 65,
+				"target_id": 190,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 72,
+				"target_id": 74,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 73,
+				"target_id": 76,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 73,
+				"target_id": 130,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 73,
+				"target_id": 149,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 73,
+				"target_id": 167,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 73,
+				"target_id": 208,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 74,
+				"target_id": 125,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 74,
+				"target_id": 157,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 76,
+				"target_id": 98,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 76,
+				"target_id": 110,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 76,
+				"target_id": 129,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 76,
+				"target_id": 167,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 92,
+				"target_id": 125,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 94,
+				"target_id": 118,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 94,
+				"target_id": 131,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 94,
+				"target_id": 149,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 94,
+				"target_id": 157,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 98,
+				"target_id": 110,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 98,
+				"target_id": 112,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 98,
+				"target_id": 125,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 98,
+				"target_id": 129,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 98,
+				"target_id": 131,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 99,
+				"target_id": 129,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 99,
+				"target_id": 157,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 99,
+				"target_id": 190,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 99,
+				"target_id": 208,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 99,
+				"target_id": 212,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 105,
+				"target_id": 125,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 105,
+				"target_id": 149,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 105,
+				"target_id": 157,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 105,
+				"target_id": 190,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 110,
+				"target_id": 115,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 110,
+				"target_id": 129,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 112,
+				"target_id": 125,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 112,
+				"target_id": 129,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 118,
+				"target_id": 130,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 118,
+				"target_id": 149,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 118,
+				"target_id": 157,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 125,
+				"target_id": 157,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 125,
+				"target_id": 179,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 125,
+				"target_id": 191,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 125,
+				"target_id": 212,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 129,
+				"target_id": 157,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 129,
+				"target_id": 212,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 130,
+				"target_id": 149,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 130,
+				"target_id": 167,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 130,
+				"target_id": 208,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 149,
+				"target_id": 157,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 149,
+				"target_id": 167,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 149,
+				"target_id": 190,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 149,
+				"target_id": 208,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 157,
+				"target_id": 190,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 157,
+				"target_id": 208,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 157,
+				"target_id": 212,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 167,
+				"target_id": 208,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 179,
+				"target_id": 191,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 190,
+				"target_id": 208,
+				"strength": 1.0000
+			}
+		]
+	}
+}

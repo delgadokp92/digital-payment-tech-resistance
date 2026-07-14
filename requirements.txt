@@ -1,0 +1,11 @@
+pandas
+openpyxl
+
+transformers
+torch
+
+sentence-transformers
+bertopic
+umap-learn
+hdbscan
+scikit-learn

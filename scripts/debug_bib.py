@@ -1,0 +1,15 @@
+import re, sys
+sys.stdout.reconfigure(encoding='utf-8')
+txt = open('corpus/raw/mainsearch_ieee_part1.bib', encoding='utf-8', errors='replace').read()
+entries = re.split(r'(?=@\w+\{)', txt)
+print(f'Entries split: {len(entries)}')
+e = entries[1] if len(entries) > 1 else entries[0]
+print('--- first 300 chars ---')
+print(e[:300])
+print()
+title_pat = re.compile(r'title\s*=\s*\{(.+?)\}', re.S | re.I)
+kw_pat    = re.compile(r'keywords\s*=\s*\{(.+?)\}', re.S | re.I)
+title_m = title_pat.search(e)
+kw_m    = kw_pat.search(e)
+print('Title:', title_m.group(1)[:80] if title_m else 'NONE')
+print('KW:   ', kw_m.group(1)[:80] if kw_m else 'NONE')
