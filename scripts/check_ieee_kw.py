@@ -2,7 +2,7 @@ import sys, re
 from pathlib import Path
 sys.stdout.reconfigure(encoding='utf-8')
 
-BASE = Path(r"D:\Research & Publications\review_DigPay-techResistance\corpus\raw")
+BASE = Path((Path(__file__).resolve().parent.parent / "corpus" / "raw"))
 bibs = list(BASE.glob("mainsearch_ieee_part*.bib"))
 print(f"IEEE bib files: {[b.name for b in bibs]}\n")
 

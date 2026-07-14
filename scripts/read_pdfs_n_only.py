@@ -3,7 +3,7 @@ import fitz, re, sys
 from pathlib import Path
 sys.stdout.reconfigure(encoding='utf-8')
 
-PDF_DIR = Path(r"D:\Research & Publications\review_DigPay-techResistance\corpus\pdfs")
+PDF_DIR = Path((Path(__file__).resolve().parent.parent / "corpus" / "pdfs"))
 
 TARGETS = {
     'P25': "P25_2024_Barrier-breakers' influence on full-adoption of digital payment methods.pdf",

@@ -9,8 +9,8 @@ from difflib import SequenceMatcher
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-PDF_DIR = Path(r"D:\Research & Publications\review_DigPay-techResistance\corpus\pdfs")
-XLSX    = Path(r"D:\Research & Publications\review_DigPay-techResistance\corpus\eligibility_review.xlsx")
+PDF_DIR = Path((Path(__file__).resolve().parent.parent / "corpus" / "pdfs"))
+XLSX    = Path((Path(__file__).resolve().parent.parent / "corpus" / "eligibility_review.xlsx"))
 
 df = pd.read_excel(XLSX, sheet_name='Data Extraction')
 

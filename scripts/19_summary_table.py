@@ -7,7 +7,7 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-BASE = Path(r"D:\Research & Publications\review_DigPay-techResistance")
+BASE = Path(Path(__file__).resolve().parent.parent)
 XLSX = BASE / 'corpus' / 'eligibility_review.xlsx'
 DOC_CSV   = BASE / 'results' / 'bertopic_doc_topics.csv'
 PAPER_CSV = BASE / 'results' / 'bertopic_paper_topics.csv'

@@ -27,7 +27,7 @@ from hdbscan import HDBSCAN
 from sklearn.feature_extraction.text import CountVectorizer
 
 # ── Paths ──────────────────────────────────────────────────────────────────────
-BASE = Path(r"D:\Research & Publications\review_DigPay-techResistance")
+BASE = Path(Path(__file__).resolve().parent.parent)
 XLSX = BASE / 'corpus' / 'eligibility_review.xlsx'
 OUT  = BASE / 'results'
 OUT.mkdir(exist_ok=True)

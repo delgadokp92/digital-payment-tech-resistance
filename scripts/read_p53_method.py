@@ -3,7 +3,7 @@ import sys, fitz, re
 from pathlib import Path
 sys.stdout.reconfigure(encoding='utf-8')
 
-p = Path(r"D:\Research & Publications\review_DigPay-techResistance\corpus\pdfs\2021_The use of facial recognition for online business with the perspective of customer adoption.pdf")
+p = Path((Path(__file__).resolve().parent.parent / "corpus" / "pdfs" / "2021_The use of facial recognition for online business with the perspective of customer adoption.pdf"))
 doc = fitz.open(str(p))
 for i in [2, 3]:
     text = doc[i].get_text()

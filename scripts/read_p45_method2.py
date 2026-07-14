@@ -1,7 +1,7 @@
 import fitz, sys, re
 from pathlib import Path
 sys.stdout.reconfigure(encoding='utf-8')
-PDF_DIR = Path(r"D:\Research & Publications\review_DigPay-techResistance\corpus\pdfs")
+PDF_DIR = Path((Path(__file__).resolve().parent.parent / "corpus" / "pdfs"))
 p45 = list(PDF_DIR.glob("P45_*.pdf"))[0]
 doc = fitz.open(str(p45))
 # Methodology usually page 9-14 in a 36-page paper

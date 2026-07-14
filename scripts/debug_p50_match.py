@@ -3,7 +3,7 @@ import sys, re, pandas as pd
 from pathlib import Path
 sys.stdout.reconfigure(encoding='utf-8')
 
-BASE = Path(r"D:\Research & Publications\review_DigPay-techResistance")
+BASE = Path(Path(__file__).resolve().parent.parent)
 XLSX = BASE / 'corpus' / 'eligibility_review.xlsx'
 RAW  = BASE / 'corpus' / 'raw'
 

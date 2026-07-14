@@ -13,7 +13,7 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-BASE = Path(r"D:\Research & Publications\review_DigPay-techResistance")
+BASE = Path(Path(__file__).resolve().parent.parent)
 
 # ── Pre-written REF_X citation strings ──────────────────────────────────────
 REF_STRINGS = {

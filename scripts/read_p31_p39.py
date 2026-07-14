@@ -1,7 +1,7 @@
 import fitz, re, sys
 from pathlib import Path
 sys.stdout.reconfigure(encoding='utf-8')
-PDF_DIR = Path(r"D:\Research & Publications\review_DigPay-techResistance\corpus\pdfs")
+PDF_DIR = Path((Path(__file__).resolve().parent.parent / "corpus" / "pdfs"))
 
 for pid in ['P31', 'P39', 'P47', 'P48']:
     matches = list(PDF_DIR.glob(f"{pid}_*.pdf"))

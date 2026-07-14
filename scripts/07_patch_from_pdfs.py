@@ -4,7 +4,7 @@ Second patch — fills remaining [CHECK] fields using values extracted from PDFs
 from openpyxl import load_workbook
 from pathlib import Path
 
-XLSX = Path(r"D:\Research & Publications\review_DigPay-techResistance\corpus\eligibility_review.xlsx")
+XLSX = Path((Path(__file__).resolve().parent.parent / "corpus" / "eligibility_review.xlsx"))
 wb   = load_workbook(XLSX)
 ws   = wb['Data Extraction']
 

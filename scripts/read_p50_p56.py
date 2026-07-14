@@ -7,7 +7,7 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-BASE = Path(r"D:\Research & Publications\review_DigPay-techResistance\corpus\pdfs")
+BASE = Path((Path(__file__).resolve().parent.parent / "corpus" / "pdfs"))
 
 PAPERS = {
     'P50': BASE / '2024_Assessing Inhibitors to Digital Payment Adoption- A Multicriteria Decision-Making Approach.pdf',

@@ -16,7 +16,7 @@ from docx import Document
 from docx.shared import Pt
 from docx.enum.text import WD_LINE_SPACING
 
-BASE = Path(r"D:\Research & Publications\review_DigPay-techResistance")
+BASE = Path(Path(__file__).resolve().parent.parent)
 MANUSCRIPT   = BASE / "manuscript/manuscript_full.txt"
 TABLE1_CSV   = BASE / "results/table1_final.csv"
 TABLE2_CSV   = BASE / "results/table2_themes.csv"

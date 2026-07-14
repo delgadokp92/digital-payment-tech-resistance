@@ -14,7 +14,7 @@ import shutil
 import subprocess
 from pathlib import Path
 
-BASE = Path(r"D:\Research & Publications\review_DigPay-techResistance")
+BASE = Path(Path(__file__).resolve().parent.parent)
 MANUSCRIPT   = BASE / "manuscript/manuscript_full.txt"
 HIGHLIGHTS   = BASE / "manuscript/highlights.txt"
 TITLE_PAGE   = BASE / "manuscript/title_page.txt"

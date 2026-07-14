@@ -23,7 +23,7 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-CSV = Path(r"D:\Research & Publications\review_DigPay-techResistance\results\bertopic_doc_topics.csv")
+CSV = Path((Path(__file__).resolve().parent.parent / "results" / "bertopic_doc_topics.csv"))
 df  = pd.read_csv(CSV)
 
 # ── Topic-to-theme map ────────────────────────────────────────────────────────

@@ -4,9 +4,10 @@ Open the output Excel file and fill in the 'eligible' and 'exclusion_reason' col
 """
 
 import pandas as pd
+from pathlib import Path
 
 df = pd.read_csv(
-    r"D:\Research & Publications\review_DigPay-techResistance\corpus\screen_pass.csv"
+    (Path(__file__).resolve().parent.parent / "corpus" / "screen_pass.csv")
 )
 
 # Keep only columns needed for manual review
@@ -22,7 +23,7 @@ df["exclusion_reason"] = ""  # fill if no: see codes below
 df["notes"] = ""
 
 writer = pd.ExcelWriter(
-    r"D:\Research & Publications\review_DigPay-techResistance\corpus\eligibility_review.xlsx",
+    (Path(__file__).resolve().parent.parent / "corpus" / "eligibility_review.xlsx"),
     engine="openpyxl"
 )
 df.to_excel(writer, sheet_name="Eligibility", index=False)

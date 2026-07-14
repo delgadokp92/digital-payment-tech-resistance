@@ -4,7 +4,7 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-PDFS = Path(r"D:\Research & Publications\review_DigPay-techResistance\corpus\pdfs")
+PDFS = Path((Path(__file__).resolve().parent.parent / "corpus" / "pdfs"))
 
 for pid, fname, pages in [
     ('P53', '2021_The use of facial recognition for online business with the perspective of customer adoption.pdf', range(3, 7)),

@@ -7,7 +7,7 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-PDF_DIR = Path(r"D:\Research & Publications\review_DigPay-techResistance\corpus\pdfs")
+PDF_DIR = Path((Path(__file__).resolve().parent.parent / "corpus" / "pdfs"))
 
 TARGETS = {
     'P06': 'P06_2021_Factors influencing the adoption postponement of mobile payment services in the hospitality sector during a pandemic.pdf',

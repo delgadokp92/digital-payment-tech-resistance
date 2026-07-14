@@ -6,7 +6,7 @@ and flags P47/P48 as possible E6 (Procedia conference papers).
 from openpyxl import load_workbook
 from pathlib import Path
 
-XLSX = Path(r"D:\Research & Publications\review_DigPay-techResistance\corpus\eligibility_review.xlsx")
+XLSX = Path((Path(__file__).resolve().parent.parent / "corpus" / "eligibility_review.xlsx"))
 wb   = load_workbook(XLSX)
 ws   = wb['Data Extraction']
 

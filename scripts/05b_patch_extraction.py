@@ -8,7 +8,7 @@ from openpyxl import load_workbook
 from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
-XLSX = Path(r"D:\Research & Publications\review_DigPay-techResistance\corpus\eligibility_review.xlsx")
+XLSX = Path((Path(__file__).resolve().parent.parent / "corpus" / "eligibility_review.xlsx"))
 
 # ── Known patches keyed by paper ID ──────────────────────────────────────────
 # Format: { 'PXX': { 'Column Name': 'value', ... }, ... }

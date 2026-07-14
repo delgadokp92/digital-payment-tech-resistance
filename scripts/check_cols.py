@@ -1,6 +1,7 @@
 import sys, pandas as pd
+from pathlib import Path
 sys.stdout.reconfigure(encoding='utf-8')
-df = pd.read_excel(r"D:\Research & Publications\review_DigPay-techResistance\corpus\eligibility_review.xlsx",
+df = pd.read_excel((Path(__file__).resolve().parent.parent / "corpus" / "eligibility_review.xlsx"),
                    sheet_name='Eligibility', nrows=5)
 print('Columns:', df.columns.tolist())
 print()

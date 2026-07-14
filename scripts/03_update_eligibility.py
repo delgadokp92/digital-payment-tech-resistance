@@ -4,8 +4,9 @@ errors in user-reviewed rows. Does NOT overwrite user decisions.
 """
 import pandas as pd
 from openpyxl import load_workbook
+from pathlib import Path
 
-XLSX = r"D:\Research & Publications\review_DigPay-techResistance\corpus\eligibility_review.xlsx"
+XLSX = (Path(__file__).resolve().parent.parent / "corpus" / "eligibility_review.xlsx")
 
 df = pd.read_excel(XLSX, sheet_name="Eligibility")
 df["eligible"]         = df["eligible"].astype(object)

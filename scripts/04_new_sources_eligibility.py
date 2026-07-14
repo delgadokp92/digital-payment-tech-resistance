@@ -9,7 +9,7 @@ from openpyxl import load_workbook
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-BASE = Path(r"D:\Research & Publications\review_DigPay-techResistance")
+BASE = Path(Path(__file__).resolve().parent.parent)
 RAW  = BASE / "corpus" / "raw"
 XLSX = BASE / "corpus" / "eligibility_review.xlsx"
 

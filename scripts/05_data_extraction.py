@@ -12,7 +12,7 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-XLSX = Path(r"D:\Research & Publications\review_DigPay-techResistance\corpus\eligibility_review.xlsx")
+XLSX = Path((Path(__file__).resolve().parent.parent / "corpus" / "eligibility_review.xlsx"))
 
 df = pd.read_excel(XLSX, sheet_name='Eligibility')
 yes = df[df['eligible'].astype(str).str.lower() == 'yes'].reset_index(drop=True)

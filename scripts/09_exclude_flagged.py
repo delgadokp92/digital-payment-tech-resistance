@@ -7,7 +7,7 @@ P47 → E6 (Procedia Computer Science conference proceeding)
 from openpyxl import load_workbook
 from pathlib import Path
 
-XLSX = Path(r"D:\Research & Publications\review_DigPay-techResistance\corpus\eligibility_review.xlsx")
+XLSX = Path((Path(__file__).resolve().parent.parent / "corpus" / "eligibility_review.xlsx"))
 wb   = load_workbook(XLSX)
 ws_e = wb['Eligibility']
 ws_x = wb['Data Extraction']

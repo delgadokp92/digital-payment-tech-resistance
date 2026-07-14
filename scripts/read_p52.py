@@ -2,7 +2,7 @@ import sys, fitz, re
 from pathlib import Path
 sys.stdout.reconfigure(encoding='utf-8')
 
-p = Path(r"D:\Research & Publications\review_DigPay-techResistance\corpus\pdfs\P52_2005_Inhibitors and facilitators for mobile payment adoption in Australia- a preliminary study.pdf")
+p = Path((Path(__file__).resolve().parent.parent / "corpus" / "pdfs" / "P52_2005_Inhibitors and facilitators for mobile payment adoption in Australia- a preliminary study.pdf"))
 doc = fitz.open(str(p))
 print(f'Total pages: {len(doc)}\n')
 for i in range(len(doc)):

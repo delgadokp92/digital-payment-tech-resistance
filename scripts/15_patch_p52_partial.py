@@ -9,7 +9,7 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-XLSX = Path(r"D:\Research & Publications\review_DigPay-techResistance\corpus\eligibility_review.xlsx")
+XLSX = Path((Path(__file__).resolve().parent.parent / "corpus" / "eligibility_review.xlsx"))
 wb   = load_workbook(XLSX)
 ws   = wb['Data Extraction']
 xh   = {c.value: c.column for c in ws[1]}

@@ -5,10 +5,11 @@ Combines Scopus CSV + EBSCO BibTeX, scores relevance, outputs pass/fail CSVs.
 
 import pandas as pd
 import re
+from pathlib import Path
 
 # ── 1. Load Scopus ────────────────────────────────────────────────────────────
 scopus = pd.read_csv(
-    r"D:\Research & Publications\review_DigPay-techResistance\corpus\raw\mainsearch_scopus.csv"
+    (Path(__file__).resolve().parent.parent / "corpus" / "raw" / "mainsearch_scopus.csv")
 )
 
 scopus = scopus.rename(columns={
@@ -119,11 +120,11 @@ df_pass = df[df["score"] > 0].sort_values("score", ascending=False)
 df_fail = df[df["score"] == 0]
 
 df_pass.to_csv(
-    r"D:\Research & Publications\review_DigPay-techResistance\corpus\screen_pass.csv",
+    (Path(__file__).resolve().parent.parent / "corpus" / "screen_pass.csv"),
     index=False
 )
 df_fail.to_csv(
-    r"D:\Research & Publications\review_DigPay-techResistance\corpus\screen_fail.csv",
+    (Path(__file__).resolve().parent.parent / "corpus" / "screen_fail.csv"),
     index=False
 )
 
