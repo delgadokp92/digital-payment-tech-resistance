@@ -55,7 +55,10 @@ def short_authors(s):
 
 
 def ft_decisions():
-    ft = pd.read_excel(FT, sheet_name='All 55 (extraction)')
+    """AI full-text decisions + extraction (all batch files), overridden by author decisions on flagged rows."""
+    ft = pd.concat([pd.read_csv(f) for f in sorted((BASE / 'corpus' / 'search2_fulltext_batches').glob('batch*.csv'))],
+                   ignore_index=True)
+    assert ft.rid.is_unique, 'record assessed in more than one full-text batch'
     flagged = pd.read_excel(FT, sheet_name='Flagged - decide').set_index('rid')
     ft['decision'], ft['code'], ft['note'] = ft.ft_eligible, ft.ft_code.fillna(''), ft.flag.fillna('')
     for i, r in ft.iterrows():
@@ -100,6 +103,13 @@ def main():
         hdr.append('Search 2 status')
     col = {h: i + 1 for i, h in enumerate(hdr)}
 
+    # P IDs already given to Search 2 papers are kept (downstream outputs use them); new papers get the next IDs
+    prior_ids = {}
+    if 'Eligibility Search2' in wb.sheetnames:
+        for rid, pid in wb['Eligibility Search2'].iter_rows(min_row=2, max_col=2, values_only=True):
+            if isinstance(pid, str) and re.fullmatch(r'P\d+', pid) and int(pid[1:]) >= 57:
+                prior_ids[rid] = pid
+
     # drop previously appended rows (P57+) so reruns rebuild them
     for i in range(ws.max_row, 1, -1):
         pid = ws.cell(i, 1).value
@@ -117,13 +127,17 @@ def main():
             s = status_by_pid.get(pid, 'excluded (E5) — conference paper; not retrieved by Search 2 (journal articles only)')
         ws.cell(i, col['Search 2 status'], s)
 
-    new = fd[(fd.final == 'yes') & fd.search1_id.isna() & (fd.ft_decision == 'yes')].sort_values('rid')
+    new = fd[(fd.final == 'yes') & fd.search1_id.isna() & (fd.ft_decision == 'yes')].copy()
+    new['pid_num'] = new.rid.map(lambda r: int(prior_ids[r][1:]) if r in prior_ids else None)
+    next_id = max([56] + [int(p[1:]) for p in prior_ids.values()]) + 1
+    for i in new.index[new.pid_num.isna()].sort_values(key=lambda ix: new.loc[ix, 'rid']):
+        new.at[i, 'pid_num'], next_id = next_id, next_id + 1
+    new = new.sort_values('pid_num')
     meta = inc.set_index('rid')
-    next_id = 57
     id_map = {}
     for r in new.itertuples():
         f, m = ft.loc[r.rid], meta.loc[r.rid]
-        pid = f'P{next_id}'
+        pid = f'P{int(r.pid_num)}'
         id_map[r.rid] = pid
         row = {'ID': pid, 'Title': m.title, 'Authors': short_authors(m.authors), 'Year': int(m.year),
                'Journal': m.source, 'DOI': m.doi if isinstance(m.doi, str) else '',
@@ -133,7 +147,6 @@ def main():
         for k, v in EXTRACT_COLS.items():
             row[v] = '' if pd.isna(f[k]) else f[k]
         ws.append([row.get(h, '') for h in hdr])
-        next_id += 1
 
     # ── Eligibility Search2 sheet ──
     fd['P_ID'] = fd.search1_id.fillna(fd.rid.map(id_map))
@@ -168,7 +181,9 @@ def main():
     text = prisma.read_text(encoding='utf-8').split('\nPRISMA 2020 — Search 2 (full-text stage)')[0].rstrip('\n')
     prisma.write_text(text + '\n' + '\n'.join(lines) + '\n', encoding='utf-8')
     print('\n'.join(lines))
-    print(f'Data Extraction: appended {len(new)} rows (P57–P{next_id - 1}); backup at {backup.name}')
+    added = [id_map[r] for r in new.rid if r not in prior_ids]
+    print(f'Data Extraction: {len(new)} Search 2 rows (P57–P{int(new.pid_num.max())}); '
+          f'newly numbered: {added or "none"}; backup at {backup.name}')
 
 
 if __name__ == '__main__':
