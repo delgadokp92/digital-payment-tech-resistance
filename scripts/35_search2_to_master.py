@@ -170,7 +170,7 @@ def main():
     lines = [
         '', 'PRISMA 2020 — Search 2 (full-text stage)',
         f'Reports sought for retrieval: {len(sought)}',
-        f'Reports not retrieved (so far): {not_ret}',
+        f'Reports not retrieved: {not_ret}',
         f'Reports assessed for eligibility: {len(assessed)}',
         f'Reports excluded at full text: {sum(ft_excl.values())} {ft_excl}',
         f'Identified via other methods (Search 1, not matched by Search 2): {len(OTHER_METHODS)}',

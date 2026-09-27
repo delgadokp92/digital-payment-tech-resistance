@@ -21,33 +21,24 @@ sys.stdout.reconfigure(encoding='utf-8')
 BASE = Path(Path(__file__).resolve().parent.parent)
 OUT  = BASE / 'results' / 'search2'
 
-METHOD = 'Methodological (not synthesised)'
+METHOD = 'Methodological / generic (not synthesised)'
 THEMES = {
-    'IRT framework & barrier typology':                     [1, 6, 7, 11, 23, 26, 27, 33, 38, 39, 43, 45],
-    'Status quo, inertia & switching from cash':             [13, 20, 30, 53, 55],
-    'Cash persistence, partial resistance & full adoption':  [9, 10, 22],
-    'Post-adoption resistance: continuance & service failure': [12, 35, 46],
-    'Trust, privacy & security':                             [25, 28, 29, 34, 36, 42],
-    'Biometric payment & technology anxiety':                [19, 54],
-    'Financial inclusion, equity & exclusion':               [2, 5, 15, 24, 40, 52],
-    'Demographic barriers (age, gender)':                    [37, 48],
-    'Adoption-model framing (TAM/UTAUT/value)':              [0, 3, 17, 44, 47, 50],
-    'Contextual shocks & institutions (pandemic, policy, religion)': [8, 31, 32, 41],
-    METHOD:                                                  [4, 14, 16, 18, 21, 49, 51],
+    'IRT framework & barrier typology':                     [5, 6, 11, 16, 26, 34, 38, 40, 53, 55],
+    'Status quo, inertia & switching from cash':             [14, 24, 30, 33, 48, 61],
+    'Cash persistence, partial resistance & full adoption':  [9, 10, 41, 45],
+    'Post-adoption resistance: continuance & service failure': [4, 27, 29, 47, 56],
+    'Risk, trust, privacy & security':                       [19, 21, 25, 37, 43, 49],
+    'Biometric payment & technology anxiety':                [15, 62],
+    'Financial inclusion, equity & exclusion':               [3, 7, 13, 22, 31, 44, 52, 60],
+    'Demographic barriers (age, gender)':                    [32],
+    'Adoption-model framing (TAM/UTAUT/value)':              [0, 17, 18, 23, 39, 50, 54],
+    'Contextual shocks & institutions (pandemic, policy, religion)': [8, 20, 28],
+    METHOD:                                                  [1, 2, 12, 35, 36, 42, 46, 51, 57, 58, 59],
 }
 
 # First top word of each topic in the run this mapping was made for. BERTopic renumbers topics when the
 # input changes even slightly, so the mapping is refused unless the topics are the same ones.
-SIGNATURE = {0: 'mps', 1: 'barrier', 2: 'digital wallets', 3: 'mobile', 4: 'limitations', 5: 'digital',
-             6: 'resistance theory', 7: 'adoption', 8: 'covid', 9: 'dpms', 10: 'cash', 11: 'smartphone',
-             12: 'continuance', 13: 'mooring', 14: 'sampling', 15: 'inclusion', 16: 'pls', 17: 'mobile',
-             18: 'sem', 19: 'recognition', 20: 'inertia', 21: 'india', 22: 'cashless', 23: 'mobile wallet',
-             24: 'transit', 25: 'frp', 26: 'adopt payment', 27: 'perceived', 28: 'privacy', 29: 'fintech',
-             30: 'cod', 31: 'zakat', 32: 'demonetization', 33: 'service', 34: 'trust', 35: 'reasons',
-             36: 'contactless payment', 37: 'gender', 38: 'wallet', 39: 'irt', 40: 'entrepreneurs',
-             41: 'variable', 42: 'trust', 43: 'pay', 44: 'tam', 45: 'innovation', 46: 'phase', 47: 'medical',
-             48: 'risk barriers', 49: 'interviews', 50: 'valence', 51: 'structural', 52: 'weavers',
-             53: 'academic', 54: 'frmps', 55: 'quo'}
+SIGNATURE = {0: 'mps', 1: 'sampling', 2: 'sem', 3: 'digital', 4: 'continuance', 5: 'adoption', 6: 'barrier', 7: 'digital', 8: 'covid', 9: 'dpms', 10: 'cash', 11: 'resistance theory', 12: 'limitations', 13: 'inclusion', 14: 'mobile payment', 15: 'facial', 16: 'mobile wallet', 17: 'adoption mobile', 18: 'mobile', 19: 'frp', 20: 'zakat', 21: 'privacy', 22: 'transit', 23: 'cashless', 24: 'switching', 25: 'trust', 26: 'adopt payment', 27: 'digital wallet', 28: 'demonetization', 29: 'reasons', 30: 'inertia', 31: 'fintech', 32: 'gender', 33: 'cod', 34: 'commerce', 35: 'india', 36: 'mixed', 37: 'contactless payment', 38: 'usage image', 39: 'unified theory', 40: 'irt', 41: 'divide', 42: 'regression', 43: 'trust', 44: 'entrepreneurs', 45: 'bank', 46: 'structural', 47: 'phase', 48: 'switching', 49: 'traits', 50: 'variable', 51: 'market', 52: 'smartphone', 53: 'wallet', 54: 'medical', 55: 'risk barriers', 56: 'decision', 57: 'survey', 58: 'data', 59: 'interesting', 60: 'weavers', 61: 'academic', 62: 'frmps'}
 
 
 def main():

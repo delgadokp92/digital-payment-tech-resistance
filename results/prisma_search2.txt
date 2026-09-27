@@ -13,7 +13,7 @@ Decided by: {'AI (two passes)': 62, 'Search 1': 39, 'Author': 22}
 
 PRISMA 2020 — Search 2 (full-text stage)
 Reports sought for retrieval: 123
-Reports not retrieved (so far): 18
+Reports not retrieved: 18
 Reports assessed for eligibility: 105
 Reports excluded at full text: 8 {'E1': 6, 'E4': 2}
 Identified via other methods (Search 1, not matched by Search 2): 1
