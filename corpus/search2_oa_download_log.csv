@@ -1,0 +1,21 @@
+﻿rid,status,detail
+S2_0014,failed,not a PDF at https://doi.org/10.24136/eq.3073
+S2_0015,failed,HTTPError at https://doaj.org/article/e2ccdfd60d064858bc4d9239e10a0e6a
+S2_0045,failed,HTTPError at https://doaj.org/article/94157988999c4a359d04ea80f411c9af
+S2_0091,downloaded,https://eprints.qut.edu.au/251396/1/1-s2.0-S0969698924003400-main.pdf
+S2_0124,downloaded,https://repository.up.ac.za/bitstream/2263/63595/1/Humbani_Cashless_2018.pdf
+S2_0151,failed,not a PDF at https://www.ncbi.nlm.nih.gov/pmc/articles/9638232
+S2_0182,failed,HTTPError at http://www.scielo.cl/scielo.php?script=sci_arttext&amp;pid=S0718-18762021000200110
+S2_0187,failed,URLError at https://resolver.obvsg.at/urn:nbn:at:at-ubi:3-52755
+S2_0192,downloaded,https://doi.org/10.33168/jliss.2025.0308
+S2_0196,failed,HTTPError at https://doi.org/10.1504/ijpm.2024.10064012
+S2_0299,failed,HTTPError at https://doaj.org/article/3c8130d8d04d41af93c3fa8b0430b109
+S2_0351,failed,not a PDF at https://doi.org/10.1007/s43621-026-03133-9
+S2_0380,failed,HTTPError at https://doaj.org/article/4fe8fbf3d8334f269e259b782a3fa727
+S2_0403,downloaded,https://www.ijournalse.org/index.php/ESJ/article/download/975/pdf
+S2_0423,downloaded,https://doi.org/10.48009/3_iis_2016_20-30
+S2_0448,failed,HTTPError at https://www.inderscienceonline.com/doi/full/10.1504/IJMC.2023.128817
+S2_0476,failed,not a PDF at https://aisel.aisnet.org/amcis2021/adopt_diffusion/adopt_diffusion/5
+S2_0604,failed,HTTPError at https://doaj.org/article/c0001c6b18804b0cbb1c9a9ecb9c03d1
+S2_0613,failed,TimeoutError at https://doi.org/10.53486/econ.2024.130.049
+S2_0634,failed,HTTPError at https://doaj.org/article/83039caae5634b5ba3cc7c15a006ca2c

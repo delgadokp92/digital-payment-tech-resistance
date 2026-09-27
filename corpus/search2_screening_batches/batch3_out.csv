@@ -1,0 +1,150 @@
+rid,ai_eligible,ai_code,ai_reason,flag
+S2_0502,no,E1,Digital payments and financial inclusion in India; barriers secondary,
+S2_0503,yes,,Conceptual IRT resistance model for micro/small enterprises,CAL-1 MSME; conceptual
+S2_0504,yes,,Problems/barriers users face with mobile payment apps,"generic/conceptual, low detail"
+S2_0505,no,E7,Literature/policy review of SME digital payment drivers and barriers,
+S2_0506,yes,,Drivers and inhibitors of e-payment adoption among MSMEs,CAL-1 MSME
+S2_0507,no,E7,SLR of contactless payment adoption trends,
+S2_0508,yes,,Acceptance-resistance motivation for mobile payment (title),no abstract
+S2_0509,no,E1,QRIS effect on consumer decisions; adoption framing,
+S2_0510,no,E1,Digital payments and financial inclusion; obstacles secondary,borderline
+S2_0511,no,E2,Android e-payment app design,
+S2_0513,yes,,"Qualitative barriers to digital financial services use, Pakistan customers",DFS broader than payments
+S2_0514,yes,,Qualitative resistance of traditional market traders to digital payment,CAL-1 small traders
+S2_0515,no,E1,Trust and continuance of OVO,
+S2_0516,no,E4,Cross-border e-commerce in Arab countries,
+S2_0517,no,E3,Accounting information systems in payment companies,
+S2_0518,no,E1,Digital financial tools and women empowerment; secondary data,
+S2_0519,yes,,Innovation resistance and digital literacy among taxpayers using digital payment,
+S2_0520,no,E1,Digital payments and rural financial inclusion,
+S2_0521,no,E3,Inter-organisational alliances in mobile payments,
+S2_0522,no,E3,Legal issues in e-payment systems,
+S2_0523,no,E1,Negative eWOM and brand distrust/disloyalty; provider-level,CAL-3 provider switching
+S2_0524,no,E1,Awareness and usage among PG students; barriers minor,borderline
+S2_0526,no,E1,TAM with quality features for Go-Pay,
+S2_0527,no,E1,Extended TAM for rural women,
+S2_0528,no,E1,Switching to OVO driven by benefits; no resistance constructs,CAL-2
+S2_0529,yes,,Motives and barriers/challenges of digital payment among Gen Z and millennials,borderline; low-tier journal
+S2_0530,no,E3,Chinese mobile payment firms overseas expansion,
+S2_0532,no,E1,QRIS continuance via ISSM/ECM,
+S2_0533,no,E1,Digital payment adoption among students,
+S2_0534,no,E3,Sector-level case study of digital payment means in Brazil,
+S2_0535,yes,,Qualitative accessibility and challenges faced by rural users,
+S2_0536,yes,,Cash-to-digital switching with inertia and switching cost moorings (PPM),CAL-2
+S2_0537,no,E7,Literature-based study of social impact of digital payments,
+S2_0538,no,E1,UTAUT2 e-wallet acceptance,
+S2_0539,no,E1,QRIS adoption and culture,
+S2_0540,yes,,Status quo bias and habit in mobile payment channel extension,
+S2_0541,no,E1,Awareness and perception among women,
+S2_0542,no,E1,Digital payments and financial inclusion; secondary data,
+S2_0543,no,E4,Macro effects of digital payments for tea farmers,
+S2_0544,no,E4,Digital payment and brand image on purchasing decisions,
+S2_0545,no,E3,State ecosystem perspective on digital payments,
+S2_0546,no,E3,Government marketplace/Digipay implementation constraints,
+S2_0547,no,E3,Small-scale merchants acceptance and financial literacy,CAL-1 merchant acceptance
+S2_0548,no,E3,UPI vs PIX system comparison,
+S2_0549,no,E1,Customer adoption and satisfaction with bank e-payments,
+S2_0550,no,E3,Government marketplace and digital payment implementation,
+S2_0551,no,E4,"Branchless banking adoption, not digital payments per se",borderline
+S2_0552,no,E4,Pension participation RCT,
+S2_0553,no,E4,Electronic tax compliance,
+S2_0554,no,E2,NFC biometric payment card design,
+S2_0555,yes,,Switching to m-payment via PPM with security/mooring factors,CAL-2
+S2_0556,no,E1,Conjoint on security feature preferences and WTP,
+S2_0557,no,E4,Impact of cashless policy in India,
+S2_0558,no,E4,SME digital technology adoption generally,
+S2_0559,no,E4,SME e-commerce obstacles,
+S2_0560,no,E2,Blockchain security,
+S2_0561,yes,,"Senior citizens perceptions, challenges and adoption of digital payments",borderline
+S2_0562,no,E3,"Macro barriers to a cashless society (EU, Russia)",
+S2_0563,yes,,Customer barriers and trust in cashless payment adoption,
+S2_0564,no,E4,Blockchain opportunities at STC Pay,
+S2_0565,no,E4,Water wheelchair tourism,
+S2_0566,no,E7,Literature analysis of digital financial access,
+S2_0567,no,E1,Attitude and intention toward MFS,
+S2_0568,no,E3,Fintech inclusion case studies across economies,
+S2_0569,yes,,PPM switching intention to QRIS among MSMEs,CAL-1 MSME; CAL-2
+S2_0570,no,E7,Review of fintech and financial inclusion,
+S2_0571,no,E3,Institutional barriers in e-wallet subsidy programme,
+S2_0572,no,E3,CBDC and financial inclusion policy note,
+S2_0573,no,E1,UTAUT adoption of fintech payment services,
+S2_0574,yes,,Barriers to mobile wallet adoption (title),no abstract
+S2_0575,no,E4,Fintech and rural financial inclusion,
+S2_0576,yes,,Drivers and barriers to Sharia e-wallet adoption,borderline
+S2_0577,no,E1,Public perception of cashless Pakistan; enterprise integration,
+S2_0578,no,E4,Perceived risk and FinTech intention; payments not specified,borderline; risk as inhibitor
+S2_0579,no,E4,Indonesian-language article on innovation resistance to MyPertamina,non-English; relevant IRT
+S2_0580,no,E7,Review of digital banking and inclusion USA/Nigeria,
+S2_0581,yes,,Overview of e-payment modes and barriers to adoption,conceptual
+S2_0582,yes,,IRT barriers to digital payment in Indonesian agriculture (title),no abstract
+S2_0583,no,E3,Street vendors cashless payment trends,CAL-1 merchant
+S2_0585,no,E4,Korean-language article; institutional inertia and lock-in,non-English; relevant SQB
+S2_0586,no,E3,Small business digital payment landscape and policy,
+S2_0587,no,E7,Review of fintech for unbanked,
+S2_0588,yes,,Barriers to mobile payment apps in rural communities,
+S2_0589,no,E4,"Dataset record, not an article",dataset on m-payment discontinuance; locate linked article
+S2_0590,yes,,IRT resistance to Apple Pay in Malaysia,
+S2_0591,no,E1,Switching intention among e-wallet users (title),no abstract; CAL-3
+S2_0592,no,E4,Macro cash circulation,
+S2_0593,no,E7,Secondary-data review of digital banking inclusion,
+S2_0594,yes,,Rural perceptions of obstacles to digital payments,
+S2_0595,yes,,Switching intention from existing payment to mobile payment (title),no abstract; CAL-2 check constructs
+S2_0596,no,E2,Web 3.0 wallet overview,
+S2_0597,yes,,Barriers of baby boomers adopting digital wallets,
+S2_0598,no,E1,Customer satisfaction with cashless services,
+S2_0599,no,E4,Global cashless economy trends,
+S2_0600,no,E4,Digital banking in Azerbaijan,
+S2_0601,yes,,Customer characteristics and innovation resistance to facial recognition payment,
+S2_0602,yes,,"Barriers and challenges in cashless adoption and satisfaction, Bangladesh",borderline
+S2_0603,yes,,Qualitative push factors and challenges among rural youth,
+S2_0604,yes,,VAM with innovation resistance and privacy risk as main constructs,CAL-4
+S2_0605,no,E7,Review of fintech in microfinance,
+S2_0606,yes,,Readiness and cash preference due to distrust/security among online consumers,borderline
+S2_0607,no,E4,COVID attitudes and food purchasing,
+S2_0608,no,E4,Global Findex financial inclusion database,
+S2_0609,yes,,"Digital wallet usage, factors and perceived barriers",borderline
+S2_0610,no,E2,Authentication protocol,
+S2_0611,yes,,Network externalities and innovation barriers in mobile payment adoption (title),no abstract; CAL-4
+S2_0612,no,E1,Impact of digital payments on consumers,
+S2_0613,yes,,"Barriers and motivations for cashless use, Moldova",borderline
+S2_0614,no,E1,Extended TAM trust and risk,
+S2_0615,yes,,Perceived risks behind Gen Z reluctance to adopt e-wallets,
+S2_0616,no,E3,MSME cashless adoption in business operations,CAL-1 merchant operations
+S2_0617,yes,,Consumer confidence and barriers to cashless economy (title),no usable abstract
+S2_0618,yes,,Consumer resistance to mobile payment in Italy (title),"no abstract; repository item, check journal version"
+S2_0619,no,E1,CBDC adoption evidence (title),no abstract
+S2_0620,yes,,"Status, challenges and viability of cashless systems among users",borderline
+S2_0621,no,E1,Digital payments and consumer behaviour,
+S2_0622,no,E3,Merchants reluctance to accept digital payments,no abstract; work-in-progress; CAL-1
+S2_0623,yes,,Barriers to digital payment adoption among rural street vendors,CAL-1
+S2_0624,no,E1,Digital wallets and financial inclusion,
+S2_0625,yes,,Dual-factor enablers and inhibitors (regret avoidance etc.) of digital wallets,
+S2_0626,yes,,Infrastructure/information barriers to QRIS adoption in rural areas,CAL-4
+S2_0627,yes,,"Drivers, misinformation barriers and continuance",borderline
+S2_0628,no,E3,Digital payments impact on small business operations,
+S2_0629,yes,,Qualitative consumer concerns against e-wallet use,
+S2_0630,no,E1,TAM/UTAUT adoption among informal workers; barriers secondary,borderline
+S2_0631,yes,,"Consumer barriers and cash reliance in online transactions, Pakistan",
+S2_0632,yes,,"Qualitative IRT resistance to digital wallets, Brunei",
+S2_0633,no,E4,Cashless convenience and consumptive behaviour,
+S2_0634,yes,,Drivers of cash-on-delivery choice over e-payment,
+S2_0635,no,E3,Organisational implementation of cashless systems in conservation areas,
+S2_0636,no,E3,Central bank impact assessment of mobile wallets,
+S2_0637,no,E1,"Ease, usefulness, risk on students interest",
+S2_0638,no,E7,Literature synthesis on Nigeria cashless policy,
+S2_0639,no,E4,E-payments and hidden economy,
+S2_0640,yes,,COVID and innovation adoption barriers in digital payment (title),no abstract
+S2_0641,no,E4,Mobile banking and financial inclusion,
+S2_0642,yes,,"Barriers to digital payment adoption, Saudi Arabia; neutrosophic MCDM",method-heavy
+S2_0643,no,E3,Digital wallets impact on business,
+S2_0644,yes,,Factors and limitations/obstacles in e-wallet use,borderline
+S2_0645,yes,,Innovation resistance to platform mobile payment (title),no abstract; source unknown
+S2_0646,yes,,Adoption and challenges of digital payments among customers,borderline; low quality
+S2_0647,no,E3,Visa market expansion case,
+S2_0648,no,E3,Bank financial performance,
+S2_0649,yes,,Consumer obstacles to digital payments in India,borderline
+S2_0650,no,E4,Agri-food supply chain blockchain,
+S2_0651,no,E1,Switching between mobile payment transport services,CAL-3
+S2_0652,yes,,Qualitative reluctance of micromerchants to use digital payments,CAL-1
+S2_0653,no,E4,Conference proceeding (journal-only criterion),proceeding; obstacles to DANA
+S2_0654,no,E1,General acceptance of digital payments,

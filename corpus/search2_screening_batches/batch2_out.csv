@@ -1,0 +1,150 @@
+rid,ai_eligible,ai_code,ai_reason,flag
+S2_0296,no,E1,COVID-risk + TAM intention to use FinTech payments,
+S2_0297,yes,,Symbolic adopters (non-adopter type); technology anxiety and resistance to change,resistance to change only as moderator; core is non-adopter anxiety
+S2_0299,yes,,Cash to QRIS switching; traditional payment habit modelled as mooring,
+S2_0301,no,E4,AI in Industry 4.0,
+S2_0303,no,E1,"Cash to mobile switching; mooring is COVID fear, no resistance constructs (rule 2)",
+S2_0306,no,E1,UTAUT2 adoption in Latin America,
+S2_0307,no,E4,"Avoidance of QR scam threats (security behaviour), not resistance to payment",
+S2_0310,no,E7,SLR on digital financial services adoption and digital divide,review worth citing
+S2_0311,yes,,Non-adoption intention; extended innovation resistance theory,
+S2_0315,yes,,IRT user resistance to mobile payment services,
+S2_0320,no,E1,UTAUT2 + health belief model adoption,
+S2_0321,no,E1,UTAUT2 continuance of older new users,
+S2_0322,no,E4,Cybersecurity behaviours of m-payment users,
+S2_0325,no,E3,System dynamics of two-sided platform diffusion; market level,
+S2_0330,no,E4,Currency internationalisation and CBDC,
+S2_0332,no,E1,Traditional-to-PMP switching; no inertia/SQB/risk constructs (rule 2),borderline: low substitutability of traditional payment
+S2_0334,no,E4,Fintech and banking sector transformation,
+S2_0335,yes,,"Adopters vs non-adopters (technology antagonists/ignorant) of cashless policy, India",mixed merchants+customers; policy framing
+S2_0336,yes,,IRT usage and tradition barriers -> innovation resistance to digital zakat payment,
+S2_0341,yes,,UTAUT2 + IRT; innovation resistance and actual usage during demonetization,
+S2_0345,no,E2,E-checkbook cryptographic scheme,
+S2_0350,no,E4,Pandemic and higher education,
+S2_0351,yes,,DOI with barriers to adoption as mediator; rural scheduled-caste households,borderline: barriers as mediator construct
+S2_0354,no,E3,Unorganised retail stores adopting m-wallets; business outcomes,journal title mismatched (possible hijacked journal)
+S2_0356,no,E1,Trust-building model for MyPertamina app,
+S2_0359,yes,,Cash to m-payment switching; IRT + status quo bias + regret,
+S2_0362,no,E3,Mobile wallet ecosystem challenge for retail banks,
+S2_0366,no,E4,IRT resistance to m-commerce apps generally; payment not sole focus,"borderline: IRT rejection/postponement/opposition, m-commerce incl. payment"
+S2_0367,no,E1,UTAUT adoption among fresh graduates,
+S2_0370,no,E1,FOMO and perceived value drive UPI adoption at BOP; inertia minor,borderline: psychological inertia among 8 factors
+S2_0371,no,E4,Macro panel: digital payments and GDP growth,
+S2_0373,yes,,Expectation-Confirmation-Resistance Model; inhibitors of continuance,
+S2_0375,yes,,Why e-payment users keep holding cash; perceived e-payment risk,borderline: dual use/cash retention rather than rejection
+S2_0377,no,E1,"UTAUT e-payment acceptance, Egypt",
+S2_0378,no,E1,"Acceptance factors (ease, utility, security, awareness)",framed as barriers but acceptance constructs
+S2_0379,yes,,Status-quo inertia of incumbent payment hinders mobile payment adoption,
+S2_0380,yes,,Traditional-to-PMP switching; perceived risk as negative mooring (rule 2),
+S2_0385,no,E7,Bibliometric/thematic analysis of 871 DPS articles,review worth citing
+S2_0388,yes,,"Drivers and IRT-type barriers (technology, value, risk, usage, image) to digital payment",
+S2_0390,no,E4,Fintech challenges survey (book chapter); not payment-specific,
+S2_0391,no,E4,General overview of mobile payment future,
+S2_0392,no,E1,Initial trust and continuation intention,
+S2_0393,no,E4,Improved seed adoption via e-wallet programme,
+S2_0394,no,E1,Facilitators dominate; perceived risk the only inhibitor,
+S2_0395,yes,,"Title: mobility, risk and cost as determinants of m-payment adoption",no abstract; check full text
+S2_0396,no,E1,"Attitude toward payment apps, Gujarat",
+S2_0397,no,E7,Literature-based review of UPI enablers and inhibitors,
+S2_0398,no,E7,Review of contextual factors in m-payment adoption (title),no abstract; review possibly worth citing
+S2_0399,no,E2,Blockchain cryptocurrency mobile payment system,
+S2_0400,no,E3,E-payment and MSME supply chain performance,
+S2_0401,no,E1,"E-wallet adoption factors, Sarawak",
+S2_0402,yes,,Title: barriers and promoting factors on e-wallet intention,no abstract; check full text
+S2_0403,yes,,COD to e-payment switching; trust and security/privacy as mooring (rule 2),borderline: mooring risk constructs
+S2_0404,yes,,Non-users; extended IRT barriers to adoption,
+S2_0405,yes,,IRT barriers and perceived novelty in e-wallet resistance,"conceptual; source unknown, check document type"
+S2_0406,yes,,"Reluctance: TRI inhibitors (discomfort, insecurity) + TAM",borderline: TRI inhibitors as main constructs
+S2_0407,yes,,"Drivers and barriers (perceived risk) to m-payment, Bangladesh",borderline: mainly TAM
+S2_0408,no,E4,Overview of mobile payment security and challenges,
+S2_0409,no,E7,Review of e-payment drivers and barriers in India,
+S2_0410,yes,,IS success + status quo bias; inertia as inhibitor of P2P payment,
+S2_0411,no,E1,Usage rise of mobile wallets during COVID,
+S2_0412,no,E1,Behavioural intention for e-wallet during COVID,
+S2_0414,yes,,Innovation resistance model; discontinuance intention of mobile payment,
+S2_0415,no,E2,AI/biometric security for digital payments,
+S2_0416,yes,,Seniors' attitudes and self-exclusion from cashless payments,secondary-data analysis; check whether E7
+S2_0417,no,E1,Facilitators of wallets over cards after demonetization,
+S2_0418,no,E1,Switching to another mobile wallet provider (rule 3),
+S2_0419,no,E3,Provider competition model Alipay/WeChat,
+S2_0420,yes,,"Small traders' mental barriers (cost, trust) to Go-Pay (rule 1)",borderline: rule 1 small traders
+S2_0421,no,E3,Inter-organisational relationships in MCP project,
+S2_0422,yes,,Social groups not using e-payments; reasons for exclusion,conceptual/policy essay; check whether E7
+S2_0423,yes,,"Barriers (awareness, availability, security risk) to m-payment, students",
+S2_0424,yes,,"Inhibiting factors (psychological, financial, privacy risk) as main constructs",
+S2_0425,no,E4,E-payment and tax compliance,
+S2_0426,no,E1,Descriptive e-wallet perceptions,
+S2_0427,no,E1,TTF + TAM e-wallet intention,
+S2_0428,no,E4,Problems and prospects overview of payment system,
+S2_0429,no,E1,TAM/UTAUT wallet acceptance and inclusion,
+S2_0430,yes,,"Drivers and barriers of mobile wallet usage, Oman",borderline: partly secondary sources; merchant barriers mixed in
+S2_0431,no,E4,Conceptual piece on financial inclusion platforms,
+S2_0432,no,E4,Survey of online payment systems development,
+S2_0433,yes,,Discontinuance intention of Alipay; security risk and complexity as inhibitors,
+S2_0434,yes,,"TTAT drivers and inhibitors; German cash preference, users vs prospective adopters",
+S2_0435,no,E1,UTAUT2 continuance of DANA,source is eProceedings; likely not a journal
+S2_0436,no,E1,Continuance; perceived risk one inhibitor among facilitators,
+S2_0437,no,E1,Facial recognition payment intention,
+S2_0438,no,E4,Non-English (Korean) abstract,content is IRT + continuance of m-payment
+S2_0439,yes,,Reasons for customer reluctance to use e-payment (means-end chain),"source ""PROCEEDINGS"": check it is a journal article"
+S2_0440,no,E1,Drivers of cashless transition among students,
+S2_0441,no,E3,E-zwich challenges from bank officers,
+S2_0442,yes,,Cashless payment hesitancy among students,
+S2_0443,no,E4,Non-English (Korean) abstract; uncertainty avoidance and acceptance,
+S2_0444,no,E4,MSME financing and crowdfunding,
+S2_0445,no,E3,"Merchant adoption, Ghana",
+S2_0446,yes,,Perceived risk dimensions as inhibitors of proximity m-payment,
+S2_0448,yes,,"Perceived risks as barriers across adopter categories, China/Taiwan/Japan",
+S2_0449,no,E1,Extended ECM continuance of QR payment,borderline: motivated by users stopping due to risk
+S2_0450,no,E4,Cryptocurrency adoption barriers; not digital payment services,
+S2_0451,no,E4,Fintech and household investment,
+S2_0452,yes,,Drivers and deterrents of digital payment in Odisha,borderline: descriptive
+S2_0453,no,E3,"MSME cashless implementation, Islamic economics",
+S2_0454,no,E1,Switching between e-wallet providers (rule 3),
+S2_0455,no,E4,Fintech empowering small entrepreneurs,
+S2_0456,yes,,"IRT barriers to m-payment adoption, Pakistan",
+S2_0457,no,E4,Financial accessibility via digital payments,
+S2_0458,no,E1,Cashless payment acceptance pilot,
+S2_0459,yes,,IRT barriers and farmers' resistance to digital payment,
+S2_0460,no,E3,Institutional zakat collection digitisation,
+S2_0461,no,E3,Retail enterprises adopting cashless payment (merchant),
+S2_0462,no,E1,Switching between m-payment platforms (rule 3),
+S2_0463,yes,,"Title: resistance of mobile payment (postponement, leapfrogging, rejection)",no abstract; check full text
+S2_0464,no,E4,"Cashless payment market development, Ukraine",
+S2_0465,no,E4,IT and fintech ecosystem overview,
+S2_0466,no,E1,Continuous use with status quo as moderator,
+S2_0467,yes,,Users vs non-users of Apple Pay; inhibitors and reasons for non-usage,
+S2_0468,no,E4,Financial inclusion via digital payments overview,
+S2_0469,no,E1,"Extended TAM satisfaction and reuse despite ""barriers"" title",
+S2_0470,no,E4,Green finance and digital payments,
+S2_0471,no,E4,POS payment innovations overview,
+S2_0472,no,E3,Government treasury digital payment application,
+S2_0473,no,E1,Consumer awareness of mobile wallets,
+S2_0474,no,E7,Literature-based study of digital payments and small business,
+S2_0475,yes,,"TAM + IRT barriers (usage, value, risk, tradition, image) to m-wallets, Nepal",
+S2_0476,yes,,Perceived transaction cost as resistance factor for mobile payment,borderline: TCE/ECT model
+S2_0477,no,E1,Status quo bias/lock-in supporting platform continuance,
+S2_0478,no,E4,"Desk study of e-commerce growth, Philippines",
+S2_0479,yes,,IRT barriers to cashless payment among Gen X,
+S2_0480,no,E1,M-wallet continuance,
+S2_0481,yes,,Affordances and constraints for continued use or abandonment after demonetization,
+S2_0482,no,E3,MSMEs using digital payment as marketing strategy,
+S2_0483,no,E1,"E-payment adoption modes, Haryana",
+S2_0484,no,E1,Inertia as loyalty driver for wallet apps,
+S2_0485,yes,,Micro-enterprise owners' reluctance; habit as main deterrent (rule 1),rule 1 small-business owners
+S2_0486,no,E3,Government policies and cashless systems across eras,
+S2_0487,yes,,Barriers to digital payment use in urban Odisha survey,borderline: descriptive survey
+S2_0488,yes,,Consumer inertia toward e-wallet use,
+S2_0489,no,E1,Digital payment use and financial inclusion; barriers secondary,borderline
+S2_0490,no,E1,TAM + security/trust perception of EPS,borderline: framed by reluctance
+S2_0491,yes,,Title: perceived risk and user resistance of mobile payment,no abstract; possibly Korean-language
+S2_0492,no,E1,Digital payment and consumer behaviour change,
+S2_0493,no,E4,Digital wallets and financial inclusion overview,
+S2_0494,yes,,"Nudging citizens' status quo bias toward cash, Singapore hawker centres",borderline: government-led intervention design
+S2_0495,yes,,"Obstacles to using digital payments, Haryana",borderline: descriptive
+S2_0496,no,E4,Online shopping addiction,
+S2_0497,no,E1,Switching between payment apps (rule 3),
+S2_0498,no,E3,Hospital implementation of electronic payment,
+S2_0499,no,E1,"Wallet preferences; technical glitches, not resistance",
+S2_0500,no,E3,Prospects and challenges of Nigeria e-payment policy,
+S2_0501,no,E4,Conceptual inclusive framework for digital payments,

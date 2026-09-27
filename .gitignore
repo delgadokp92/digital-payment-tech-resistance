@@ -18,3 +18,6 @@ pubs/
 
 # Copyrighted full-text PDFs — not redistributed; see results/table1_final.csv for DOIs
 corpus/pdfs/
+
+# Local safety backups of master/screening workbooks
+corpus/*_backup*.xlsx

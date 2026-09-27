@@ -1,0 +1,9 @@
+{
+  "database": "OpenAlex (api.openalex.org)",
+  "search_date": "2026-09-26",
+  "filter": "title_and_abstract.search:(\"digital payment\" OR \"digital payments\" OR \"mobile payment\" OR \"mobile payments\" OR \"cashless payment\" OR \"cashless payments\" OR \"contactless payment\" OR \"contactless payments\" OR \"electronic payment\" OR \"electronic payments\" OR \"e-payment\" OR \"e-payments\" OR \"mobile wallet\" OR \"mobile wallets\" OR \"digital wallet\" OR \"digital wallets\" OR \"e-wallet\" OR \"e-wallets\" OR \"QR payment\" OR \"QR code payment\" OR \"NFC payment\" OR \"facial recognition payment\") AND (resistance OR \"non-adoption\" OR nonadoption OR reluctance OR reluctant OR rejection OR inhibitor OR inhibitors OR barrier OR barriers OR obstacle OR obstacles OR avoidance OR distrust OR discontinuance OR discontinue OR \"switching intention\" OR inertia OR \"status quo\"),publication_year:2016-2026,language:en,type:article",
+  "reported_count": 1437,
+  "retrieved": 1438,
+  "with_abstract": 1364,
+  "open_access": 1122
+}

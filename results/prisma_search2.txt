@@ -1,0 +1,20 @@
+PRISMA 2020 — Search 2 (title/abstract stage)
+Identified: Scopus 389 + OpenAlex 1437 = 1826
+Duplicates removed: 427
+Removed before screening — OpenAlex-only record, journal not Scopus-indexed (E9): 879
+Records screened (title/abstract): 520
+  of which decisions carried over from Search 1: 161
+Records excluded: 397  {'E1': 93, 'E2': 32, 'E2, E3': 1, 'E3': 94, 'E4': 142, 'E5': 2, 'E7': 24, 'E9': 9}
+Reports sought for retrieval (full-text stage): 123
+  full-text status: {'request via library': 65, 'have PDF': 39, 'open access - download': 19}
+  carried-over Search 1 papers still included: 39
+  new papers: 84
+Decided by: {'AI (two passes)': 62, 'Search 1': 39, 'Author': 22}
+
+PRISMA 2020 — Search 2 (full-text stage)
+Reports sought for retrieval: 123
+Reports not retrieved (so far): 29
+Reports assessed for eligibility: 94
+Reports excluded at full text: 7 {'E1': 6, 'E4': 1}
+Identified via other methods (Search 1, not matched by Search 2): 1
+STUDIES INCLUDED: 88  (carried over 39 + other methods 1 + new 48)

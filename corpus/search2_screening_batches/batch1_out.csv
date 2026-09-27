@@ -1,0 +1,150 @@
+rid,ai_eligible,ai_code,ai_reason,flag
+S2_0002,yes,,Cash-to-mobile switching; risk push and cost/cognitive mooring factors,CAL-2
+S2_0006,no,E3,Central-bank e-money programme discontinued due to bank opposition; institutional,
+S2_0007,no,E1,UTAUT2 extension (JoMoPay); no resistance construct,
+S2_0008,no,E7,SLR of acceptance/resistance to facial recognition payment,cite: prior review (FRP resistance SLR)
+S2_0011,yes,,BWM prioritisation of consumer m-wallet adoption inhibitors,
+S2_0012,yes,,"Consumer barriers (lack of trust etc.) vs motivators to mobile payment, Vietnam","borderline: Strategic Direction digest, may be secondary"
+S2_0014,yes,,Consumers keep precautionary cash despite e-payments; cash inertia,"borderline: partial resistance/cash retention, economics framing"
+S2_0015,yes,,DCEP use vs cash and third-party payments; PPM incl. mooring,CAL-2; published in Financial Innovation
+S2_0020,yes,,Continue vs discontinue e-payment use under Ghana e-levy,borderline: policy-triggered discontinuance
+S2_0021,yes,,Perceived risk barriers among older non-users vs users of mobile payment,
+S2_0023,yes,,Fraud perception as inhibitor of digital payment usage via security/trust,borderline: CAL-4
+S2_0025,no,E2,OTP cryptographic scheme,
+S2_0028,no,E3,Teaching case on bank-led digital village,
+S2_0033,no,E1,MAO model of e-wallet usage intention,
+S2_0034,no,E1,Privacy concerns only as moderator of readiness-intention,CAL-4
+S2_0035,no,E3,Alipay ecosystem stakeholders; firm perspective,
+S2_0036,no,E1,Meta-UTAUT adoption during COVID,
+S2_0039,no,E3,"Public-sector instant payment infrastructure, Africa",
+S2_0040,no,E2,UI design guidelines for low-literate users,
+S2_0042,no,E4,Biometric identity programme trajectory,
+S2_0043,no,E1,Continuance drivers (ECM),
+S2_0048,yes,,"Determinants of non-adoption of digital financial services, India",borderline: DFS broader than payments
+S2_0050,no,E3,Legal constraints on e-money for business organisations,
+S2_0051,no,E3,MSME sellers switching to accept QRIS; merchant acceptance,CAL-1
+S2_0053,no,E3,B2B fintech teaching case,
+S2_0054,no,E1,UTAUT2 intention by solution type; no resistance construct,
+S2_0055,no,E4,Cashless gambling harm minimisation,
+S2_0057,no,E4,Blockchain platform for HIV PrEP care,
+S2_0059,no,E1,Socio-demographic preferences for cashless instruments,borderline: concerns reported descriptively
+S2_0060,no,E1,UTAUT2 robustness with perceived risk,
+S2_0061,no,E3,EU fintech regulatory framework,
+S2_0063,yes,,"Interrelated consumer barriers impeding BNPL adoption, India",borderline: BNPL is credit-linked payment
+S2_0064,yes,,Technology anxiety and privacy concerns driving user resistance to FRP,
+S2_0067,no,E4,Tipping motives in digital service,
+S2_0070,no,E4,Financial/digital inclusion vulnerability index,
+S2_0072,no,E3,Company e-banking/accounting interface,
+S2_0073,yes,,"IRT mobile payment resistance at the bottom of the pyramid, rural vs urban",
+S2_0074,no,E2,NFC payment authentication protocol,
+S2_0075,no,E1,Usage themes from e-wallet big data,borderline
+S2_0077,yes,,Text-mined barriers to financial/payment app use and negative emotions,
+S2_0078,yes,,Perceived risk/uncertainty block vs benefits for mobile payment adoption,CAL-4
+S2_0079,no,E1,DOI/TTF/culture model of Islamic wallet intention,
+S2_0081,yes,,Status quo inertia of web payment reduces intention to use mobile payment,
+S2_0086,no,E4,Institutional quality and financial inclusion panel,
+S2_0089,no,E4,Fintech financial inclusion and SDGs,
+S2_0091,yes,,Drivers and barriers to trialling facial recognition payment,borderline
+S2_0092,no,E7,CBDC bibliometric review,
+S2_0095,no,E4,Internet banking usage failure; not payment-specific,borderline
+S2_0097,no,E3,Partial resistance to digital payments by corporate (B2B) users,borderline: strong resistance-theory paper; cite in discussion
+S2_0098,yes,,IRT barriers with coping theory; tourists' mobile payment intention,
+S2_0099,no,E1,Value and sacrifice -> satisfaction/continuance,
+S2_0101,no,E7,Best-practice synthesis on literacy-inclusive design,
+S2_0102,no,E1,Culture effects on adoption constructs,
+S2_0103,yes,,"Contextual barriers (risk, operational constraints) to continued mobile payment use",
+S2_0105,no,E1,Enablers/inhibitors of gamification features within m-wallets,borderline
+S2_0106,yes,,IRT barriers -> trust -> intention/WOM for mobile payment,
+S2_0107,no,E1,Switching between mobile payment apps,CAL-3
+S2_0108,no,E2,NFC antenna design,
+S2_0112,no,E1,Super-app service extension; inertia supports adoption,
+S2_0119,yes,,Cash-to-m-payment switching (PPM with mooring),CAL-2
+S2_0121,no,E7,Green fintech bibliometric analysis,
+S2_0122,yes,,Switching costs and intention to switch to cashless mobile payment,CAL-2
+S2_0123,no,E3,Small retailers/suppliers adopting cashless systems (TOE),CAL-1
+S2_0124,yes,,"Risk, cost and insecurity as inhibitors of mobile payment adoption",CAL-4
+S2_0125,no,E3,Social security e-payment mechanisms; institutional,
+S2_0130,no,E4,COVID PTSD survey,
+S2_0131,yes,,"NLP of public sentiment on barriers to Google Wallet, Pakistan",borderline: similar to P47
+S2_0132,no,E1,TRI + ECM adoption/continuance,
+S2_0136,no,E1,Co-production equity and continuance,
+S2_0138,no,E1,Trust and perceived risk antecedent model (Gen Z e-wallets),
+S2_0139,no,E4,Cashless payments and spending in wartime Ukraine,
+S2_0140,no,E1,Trust-based valence adoption model,
+S2_0141,no,E1,Switching between P2P payment providers,CAL-3
+S2_0143,no,E4,Electronic bills of lading law,
+S2_0146,no,E2,AI risk detection system,
+S2_0147,yes,,Information vulnerability hindering FRP continuance (threat avoidance),
+S2_0149,yes,,Subsistence entrepreneurs' barriers to digital payment platform adoption,CAL-1 borderline
+S2_0150,no,E4,Financial exclusion determinants (Findex),
+S2_0151,yes,,Privacy concern/fatigue -> resistance intention to FRP,
+S2_0153,yes,,"Qualitative inhibitors of digital payment non-adoption/discontinuation, India",
+S2_0154,no,E3,Government purchasing cards,
+S2_0156,yes,,"Status quo bias: inertia, privacy, embarrassment vs switching from QR to FRP",borderline: technology-to-technology switch
+S2_0159,no,E1,Switching intention between mobile payment services (PPM),CAL-3 borderline
+S2_0161,no,E4,Fintech and inclusion in Jordan; logistics,
+S2_0162,no,E2,E-cash signature scheme,
+S2_0165,no,E4,Demonetisation shock and digital adoption (macro),
+S2_0166,no,E3,Retailer resistance to mobile payment continuance,CAL-1
+S2_0168,yes,,"IRT consumer reluctance to mobile payments, India",
+S2_0169,yes,,Stressor-strain-outcome model of FRP resistance,
+S2_0173,no,E1,TAM/UTAUT intention,
+S2_0174,no,E1,E-wallet intention determinants (SEM-ANN),
+S2_0181,no,E1,Switching between mobile payment apps (Alipay users),CAL-3
+S2_0182,yes,,Internet-to-mobile payment switching; switching cost mooring,borderline: technology-to-technology switch
+S2_0184,yes,,IRT + SOR consumer resistance to WhatsApp payment,
+S2_0186,yes,,Reasons for and resistance to proxy payment adoption,borderline: TAM-based
+S2_0190,no,E4,Weavers' digital financial inclusion,
+S2_0191,no,E3,Business readiness for digital technology,
+S2_0192,yes,,Perceived risk and technophobia in FRP adoption (valence),borderline: CAL-4
+S2_0195,no,E1,Continuance nomological network,
+S2_0199,yes,,Personality traits shaping risk perception as resistance to mobile payment,borderline
+S2_0200,yes,,BWM-TOPSIS ranking of digital payment adoption inhibitors,
+S2_0201,yes,,Resistance behaviours (rejection/postponement/opposition) to m-commerce apps incl. payment,borderline: m-commerce broader
+S2_0202,no,E4,EU digital financial exclusion determinants,
+S2_0203,no,E1,Security factors in e-wallet adoption,
+S2_0204,no,E1,Continuance of mobile financial services,
+S2_0205,no,E2,Signature scheme,
+S2_0207,no,E4,"Demand estimation for wallets, Peru",
+S2_0210,no,E1,"Adoption patterns of digital payments, Bahrain",
+S2_0212,yes,,Barriers limiting digital wallet adoption among the unbanked; interviews,
+S2_0213,no,E1,Fintech valence model (broad fintech),
+S2_0214,yes,,Text mining of recommendations for/against mobile payment apps,borderline
+S2_0219,no,E1,Institutional intervention and platform competition on adoption,
+S2_0220,no,E1,UPI use for dental payments,
+S2_0222,yes,,"IRT barriers with IDT for travellers' mobile payment use, Japan",
+S2_0223,no,E4,WTO investment protection,
+S2_0225,no,E4,Fiduciary digital currency essay,
+S2_0226,yes,,"BRT reasons against continuance of m-payment, Egypt",
+S2_0229,yes,,Barriers to retail mobile payment use from consumer (and merchant) views,borderline: mixed consumer/merchant
+S2_0232,yes,,"Barriers to e-wallet adoption, Malaysia",
+S2_0235,yes,,"Technological and security barriers to smartphone payments, Russia",
+S2_0236,no,E4,Impact finance policy in Nigeria,
+S2_0237,no,E3,CBDC wallet design for adoption,
+S2_0239,no,E4,Online banking fraud and distrust; not payment-specific,
+S2_0241,yes,,Innovation barriers and Gen X continuance of bill payment apps,
+S2_0242,no,E2,Eye-tracking of security warning design,
+S2_0243,no,E3,Country-level platform payment adoption framework,
+S2_0244,no,E1,Perceived security/trust attitude model,
+S2_0245,no,E3,m-wallet inhibitors among unorganised retailers,CAL-1
+S2_0247,yes,,DCEP adoption with PPM and status quo bias,
+S2_0250,yes,,"Privacy calculus + IRT resistance to FRP, China",
+S2_0253,no,E1,"E-payment intention model, Iraq",
+S2_0254,no,E1,TAM + UX for older adults' FRP adoption,
+S2_0255,no,E1,Innovation resistance as moderator in QR payment adoption,CAL-4 borderline
+S2_0257,no,E3,Social cash transfer beneficiaries as payment recipients,borderline: recipient perspective as P24
+S2_0259,yes,,Protection motivation -> resistance behavioural intention toward FRP,
+S2_0261,no,E1,Initial trust and usage intention,
+S2_0263,no,E2,Payment channel rebalancing algorithm,
+S2_0266,no,E3,Market-led fixes to closed-loop mobile payments,
+S2_0267,no,E4,Bitcoin as legal tender; Chivo wallet usage,borderline: documents low wallet use
+S2_0274,yes,,Barriers for vulnerable/unbanked consumers under mandated e-payments,borderline: equity/exclusion like P49
+S2_0275,no,E3,Wallet interoperability law,
+S2_0277,no,E4,Digital Silk Road,
+S2_0278,no,E4,DFI measurement,
+S2_0279,no,E4,Energy poverty and mobile money,
+S2_0280,no,E1,TAM mediation model,
+S2_0283,no,E3,Micro-merchant readiness,CAL-1
+S2_0284,no,E4,Women MSME ICT access and use,
+S2_0292,no,E2,NFC payment protocol,
+S2_0295,no,E4,Legal essay on payments history,
