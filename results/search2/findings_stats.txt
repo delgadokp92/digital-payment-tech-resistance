@@ -1,0 +1,100 @@
+Corpus: 98 papers
+
+YEARS
+{2016: 1, 2017: 1, 2018: 2, 2019: 2, 2020: 8, 2021: 11, 2022: 12, 2023: 8, 2024: 25, 2025: 18, 2026: 10}
+2020 onward: 92 (94%); 2024 onward: 53 (54%)
+
+COUNTRIES
+distinct countries: 28
+{'India': 21, 'China': 15, 'Malaysia': 10, 'Indonesia': 5, 'Sweden': 4, 'Taiwan': 4, 'Pakistan': 4, 'United States': 4, 'Brunei': 3, 'Italy': 2, 'Vietnam': 2, 'Australia': 2, 'United Kingdom': 2, 'Poland': 2, 'South Africa': 2, 'South Korea': 2, 'Turkey': 1, 'Tanzania': 1, 'Thailand': 1, 'Oman': 1, 'Saudi Arabia': 1, 'Nigeria': 1, 'Germany': 1, 'Austria': 1, 'Switzerland': 1, 'Egypt': 1, 'Haiti': 1, 'Russia': 1}
+papers with no single identifiable country: 6 (P07, P15, P17, P29, P30, P43)
+REGIONS (papers)
+{'Asia': 67, 'Europe': 12, 'Americas': 5, 'Middle East': 4, 'Africa': 4, 'Oceania': 2}
+
+METHODS
+{'Survey-based quantitative': '69 (70%)', 'Qualitative': '13 (13%)', 'Mixed methods': '8 (8%)', 'Conceptual': '5 (5%)', 'Computational / NLP': '2 (2%)', 'MCDM / expert-based': '1 (1%)'}
+
+THEORY FAMILIES (papers)
+  IRT: 36 (37%)  [P01, P02, P04, P05, P06, P08, P09, P11, P12, P13, P14, P15, P16, P17, P18, P23, P25, P41, P44, P60, P61, P62, P72, P75, P83, P87, P89, P91, P93, P94, P97, P102, P109, P110, P111, P112]
+  TAM: 11 (11%)  [P27, P30, P31, P32, P35, P36, P37, P39, P42, P90, P98]
+  UTAUT: 15 (15%)  [P05, P16, P17, P27, P30, P36, P37, P80, P88, P91, P93, P97, P99, P104, P107]
+  DOI: 0 (0%)  []
+  Status quo bias / inertia: 9 (9%)  [P43, P57, P64, P66, P71, P79, P86, P96, P112]
+  Push-pull-mooring: 11 (11%)  [P15, P57, P59, P66, P74, P76, P79, P88, P99, P112, P113]
+  Privacy / threat theories: 5 (5%)  [P34, P68, P69, P85, P111]
+  Dual-factor / reasoning / valence: 8 (8%)  [P03, P22, P40, P60, P77, P82, P92, P94]
+  Continuance (ECM / IS success): 4 (4%)  [P22, P26, P92, P94]
+  Value-based (VAM): 0 (0%)  []
+  Technology readiness: 2 (2%)  [P67, P107]
+  No named theory: 15 (15%)  [P13, P19, P29, P58, P63, P70, P80, P81, P84, P95, P100, P101, P103, P105, P108]
+IRT combined with an adoption theory: 6 of 36 IRT papers [P05, P16, P17, P91, P93, P97]
+IRT combined with status quo bias / PPM: 2
+
+PAYMENT TYPES (papers)
+{'Mobile payment': 53, 'E-payment': 30, 'Digital payment (general)': 23, 'Cashless payment': 12, 'Facial Recognition Payment': 11, 'Mobile wallet': 10, 'Contactless payment': 5, 'Fintech payment': 3, 'QRIS (QR payment)': 3, 'Cashless transit payment': 1, 'CBDC': 1, 'P2P payment': 1, 'NFC payment': 1, 'Digital wallet': 1}
+
+FORMS OF RESISTANCE (papers; a paper can have more than one)
+  Pre-adoption: 61 (62%)  [P01, P02, P03, P06, P08, P09, P11, P13, P14, P15, P18, P25, P30, P32, P33, P36, P39, P40, P41, P42, P43, P49, P57, P59, P60, P61, P64, P65, P66, P67, P69, P70, P71, P72, P73, P74, P75, P76, P77, P79, P80, P83, P85, P86, P88, P89, P90, P93, P94, P95, P96, P99, P100, P101, P102, P103, P104, P109, P111, P112, P113]
+  Partial: 7 (7%)  [P04, P25, P38, P44, P58, P87, P95]
+  Post-adoption: 13 (13%)  [P26, P34, P43, P68, P70, P82, P92, P94, P105, P106, P108, P110, P114]
+  Barrier-based only (form unspecified): 22 (22%)  [P05, P07, P12, P16, P17, P19, P22, P23, P27, P29, P31, P35, P37, P62, P63, P78, P81, P84, P91, P97, P98, P107]
+  Pre-adoption by period: 2016-2021 17, 2022-2023 10, 2024-2026 34
+  Partial by period: 2016-2021 0, 2022-2023 1, 2024-2026 6
+  Post-adoption by period: 2016-2021 2, 2022-2023 2, 2024-2026 9
+
+RESISTANCE DRIVERS (papers)
+  Perceived risk: 42 (43%)  [P02, P03, P08, P09, P11, P12, P27, P37, P40, P41, P57, P58, P60, P61, P63, P64, P67, P68, P70, P72, P73, P75, P77, P78, P79, P82, P83, P85, P92, P93, P95, P97, P98, P99, P102, P103, P105, P106, P107, P111, P112, P113]
+  Usage barrier/complexity: 28 (29%)  [P01, P02, P06, P09, P18, P33, P35, P36, P40, P41, P44, P60, P61, P62, P70, P72, P73, P75, P77, P81, P84, P87, P91, P93, P97, P102, P106, P114]
+  Trust/distrust: 26 (27%)  [P22, P29, P30, P31, P32, P34, P37, P38, P39, P40, P41, P42, P44, P62, P63, P65, P66, P70, P80, P81, P83, P88, P99, P101, P103, P105]
+  Tradition/cash habit: 24 (24%)  [P02, P05, P07, P09, P41, P42, P58, P60, P61, P66, P70, P72, P75, P83, P87, P88, P90, P91, P93, P95, P102, P104, P110, P112]
+  Security concern: 24 (24%)  [P06, P19, P34, P41, P58, P65, P66, P67, P76, P80, P81, P84, P86, P90, P99, P100, P101, P102, P103, P106, P107, P108, P110, P114]
+  Privacy concern: 23 (23%)  [P06, P34, P40, P41, P44, P59, P65, P66, P68, P69, P71, P73, P76, P83, P85, P87, P89, P99, P101, P102, P109, P111, P114]
+  Value barrier: 19 (19%)  [P02, P08, P09, P12, P27, P34, P40, P44, P60, P61, P72, P75, P83, P93, P97, P102, P108, P111, P112]
+  Cost barrier: 17 (17%)  [P03, P15, P19, P27, P32, P33, P34, P41, P49, P57, P67, P81, P83, P92, P98, P101, P106]
+  Inertia/switching cost: 17 (17%)  [P15, P41, P43, P57, P59, P64, P66, P71, P74, P79, P86, P87, P94, P96, P108, P109, P112]
+  Infrastructure barrier: 15 (15%)  [P01, P19, P27, P42, P58, P70, P80, P90, P97, P100, P101, P104, P105, P106, P108]
+  Image barrier: 14 (14%)  [P01, P06, P09, P12, P18, P27, P62, P71, P72, P75, P82, P87, P93, P97]
+  Self-efficacy/digital literacy: 13 (13%)  [P08, P31, P33, P39, P42, P65, P70, P80, P89, P90, P101, P104, P107]
+  Social influence: 12 (12%)  [P04, P05, P25, P30, P34, P35, P37, P69, P75, P76, P86, P88]
+  Technology anxiety: 12 (12%)  [P39, P40, P41, P61, P70, P73, P77, P82, P89, P94, P109, P114]
+  Age/generational barrier: 11 (11%)  [P12, P15, P35, P39, P41, P49, P70, P80, P96, P105, P110]
+  Gender barrier: 10 (10%)  [P27, P32, P35, P57, P60, P67, P70, P72, P96, P104]
+  Service/system quality failure: 8 (8%)  [P26, P38, P62, P74, P81, P105, P106, P110]
+  Financial exclusion/access barrier: 6 (6%)  [P44, P61, P80, P101, P102, P104]
+  Impersonalization: 4 (4%)  [P04, P25, P38, P44]
+  Lack of awareness: 3 (3%)  [P70, P100, P107]
+  single-paper drivers: Transparency barrier [P38]; Perceived incompatibility [P41]; Other: risk-taking behaviour [P58]; Other: technological alienation [P61]; Other: information asymmetry [P63]; Other: regulatory uncertainty [P63]; Other: information vulnerability / fear of reputational damage [P68]; negative media exposure [P69]; Other: privacy fatigue [P69]; lack of interoperability [P70]; technology barrier [P72]; Other: surveillance [P72]; feature/information overload [P73]; technological uncertainty [P73]; Other: perceived health risk of cash [P76]; Other: personality traits [P78]; Other: scepticism [P82]; Other: technical barriers (battery, slower payment) [P84]; Other: intolerance of uncertainty [P85]; Other: alternative attractiveness [P88]; Other: lack of standards, technology fatigue, wait-and-see tendency [P89]; Other: institutional bottlenecks [P90]; Other: design constraints [P92]; Other: unusual purchasing situations [P95]; Other: transaction effort [P99]; Other: dependency on family members [P101]; Other: perceived control over purchase [P103]; Other: income and disability [P104]; Other: impulsive spending/financial management [P108]
+Papers reporting at least one driver outside the five IRT barriers: 84 (86%)
+
+BERTOPIC PRIMARY THEME (papers)
+  IRT framework & barrier typology: 22  [P02, P03, P08, P11, P12, P13, P14, P15, P16, P18, P27, P33, P35, P36, P41, P60, P72, P83, P89, P102, P109, P112]
+  Adoption-model framing (TAM/UTAUT/value): 13  [P05, P06, P09, P17, P23, P43, P61, P63, P81, P90, P98, P106, P107]
+  Financial inclusion, equity & exclusion: 13  [P19, P29, P31, P32, P37, P42, P49, P59, P80, P84, P99, P101, P104]
+  Status quo, inertia & switching from cash: 11  [P57, P64, P66, P74, P79, P86, P92, P96, P103, P105, P113]
+  Risk, trust, privacy & security: 10  [P22, P30, P34, P68, P69, P76, P78, P85, P87, P111]
+  Cash persistence, partial resistance & full adoption: 8  [P04, P25, P38, P44, P58, P70, P75, P95]
+  Post-adoption resistance: continuance & service failure: 8  [P26, P40, P62, P82, P94, P108, P110, P114]
+  Contextual shocks & institutions (pandemic, policy, religion): 6  [P01, P07, P88, P91, P93, P97]
+  Biometric payment & technology anxiety: 5  [P39, P65, P71, P73, P77]
+  Demographic barriers (age, gender): 1  [P67]
+  (no content sentences): 1  [P100]
+BERTOPIC PAPERS WITH >=1 SENTENCE PER THEME
+{'IRT framework & barrier typology': 47, 'Adoption-model framing (TAM/UTAUT/value)': 41, 'Financial inclusion, equity & exclusion': 31, 'Risk, trust, privacy & security': 23, 'Status quo, inertia & switching from cash': 22, 'Post-adoption resistance: continuance & service failure': 18, 'Contextual shocks & institutions (pandemic, policy, religion)': 16, 'Cash persistence, partial resistance & full adoption': 15, 'Biometric payment & technology anxiety': 11, 'Demographic barriers (age, gender)': 3}
+
+FRAMING CHECK
+IRT papers: 36 | primary theme IRT: 17 | primary theme adoption-model framing: 6 | any adoption-model framing sentence: 20
+IRT papers by primary theme: {'IRT framework & barrier typology': 17, 'Adoption-model framing (TAM/UTAUT/value)': 6, 'Contextual shocks & institutions (pandemic, policy, religion)': 4, 'Cash persistence, partial resistance & full adoption': 4, 'Post-adoption resistance: continuance & service failure': 3, 'Risk, trust, privacy & security': 2}
+All papers with any adoption-model framing sentence: 41 (42%)
+Papers using an adoption theory (TAM/UTAUT/DOI/VAM/TRI): 23 (23%)
+
+VOSVIEWER
+keywords on map: 53, clusters: 8
+  C1: n=9 occ=25 avg_year=2021.4 :: covid-19(5); resistance(4); inhibitor(3); adoption(3); drivers(2); malaysia(2); non-adoption intention(2); surveys(2); technology readiness index(2)
+  C2: n=9 occ=70 avg_year=2023.1 :: mobile payment(32); facial recognition payment(9); push-pull-mooring framework(6); switching intention(6); privacy concern(5); status quo bias(4); inertia(4); mobile commerce(2); institutional theory(2)
+  C3: n=8 occ=25 avg_year=2023.5 :: perceived risk(5); digital payment(5); tam(3); social influence(3); trust(3); digital payment adoption(2); e-commerce(2); indonesia(2)
+  C4: n=7 occ=14 avg_year=2023.6 :: developing economy(2); brunei darussalam(2); digital wallet(2); discontinuance intention(2); financial technology(2); information system success model(2); initial trust(2)
+  C5: n=6 occ=25 avg_year=2023.9 :: sem(6); technology adoption(6); financial inclusion(4); barrier(4); fintech(3); digital divide(2)
+  C6: n=5 occ=27 avg_year=2022.6 :: innovation resistance theory(17); china(3); utaut(3); italy(2); use intention(2)
+  C7: n=5 occ=13 avg_year=2022.2 :: continued usage(3); mobile payment adoption(3); mobile wallet(3); dual factor theory(2); intention to use(2)
+  C8: n=4 occ=10 avg_year=2022.7 :: consumer behavior(4); demand for money(2); cashless(2); digital payment systems(2)
+  resistance vocabulary: resistance=C1; barrier=C5; inhibitor=C1; innovation resistance theory=C6; non-adoption intention=C1; inertia=C2; status quo bias=C2; discontinuance intention=C4

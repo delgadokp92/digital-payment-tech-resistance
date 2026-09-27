@@ -1,0 +1,99 @@
+﻿ID,Year,method_group,primary_theme,IRT,TAM,UTAUT,DOI,Status quo bias / inertia,Push-pull-mooring,Privacy / threat theories,Dual-factor / reasoning / valence,Continuance (ECM / IS success),Value-based (VAM),Technology readiness,No named theory,forms,countries
+P01,2021,Survey-based quantitative,"Contextual shocks & institutions (pandemic, policy, religion)",True,False,False,False,False,False,False,False,False,False,False,False,Pre-adoption,India
+P02,2020,Mixed methods,IRT framework & barrier typology,True,False,False,False,False,False,False,False,False,False,False,False,Pre-adoption,India
+P03,2021,Survey-based quantitative,IRT framework & barrier typology,False,False,False,False,False,False,False,True,False,False,False,False,Pre-adoption,India
+P04,2024,Mixed methods,"Cash persistence, partial resistance & full adoption",True,False,False,False,False,False,False,False,False,False,False,False,Partial,Sweden
+P05,2022,Survey-based quantitative,Adoption-model framing (TAM/UTAUT/value),True,False,True,False,False,False,False,False,False,False,False,False,Barrier-based only,China; Italy
+P06,2021,Survey-based quantitative,Adoption-model framing (TAM/UTAUT/value),True,False,False,False,False,False,False,False,False,False,False,False,Pre-adoption,India
+P07,2022,Conceptual,"Contextual shocks & institutions (pandemic, policy, religion)",False,False,False,False,False,False,False,False,False,False,False,False,Barrier-based only,
+P08,2026,Survey-based quantitative,IRT framework & barrier typology,True,False,False,False,False,False,False,False,False,False,False,False,Pre-adoption,Turkey
+P09,2020,Survey-based quantitative,Adoption-model framing (TAM/UTAUT/value),True,False,False,False,False,False,False,False,False,False,False,False,Pre-adoption,India
+P11,2022,Qualitative,IRT framework & barrier typology,True,False,False,False,False,False,False,False,False,False,False,False,Pre-adoption,Indonesia
+P12,2022,Qualitative,IRT framework & barrier typology,True,False,False,False,False,False,False,False,False,False,False,False,Barrier-based only,India
+P13,2024,Conceptual,IRT framework & barrier typology,True,False,False,False,False,False,False,False,False,False,False,True,Pre-adoption,Italy
+P14,2020,Survey-based quantitative,IRT framework & barrier typology,True,False,False,False,False,False,False,False,False,False,False,False,Pre-adoption,Taiwan
+P15,2026,Mixed methods,IRT framework & barrier typology,True,False,False,False,False,True,False,False,False,False,False,False,Pre-adoption,
+P16,2024,Survey-based quantitative,IRT framework & barrier typology,True,False,True,False,False,False,False,False,False,False,False,False,Barrier-based only,Pakistan
+P17,2022,Survey-based quantitative,Adoption-model framing (TAM/UTAUT/value),True,False,True,False,False,False,False,False,False,False,False,False,Barrier-based only,
+P18,2025,Survey-based quantitative,IRT framework & barrier typology,True,False,False,False,False,False,False,False,False,False,False,False,Pre-adoption,Vietnam
+P19,2025,Survey-based quantitative,"Financial inclusion, equity & exclusion",False,False,False,False,False,False,False,False,False,False,False,True,Barrier-based only,Tanzania
+P22,2017,Survey-based quantitative,"Risk, trust, privacy & security",False,False,False,False,False,False,False,True,True,False,False,False,Barrier-based only,Australia
+P23,2025,Survey-based quantitative,Adoption-model framing (TAM/UTAUT/value),True,False,False,False,False,False,False,False,False,False,False,False,Barrier-based only,Malaysia
+P25,2024,Survey-based quantitative,"Cash persistence, partial resistance & full adoption",True,False,False,False,False,False,False,False,False,False,False,False,Partial; Pre-adoption,Sweden
+P26,2021,Survey-based quantitative,Post-adoption resistance: continuance & service failure,False,False,False,False,False,False,False,False,True,False,False,False,Post-adoption,United Kingdom
+P27,2023,Mixed methods,IRT framework & barrier typology,False,True,True,False,False,False,False,False,False,False,False,False,Barrier-based only,Thailand
+P29,2024,Survey-based quantitative,"Financial inclusion, equity & exclusion",False,False,False,False,False,False,False,False,False,False,False,True,Barrier-based only,
+P30,2026,Qualitative,"Risk, trust, privacy & security",False,True,True,False,False,False,False,False,False,False,False,False,Pre-adoption,
+P31,2020,Survey-based quantitative,"Financial inclusion, equity & exclusion",False,True,False,False,False,False,False,False,False,False,False,False,Barrier-based only,Indonesia
+P32,2024,Qualitative,"Financial inclusion, equity & exclusion",False,True,False,False,False,False,False,False,False,False,False,False,Pre-adoption,Malaysia
+P33,2018,MCDM / expert-based,IRT framework & barrier typology,False,False,False,False,False,False,False,False,False,False,False,False,Pre-adoption,Oman
+P34,2024,Survey-based quantitative,"Risk, trust, privacy & security",False,False,False,False,False,False,True,False,False,False,False,False,Post-adoption,Saudi Arabia
+P35,2026,Conceptual,IRT framework & barrier typology,False,True,False,False,False,False,False,False,False,False,False,False,Barrier-based only,Taiwan
+P36,2025,Survey-based quantitative,IRT framework & barrier typology,False,True,True,False,False,False,False,False,False,False,False,False,Pre-adoption,Nigeria; United Kingdom
+P37,2025,Survey-based quantitative,"Financial inclusion, equity & exclusion",False,True,True,False,False,False,False,False,False,False,False,False,Barrier-based only,Vietnam
+P38,2025,Conceptual,"Cash persistence, partial resistance & full adoption",False,False,False,False,False,False,False,False,False,False,False,False,Partial,Sweden
+P39,2026,Conceptual,Biometric payment & technology anxiety,False,True,False,False,False,False,False,False,False,False,False,False,Pre-adoption,China
+P40,2022,Survey-based quantitative,Post-adoption resistance: continuance & service failure,False,False,False,False,False,False,False,True,False,False,False,False,Pre-adoption,China
+P41,2022,Survey-based quantitative,IRT framework & barrier typology,True,False,False,False,False,False,False,False,False,False,False,False,Pre-adoption,Malaysia
+P42,2024,Survey-based quantitative,"Financial inclusion, equity & exclusion",False,True,False,False,False,False,False,False,False,False,False,False,Pre-adoption,India
+P43,2024,Qualitative,Adoption-model framing (TAM/UTAUT/value),False,False,False,False,True,False,False,False,False,False,False,False,Post-adoption; Pre-adoption,
+P44,2022,Survey-based quantitative,"Cash persistence, partial resistance & full adoption",True,False,False,False,False,False,False,False,False,False,False,False,Partial,Sweden
+P49,2022,Survey-based quantitative,"Financial inclusion, equity & exclusion",False,False,False,False,False,False,False,False,False,False,False,False,Pre-adoption,United States
+P57,2025,Survey-based quantitative,"Status quo, inertia & switching from cash",False,False,False,False,True,True,False,False,False,False,False,False,Pre-adoption,India
+P58,2024,Survey-based quantitative,"Cash persistence, partial resistance & full adoption",False,False,False,False,False,False,False,False,False,False,False,True,Partial,Poland
+P59,2023,Survey-based quantitative,"Financial inclusion, equity & exclusion",False,False,False,False,False,True,False,False,False,False,False,False,Pre-adoption,China
+P60,2023,Survey-based quantitative,IRT framework & barrier typology,True,False,False,False,False,False,False,True,False,False,False,False,Pre-adoption,Pakistan
+P61,2026,Mixed methods,Adoption-model framing (TAM/UTAUT/value),True,False,False,False,False,False,False,False,False,False,False,False,Pre-adoption,India
+P62,2025,Computational / NLP,Post-adoption resistance: continuance & service failure,True,False,False,False,False,False,False,False,False,False,False,False,Barrier-based only,India
+P63,2023,Survey-based quantitative,Adoption-model framing (TAM/UTAUT/value),False,False,False,False,False,False,False,False,False,False,False,True,Barrier-based only,India
+P64,2020,Survey-based quantitative,"Status quo, inertia & switching from cash",False,False,False,False,True,False,False,False,False,False,False,False,Pre-adoption,China
+P65,2024,Qualitative,Biometric payment & technology anxiety,False,False,False,False,False,False,False,False,False,False,False,False,Pre-adoption,Australia
+P66,2021,Survey-based quantitative,"Status quo, inertia & switching from cash",False,False,False,False,True,True,False,False,False,False,False,False,Pre-adoption,Malaysia
+P67,2018,Survey-based quantitative,"Demographic barriers (age, gender)",False,False,False,False,False,False,False,False,False,False,True,False,Pre-adoption,South Africa
+P68,2023,Survey-based quantitative,"Risk, trust, privacy & security",False,False,False,False,False,False,True,False,False,False,False,False,Post-adoption,China
+P69,2024,Mixed methods,"Risk, trust, privacy & security",False,False,False,False,False,False,True,False,False,False,False,False,Pre-adoption,China
+P70,2025,Qualitative,"Cash persistence, partial resistance & full adoption",False,False,False,False,False,False,False,False,False,False,False,True,Post-adoption; Pre-adoption,India
+P71,2025,Survey-based quantitative,Biometric payment & technology anxiety,False,False,False,False,True,False,False,False,False,False,False,False,Pre-adoption,China
+P72,2024,Survey-based quantitative,IRT framework & barrier typology,True,False,False,False,False,False,False,False,False,False,False,False,Pre-adoption,India
+P73,2023,Survey-based quantitative,Biometric payment & technology anxiety,False,False,False,False,False,False,False,False,False,False,False,False,Pre-adoption,China
+P74,2021,Survey-based quantitative,"Status quo, inertia & switching from cash",False,False,False,False,False,True,False,False,False,False,False,False,Pre-adoption,China
+P75,2025,Survey-based quantitative,"Cash persistence, partial resistance & full adoption",True,False,False,False,False,False,False,False,False,False,False,False,Pre-adoption,India
+P76,2025,Survey-based quantitative,"Risk, trust, privacy & security",False,False,False,False,False,True,False,False,False,False,False,False,Pre-adoption,Austria; Germany; Switzerland
+P77,2025,Survey-based quantitative,Biometric payment & technology anxiety,False,False,False,False,False,False,False,True,False,False,False,False,Pre-adoption,Malaysia
+P78,2025,Survey-based quantitative,"Risk, trust, privacy & security",False,False,False,False,False,False,False,False,False,False,False,False,Barrier-based only,United States
+P79,2021,Survey-based quantitative,"Status quo, inertia & switching from cash",False,False,False,False,True,True,False,False,False,False,False,False,Pre-adoption,Taiwan
+P80,2026,Qualitative,"Financial inclusion, equity & exclusion",False,False,True,False,False,False,False,False,False,False,False,True,Pre-adoption,Brunei
+P81,2021,Computational / NLP,Adoption-model framing (TAM/UTAUT/value),False,False,False,False,False,False,False,False,False,False,False,True,Barrier-based only,South Africa
+P82,2024,Survey-based quantitative,Post-adoption resistance: continuance & service failure,False,False,False,False,False,False,False,True,False,False,False,False,Post-adoption,Egypt
+P83,2026,Qualitative,IRT framework & barrier typology,True,False,False,False,False,False,False,False,False,False,False,False,Pre-adoption,Haiti
+P84,2020,Survey-based quantitative,"Financial inclusion, equity & exclusion",False,False,False,False,False,False,False,False,False,False,False,True,Barrier-based only,Russia
+P85,2024,Survey-based quantitative,"Risk, trust, privacy & security",False,False,False,False,False,False,True,False,False,False,False,False,Pre-adoption,China
+P86,2024,Survey-based quantitative,"Status quo, inertia & switching from cash",False,False,False,False,True,False,False,False,False,False,False,False,Pre-adoption,Taiwan
+P87,2025,Mixed methods,"Risk, trust, privacy & security",True,False,False,False,False,False,False,False,False,False,False,False,Partial,China
+P88,2025,Survey-based quantitative,"Contextual shocks & institutions (pandemic, policy, religion)",False,False,True,False,False,True,False,False,False,False,False,False,Pre-adoption,Indonesia
+P89,2023,Survey-based quantitative,IRT framework & barrier typology,True,False,False,False,False,False,False,False,False,False,False,False,Pre-adoption,India
+P90,2022,Mixed methods,Adoption-model framing (TAM/UTAUT/value),False,True,False,False,False,False,False,False,False,False,False,False,Pre-adoption,India
+P91,2024,Survey-based quantitative,"Contextual shocks & institutions (pandemic, policy, religion)",True,False,True,False,False,False,False,False,False,False,False,False,Barrier-based only,Indonesia
+P92,2023,Survey-based quantitative,"Status quo, inertia & switching from cash",False,False,False,False,False,False,False,True,True,False,False,False,Post-adoption,India
+P93,2019,Survey-based quantitative,"Contextual shocks & institutions (pandemic, policy, religion)",True,False,True,False,False,False,False,False,False,False,False,False,Pre-adoption,India
+P94,2024,Survey-based quantitative,Post-adoption resistance: continuance & service failure,True,False,False,False,False,False,False,True,True,False,False,False,Post-adoption; Pre-adoption,Malaysia
+P95,2024,Survey-based quantitative,"Cash persistence, partial resistance & full adoption",False,False,False,False,False,False,False,False,False,False,False,True,Partial; Pre-adoption,Poland
+P96,2024,Survey-based quantitative,"Status quo, inertia & switching from cash",False,False,False,False,True,False,False,False,False,False,False,False,Pre-adoption,South Korea
+P97,2022,Survey-based quantitative,"Contextual shocks & institutions (pandemic, policy, religion)",True,False,True,False,False,False,False,False,False,False,False,False,Barrier-based only,India
+P98,2019,Survey-based quantitative,Adoption-model framing (TAM/UTAUT/value),False,True,False,False,False,False,False,False,False,False,False,False,Barrier-based only,China
+P99,2022,Survey-based quantitative,"Financial inclusion, equity & exclusion",False,False,True,False,False,True,False,False,False,False,False,False,Pre-adoption,Indonesia
+P100,2016,Survey-based quantitative,(no content sentences),False,False,False,False,False,False,False,False,False,False,False,True,Pre-adoption,United States
+P101,2024,Qualitative,"Financial inclusion, equity & exclusion",False,False,False,False,False,False,False,False,False,False,False,True,Pre-adoption,Pakistan
+P102,2025,Qualitative,IRT framework & barrier typology,True,False,False,False,False,False,False,False,False,False,False,False,Pre-adoption,Brunei
+P103,2020,Survey-based quantitative,"Status quo, inertia & switching from cash",False,False,False,False,False,False,False,False,False,False,False,True,Pre-adoption,Pakistan
+P104,2026,Survey-based quantitative,"Financial inclusion, equity & exclusion",False,False,True,False,False,False,False,False,False,False,False,False,Pre-adoption,United States
+P105,2020,Survey-based quantitative,"Status quo, inertia & switching from cash",False,False,False,False,False,False,False,False,False,False,False,True,Post-adoption,India
+P106,2024,Qualitative,Adoption-model framing (TAM/UTAUT/value),False,False,False,False,False,False,False,False,False,False,False,False,Post-adoption,China
+P107,2021,Survey-based quantitative,Adoption-model framing (TAM/UTAUT/value),False,False,True,False,False,False,False,False,False,False,True,False,Barrier-based only,Malaysia
+P108,2026,Qualitative,Post-adoption resistance: continuance & service failure,False,False,False,False,False,False,False,False,False,False,False,True,Post-adoption,Brunei
+P109,2024,Survey-based quantitative,IRT framework & barrier typology,True,False,False,False,False,False,False,False,False,False,False,False,Pre-adoption,Malaysia
+P110,2024,Survey-based quantitative,Post-adoption resistance: continuance & service failure,True,False,False,False,False,False,False,False,False,False,False,False,Post-adoption,India
+P111,2021,Survey-based quantitative,"Risk, trust, privacy & security",True,False,False,False,False,False,True,False,False,False,False,False,Pre-adoption,China
+P112,2024,Survey-based quantitative,IRT framework & barrier typology,True,False,False,False,True,True,False,False,False,False,False,False,Pre-adoption,Malaysia
+P113,2021,Survey-based quantitative,"Status quo, inertia & switching from cash",False,False,False,False,False,True,False,False,False,False,False,False,Pre-adoption,South Korea
+P114,2025,Survey-based quantitative,Post-adoption resistance: continuance & service failure,False,False,False,False,False,False,False,False,False,False,False,False,Post-adoption,Malaysia
