@@ -79,6 +79,44 @@ def insert_after_paragraph(text, phrase, block):
     return text[:end] + '\n\n' + block + text[end:]
 
 
+def add_line_and_page_numbers(docx_path):
+    """Continuous line numbering and a centred page number in the footer (Financial Innovation requires both)."""
+    from docx import Document
+    from docx.enum.text import WD_ALIGN_PARAGRAPH
+    from docx.oxml import OxmlElement
+    from docx.oxml.ns import qn
+    doc = Document(str(docx_path))
+    for section in doc.sections:
+        sect = section._sectPr
+        for old in sect.findall(qn('w:lnNumType')):
+            sect.remove(old)
+        ln = OxmlElement('w:lnNumType')
+        ln.set(qn('w:countBy'), '1')
+        ln.set(qn('w:restart'), 'continuous')
+        # schema order: lnNumType must come before pgNumType/cols/docGrid etc.
+        anchor = next((sect.find(qn(t)) for t in ('w:pgNumType', 'w:cols', 'w:formProt', 'w:vAlign',
+                                                   'w:noEndnote', 'w:titlePg', 'w:textDirection',
+                                                   'w:bidi', 'w:rtlGutter', 'w:docGrid')
+                       if sect.find(qn(t)) is not None), None)
+        if anchor is not None:
+            anchor.addprevious(ln)
+        else:
+            sect.append(ln)
+        para = section.footer.paragraphs[0] if section.footer.paragraphs else section.footer.add_paragraph()
+        para.text = ''
+        para.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        run = para.add_run()
+        for tag, attr in (('w:fldChar', 'begin'), ('w:instrText', ' PAGE '), ('w:fldChar', 'end')):
+            el = OxmlElement(tag)
+            if tag == 'w:fldChar':
+                el.set(qn('w:fldCharType'), attr)
+            else:
+                el.set(qn('xml:space'), 'preserve')
+                el.text = attr
+            run._r.append(el)
+    doc.save(str(docx_path))
+
+
 def export(src, stem):
     MD, DOCX = BASE / 'manuscript' / f'{stem}.md', BASE / 'manuscript' / f'{stem}.docx'
     text = src.read_text(encoding='utf-8')
@@ -107,13 +145,13 @@ def export(src, stem):
         sys.exit(f'pandoc failed:\n{r.stderr}')
     if r.stderr.strip():
         print('pandoc:', r.stderr.strip())
-    print(f'Written: {DOCX.relative_to(BASE)}')
+    add_line_and_page_numbers(DOCX)
+    print(f'Written: {DOCX.relative_to(BASE)} (line and page numbers added)')
 
 
 def main():
     for src, stem in VARIANTS.items():
         export(BASE / 'manuscript' / src, stem)
-    print('Manual step in Word: Layout -> Line Numbers -> Continuous')
 
 
 if __name__ == '__main__':

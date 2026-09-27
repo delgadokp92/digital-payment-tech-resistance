@@ -10,7 +10,7 @@ Additional_file_1.xlsx — README plus six sheets:
   S6 Keyword clusters      VOSviewer keywords, clusters, occurrences, average publication year
 
 for_submission_FI/ — everything to upload: manuscripts (blind and full), title page and cover letter
-(converted to Word), figures numbered as in the text, and Additional file 1.
+(converted to Word), figures numbered as in the text, Additional file 1, and the PRISMA 2020 checklist.
 Abstracts and representative sentences are deliberately not included (copyright of the source texts).
 """
 
@@ -141,6 +141,8 @@ def main():
                      ('VOS_network.png', 'Figure3.png'), ('VOS_overlay.png', 'Figure4.png')]:
         shutil.copy2(R2 / src, DEST / dst)
     shutil.copy2(MS / 'submission_checklist.txt', DEST / 'submission_checklist.txt')
+    subprocess.run(['pandoc', str(MS / 'prisma_checklist.md'), '-o', str(DEST / 'PRISMA_2020_checklist.docx'),
+                    '--reference-doc', str(MS / 'reference_default.docx')], check=True)
 
     for name, df in sheets.items():
         print(f'{name}: {len(df)} rows')
