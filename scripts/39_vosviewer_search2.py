@@ -7,7 +7,8 @@ Keyword source per paper, in order of preference:
   3. the 'Keywords' line on the first page of the full-text PDF
 
 Outputs (results/search2/):
-  vosviewer_corpus.bib     BibTeX (author, title, year, keywords) -> load in VOSviewer as a bibliographic file
+  vosviewer_corpus.ris     RIS (author, title, year, journal, keywords) -> VOSviewer "reference manager files"
+  vosviewer_corpus.bib     same content as BibTeX
   vosviewer_keywords.csv   keyword frequencies (normalised: lower case, plural/spelling variants merged)
   vosviewer_sources.csv    where each paper's keywords came from
 """
@@ -94,7 +95,7 @@ def main():
     rid_by_pid = dict(zip(es.P_ID, es.rid))
     sc, s1 = scopus_keywords(), search1_keywords()
 
-    entries, sources, counter = [], [], Counter()
+    entries, ris, sources, counter = [], [], [], Counter()
     for r in ex.itertuples():
         kws, src = sc.get(norm_title(r.Title)), 'Scopus author keywords'
         if not kws:
@@ -111,8 +112,13 @@ def main():
         if kws:
             lines.append(f'  keywords = {{{"; ".join(kws)}}},')
         entries.append('\n'.join(lines) + '\n}\n')
+        ris.append('\n'.join(['TY  - JOUR', f'ID  - {r.ID}']
+                             + [f'AU  - {a.strip()}' for a in str(r.Authors).split(';') if a.strip()]
+                             + [f'TI  - {r.Title}', f'PY  - {r.Year}', f'JO  - {r.Journal}']
+                             + [f'KW  - {k}' for k in kws] + ['ER  - ', '']))
 
     (OUT / 'vosviewer_corpus.bib').write_text('\n'.join(entries), encoding='utf-8')
+    (OUT / 'vosviewer_corpus.ris').write_text('\n'.join(ris), encoding='utf-8')   # VOSviewer: RIS import
     pd.DataFrame(sources).to_csv(OUT / 'vosviewer_sources.csv', index=False, encoding='utf-8-sig')
     freq = pd.DataFrame(counter.most_common(), columns=['keyword', 'occurrences'])
     freq.to_csv(OUT / 'vosviewer_keywords.csv', index=False, encoding='utf-8-sig')
