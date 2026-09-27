@@ -50,7 +50,7 @@ def headings(text):
     out = []
     for line in text.split('\n'):
         s = line.strip()
-        if s in ('ABSTRACT', 'AI DISCLOSURE', 'REFERENCES', 'LIST OF ABBREVIATIONS', 'DECLARATIONS'):
+        if s in ('ABSTRACT', 'AI DISCLOSURE', 'REFERENCES', 'LIST OF ABBREVIATIONS', 'SUPPLEMENTARY INFORMATION', 'DECLARATIONS'):
             out.append('# ' + {'AI DISCLOSURE': 'AI Disclosure'}.get(s, s.capitalize()))
         elif s in DECL_SUBHEADS:
             out.append(f'## {s}')

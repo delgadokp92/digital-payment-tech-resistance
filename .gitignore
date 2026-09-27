@@ -21,3 +21,6 @@ corpus/pdfs/
 
 # Local safety backups of master/screening workbooks
 corpus/*_backup*.xlsx
+
+# Financial Innovation upload folder (manuscript under review)
+for_submission_FI/
