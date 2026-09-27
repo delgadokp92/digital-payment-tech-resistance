@@ -1,0 +1,108 @@
+"""
+Export the compiled Financial Innovation manuscript to Word (blind manuscript, no title page).
+
+Same formatting as 27_export_to_word.py (Times New Roman 12 pt, double spacing, via
+manuscript/reference_style.docx, which 27 creates). Figures and Tables 3–4 are inserted after the
+paragraph that first cites them; Tables 1, 2, 5 and 6 are already in the text as pipe tables;
+Table 3 goes in an appendix after the references.
+
+Inputs:  manuscript/manuscript_full.txt (41_compile_manuscript.py), results/search2/* (42_figures_tables.py)
+Outputs: manuscript/manuscript_FI_blind.md, manuscript/manuscript_FI_blind.docx
+"""
+
+import sys, re, csv, subprocess
+from pathlib import Path
+
+sys.stdout.reconfigure(encoding='utf-8')
+
+BASE = Path(Path(__file__).resolve().parent.parent)
+R2   = BASE / 'results' / 'search2'
+SRC  = BASE / 'manuscript' / 'manuscript_full.txt'
+MD   = BASE / 'manuscript' / 'manuscript_FI_blind.md'
+DOCX = BASE / 'manuscript' / 'manuscript_FI_blind.docx'
+REF_DOCX = BASE / 'manuscript' / 'reference_style.docx'
+
+# (phrase in the paragraph after which the item goes, markdown to insert)
+FIGURES = [
+    ('The flow of records through each stage is shown in Figure 1.',
+     R2 / 'Figure1_PRISMA.png', 1, 'PRISMA 2020 flow diagram'),
+    ('is shown in Table 4.',
+     R2 / 'Figure2_bertopic_themes.png', 2, 'Articles reached by each BERTopic theme'),
+    ('The keyword co-occurrence network produced eight clusters',
+     R2 / 'VOS_network.png', 3, 'VOSviewer keyword co-occurrence network (53 keywords, 8 clusters)'),
+    ('The temporal overlay (Figure 4)',
+     R2 / 'VOS_overlay.png', 4, 'VOSviewer temporal overlay (average publication year per keyword)'),
+]
+TABLE4_ANCHOR = 'is shown in Table 4.'
+
+
+def csv_to_md(path):
+    with open(path, newline='', encoding='utf-8-sig') as f:
+        rows = list(csv.reader(f))
+    clean = lambda c: c.replace('\n', ' ').replace('|', '\\|').strip()
+    out = ['| ' + ' | '.join(clean(h) for h in rows[0]) + ' |', '| ' + ' | '.join('---' for _ in rows[0]) + ' |']
+    out += ['| ' + ' | '.join(clean(c) for c in r) + ' |' for r in rows[1:]]
+    return '\n'.join(out)
+
+
+def headings(text):
+    out = []
+    for line in text.split('\n'):
+        s = line.strip()
+        if s in ('ABSTRACT', 'AI DISCLOSURE', 'REFERENCES'):
+            out.append(f'# {s.title() if s != "AI DISCLOSURE" else "AI Disclosure"}')
+        elif re.match(r'^\d+\.\d+\.\d+\.?\s+\S', s):
+            out.append(f'### {s}')
+        elif re.match(r'^\d+\.\d+\.?\s+[A-Z]', s) and len(s) < 110:
+            out.append(f'## {s}')
+        elif re.match(r'^\d+\.\s+[A-Z][A-Z ]+$', s):
+            out.append(f'# {s}')
+        elif re.match(r'^Table \d+\.\s', s):
+            n, rest = s.split('.', 1)
+            out.append(f'**{n}.**{rest}')
+        elif s.startswith(('Keywords:', 'JEL Classification:')):
+            k, v = s.split(':', 1)
+            out.append(f'**{k}:**{v}')
+        else:
+            out.append(line)
+    return '\n'.join(out)
+
+
+def insert_after_paragraph(text, phrase, block):
+    i = text.find(phrase)
+    assert i >= 0, f'anchor not found: {phrase!r}'
+    end = text.find('\n\n', i)
+    end = len(text) if end < 0 else end
+    return text[:end] + '\n\n' + block + text[end:]
+
+
+def main():
+    text = SRC.read_text(encoding='utf-8')
+    body, refs = text.split('\nREFERENCES\n', 1)
+    md = headings(body)
+
+    t4 = '**Table 4.** Summary of BERTopic themes (98 articles, 641 content sentences)\n\n' + csv_to_md(R2 / 'table4_themes.csv')
+    md = insert_after_paragraph(md, TABLE4_ANCHOR, t4)
+    for phrase, img, n, cap in FIGURES:
+        assert img.exists(), img
+        md = insert_after_paragraph(md, phrase, f'![]({img.as_posix()}){{width=100%}}\n\n**Figure {n}.** {cap}')
+
+    ref_md = '# References\n\n' + '\n\n'.join(r.strip() for r in refs.strip().split('\n\n'))
+    appendix = ('# Appendix\n\n**Table 3.** Characteristics of the 98 included articles\n\n'
+                + csv_to_md(R2 / 'table3_extraction.csv'))
+    MD.write_text(md + '\n\n' + ref_md + '\n\n' + appendix + '\n', encoding='utf-8')
+
+    cmd = ['pandoc', str(MD), '-f', 'markdown+pipe_tables', '-o', str(DOCX), '--wrap=none', '--standalone']
+    if REF_DOCX.exists():
+        cmd += ['--reference-doc', str(REF_DOCX)]
+    r = subprocess.run(cmd, capture_output=True, text=True)
+    if r.returncode:
+        sys.exit(f'pandoc failed:\n{r.stderr}')
+    if r.stderr.strip():
+        print('pandoc:', r.stderr.strip())
+    print(f'Written: {DOCX.relative_to(BASE)}')
+    print('Manual step in Word: Layout -> Line Numbers -> Continuous')
+
+
+if __name__ == '__main__':
+    main()

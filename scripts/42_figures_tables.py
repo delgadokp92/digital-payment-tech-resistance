@@ -3,7 +3,7 @@ Figures and tables for the Financial Innovation manuscript (Search 2, 98 article
 
 Outputs (results/search2/):
   Figure1_PRISMA.png            PRISMA 2020 flow diagram (numbers from results/prisma_search2.txt logic)
-  Figure4_bertopic_themes.png   articles reached per BERTopic theme (single series)
+  Figure2_bertopic_themes.png   articles reached per BERTopic theme (single series)
   table3_extraction.csv         Appendix Table 3: one row per article, author-year citation
   table3_extraction_full.csv    same plus key findings (supplementary material)
   table4_themes.csv             Table 4: BERTopic theme summary
@@ -132,7 +132,7 @@ def figure4():
     ax.tick_params(axis='y', length=0, labelsize=8.5, colors=INK)
     ax.tick_params(axis='x', colors=MUTED, labelsize=8)
     fig.tight_layout()
-    fig.savefig(OUT / 'Figure4_bertopic_themes.png', dpi=300, bbox_inches='tight', facecolor='white')
+    fig.savefig(OUT / 'Figure2_bertopic_themes.png', dpi=300, bbox_inches='tight', facecolor='white')
     plt.close(fig)
 
 
