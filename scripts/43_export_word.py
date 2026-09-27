@@ -83,7 +83,10 @@ def export(src, stem):
     MD, DOCX = BASE / 'manuscript' / f'{stem}.md', BASE / 'manuscript' / f'{stem}.docx'
     text = src.read_text(encoding='utf-8')
     body, refs = text.split('\nREFERENCES\n', 1)
+    title, body = body.split('\n', 1) if body.startswith('TITLE: ') else ('', body)
     md = headings(body)
+    if title:   # pandoc title block -> Word 'Title' style at the top of the document
+        md = f'---\ntitle: "{title[len("TITLE: "):]}"\n---\n\n' + md
 
     t4 = '**Table 4.** Summary of BERTopic themes (98 articles, 641 content sentences)\n\n' + csv_to_md(R2 / 'table4_themes.csv')
     md = insert_after_paragraph(md, TABLE4_ANCHOR, t4)

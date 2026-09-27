@@ -159,6 +159,10 @@ def main():
         t = (MS / f'{s}.txt').read_text(encoding='utf-8')
         t = re.split(r'\n---', t)[0].strip()
         texts.append(t)
+    # title from the title page (single source), as the first line of the manuscript
+    tp = (MS / 'title_page.txt').read_text(encoding='utf-8').split('\n')
+    title = tp[tp.index('TITLE') + 1].strip()
+    texts.insert(0, f'TITLE: {title}')
     full = '\n\n'.join(texts)
     tags = list(dict.fromkeys(re.findall(r'\b(P\d+|REF_[A-Z0-9_]+)\b', full)))
 
