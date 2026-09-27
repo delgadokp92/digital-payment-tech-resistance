@@ -1,44 +1,54 @@
 ﻿id	label	x	y	cluster	weight<Links>	weight<Total link strength>	weight<Occurrences>	score<Avg. pub. year>
-2	adoption	-0.283	0.7971	5	6	9	3	2022
-11	barrier	0.2182	0.6936	4	7	8	4	2023.75
-22	cashless	0.2888	-0.0878	6	2	2	2	2023
-28	china	-0.3945	0.3906	7	6	7	2	2022
-31	consumer behavior	-0.1511	0.1088	6	8	11	4	2023.25
-43	continued usage	-0.4563	-0.989	8	3	3	2	2023.5
-47	covid-19	-0.7766	-0.3426	2	8	10	5	2023.2
-52	demand for money	0.2339	-0.163	6	3	3	2	2024
-58	digital divide	0.1427	0.7609	4	2	2	2	2023.5
-62	digital payment	0.9007	-0.1546	1	10	11	5	2024
-63	digital payment adoption	1.0332	-0.2186	1	1	1	2	2025
-66	digital payment systems	0.3031	0.0053	6	3	3	2	2020.5
-73	dual factor theory	-0.5069	-0.9708	8	3	3	2	2022
-74	e-commerce	1.3118	-0.0592	1	1	1	2	2021
-91	facial recognition payment	-0.4643	0.2023	2	9	12	8	2024.125
-102	financial inclusion	0.7213	0.4296	4	8	8	4	2025
-106	fintech	0.8162	0.5031	4	1	1	3	2023.6667
-120	indonesia	1.2538	-0.059	1	3	3	2	2021
-121	inertia	-0.3808	-0.4312	3	6	9	4	2023.25
-123	information system success model	0.2396	-0.9122	9	2	3	2	2019
-127	inhibitor	-0.4751	0.9203	5	4	4	2	2018
-128	initial trust	0.2657	-0.8371	9	3	3	2	2021
-130	innovation resistance theory	-0.2205	0.3646	5	18	27	15	2023
-132	institutional theory	-0.4443	-0.5667	3	2	2	2	2023
-143	italy	-0.2355	0.5079	7	6	8	2	2023
-157	mobile payment	-0.1965	-0.1793	3	31	63	30	2022.1667
-158	mobile payment adoption	-0.4243	-0.8414	8	5	5	3	2024.6667
-159	mobile wallet	-0.5211	0.9658	5	2	2	2	2019.5
-170	non-adoption intention	-0.9642	-0.2229	2	3	3	2	2022.5
-183	perceived risk	0.2716	-0.5115	1	8	9	5	2024.4
-194	privacy concern	-0.6801	-0.1012	2	6	8	4	2023.5
-200	push-pull-mooring framework	-0.3567	0.037	3	8	17	6	2023.8333
-205	resistance	-0.8209	-0.0318	2	8	9	3	2022
-229	sem	0.3814	0.2682	4	11	12	6	2023.1667
-237	social influence	0.6689	-0.3536	1	5	5	3	2024.6667
-241	status quo bias	-0.5317	-0.2381	3	6	11	4	2022.75
-251	switching intention	-0.3565	-0.107	3	6	14	5	2023.4
-253	tam	0.8943	0.0081	1	7	8	3	2024
-258	technology adoption	0.0652	0.6432	4	4	5	6	2024.5
-265	technology readiness index	-0.4049	0.7128	5	6	7	2	2021
-277	trust	0.4276	-0.4683	1	5	7	3	2024
-283	use intention	-0.6235	0.2559	2	6	7	2	2021
-287	utaut	0.2315	0.2719	7	10	10	3	2024.3333
+2	adoption	-0.7558	0.0873	1	7	10	3	2022
+13	barrier	-0.6124	0.4535	5	7	8	4	2023.75
+22	brunei darussalam	1.8904	-0.2007	4	4	7	2	2025.5
+27	cashless	0.1108	0.2182	8	2	2	2	2023
+34	china	-0.4591	0.023	6	7	9	3	2021.6667
+38	consumer behavior	-0.1104	-0.0004	8	9	12	4	2023.25
+50	continued usage	0.069	-0.3748	7	5	6	3	2022.3333
+55	covid-19	-0.53	-0.4131	1	9	11	5	2023.2
+60	demand for money	0.1643	0.1711	8	3	3	2	2024
+65	developing economy	1.8157	-0.2215	4	4	7	2	2025.5
+67	digital divide	-0.7058	0.4505	5	2	2	2	2023.5
+71	digital payment	0.244	0.6232	3	10	11	5	2024
+72	digital payment adoption	0.3183	0.6984	3	1	1	2	2025
+75	digital payment systems	0.0335	0.2409	8	3	3	2	2020.5
+76	digital wallet	1.843	-0.1705	4	4	7	2	2025.5
+78	discontinuance intention	1.6185	-0.1802	4	6	6	2	2023.5
+82	drivers	-0.8755	-0.0866	1	6	7	2	2019.5
+83	dual factor theory	0.1752	-0.3875	7	3	3	2	2022
+84	e-commerce	0.2794	0.9359	3	1	1	2	2021
+101	facial recognition payment	-0.536	-0.1437	2	9	14	9	2023.7778
+112	financial inclusion	-0.2174	0.6865	5	8	8	4	2025
+115	financial technology	1.8625	-0.2514	4	4	7	2	2025.5
+116	fintech	-0.2361	0.7713	5	1	1	3	2023.6667
+132	indonesia	0.265	0.8966	3	3	3	2	2021
+133	inertia	-0.0653	-0.5627	2	6	9	4	2023.25
+135	information system success model	1.129	-0.1035	4	3	4	2	2019
+139	inhibitor	-0.7384	-0.125	1	7	8	3	2019
+140	initial trust	0.9171	-0.0502	4	3	3	2	2021
+142	innovation resistance theory	-0.3064	-0.0075	6	20	29	17	2023.1176
+144	institutional theory	-0.0011	-0.6888	2	2	2	2	2023
+148	intention to use	-0.0405	-0.3122	7	4	5	2	2022.5
+155	italy	-0.3876	0.151	6	6	8	2	2023
+160	malaysia	-0.8348	-0.2498	1	7	7	2	2021.5
+169	mobile commerce	-0.4362	-0.6522	2	6	6	2	2022.5
+171	mobile payment	-0.072	-0.1619	2	37	71	32	2022.1562
+172	mobile payment adoption	0.1334	-0.3047	7	5	5	3	2024.6667
+174	mobile wallet	-0.1795	-0.3047	7	5	5	3	2019.6667
+185	non-adoption intention	-0.78	-0.3946	1	4	4	2	2022.5
+200	perceived risk	0.4222	0.095	3	8	9	5	2024.4
+213	privacy concern	-0.4812	-0.523	2	8	10	5	2023.6
+220	push-pull-mooring framework	-0.3995	-0.364	2	9	18	6	2023.8333
+226	resistance	-0.6216	-0.2848	1	10	12	4	2021.75
+251	sem	-0.3275	0.3176	5	12	13	6	2023.1667
+259	social influence	0.3456	0.3949	3	5	5	3	2024.6667
+263	status quo bias	-0.3064	-0.6337	2	7	12	4	2022.75
+270	surveys	-0.8205	-0.0586	1	4	4	2	2022
+274	switching intention	-0.3456	-0.4507	2	7	15	6	2023
+276	tam	0.127	0.6685	3	7	8	3	2024
+281	technology adoption	-0.6699	0.3611	5	4	5	6	2024.5
+288	technology readiness index	-0.6424	0.0352	1	7	8	2	2021
+303	trust	0.342	0.1538	3	5	7	3	2024
+309	use intention	-0.414	-0.1149	6	6	7	2	2021
+313	utaut	-0.1969	0.3445	6	10	10	3	2024.3333
