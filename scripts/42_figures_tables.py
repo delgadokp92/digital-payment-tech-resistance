@@ -62,56 +62,81 @@ def prisma_numbers():
                 ft_ex=ft_ex, other=other, included=included)
 
 
-def box(ax, x, y, w, h, text, fill='white', bold=False):
-    ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle='square,pad=0', fc=fill, ec=INK, lw=0.9))
-    ax.text(x + w / 2, y + h / 2, text, ha='center', va='center', fontsize=8.3, color=INK, wrap=True,
-            fontweight='bold' if bold else 'normal', linespacing=1.35)
+LINE_H, PAD = 2.75, 2.0         # height of one text line and vertical padding, in axis units
+
+
+def box_h(text):
+    return text.count('\n') * LINE_H + LINE_H + 2 * PAD
+
+
+def box(ax, x, y_top, w, text, fill='white', bold=False, h=None):
+    """Draw a box whose top edge is at y_top; height fits the text unless h is given. Returns bottom y."""
+    h = h or box_h(text)
+    ax.add_patch(FancyBboxPatch((x, y_top - h), w, h, boxstyle='square,pad=0', fc=fill, ec=INK, lw=0.9))
+    ax.text(x + w / 2, y_top - h / 2, text, ha='center', va='center', fontsize=8.3, color=INK,
+            fontweight='bold' if bold else 'normal', linespacing=1.45)
+    return y_top - h
 
 
 def arrow(ax, x1, y1, x2, y2):
-    ax.annotate('', xy=(x2, y2), xytext=(x1, y1), arrowprops=dict(arrowstyle='-|>', color=INK, lw=0.9))
+    ax.annotate('', xy=(x2, y2), xytext=(x1, y1),
+                arrowprops=dict(arrowstyle='-|>', color=INK, lw=0.9, shrinkA=0, shrinkB=0))
 
 
 def figure1(n):
-    fig, ax = plt.subplots(figsize=(8.6, 9.2))
-    ax.set_xlim(0, 60)
-    ax.set_ylim(0, 108)
+    """PRISMA 2020 flow diagram. Rows are laid out top-down; each row is as tall as its taller box,
+    and all line breaks are explicit (no automatic wrapping), so text cannot leave its box."""
+    L, W, R, WR, GAP = 8, 40, 56, 42, 4.5          # left x/width, right x/width, vertical gap between rows
+    ta = '\n'.join(f'{EXCL_LABELS[c]}: {k}' for c, k in sorted(n['ta_codes'].items()))
+    ft = '\n'.join(f'{EXCL_LABELS[c]}: {k}' for c, k in sorted(n['ft_ex'].items()))
+    rows = [
+        ('Identification',
+         f'Records identified from databases\n(n = {n["scopus"] + n["openalex"]:,})\n'
+         f'Scopus (n = {n["scopus"]})\nOpenAlex (n = {n["openalex"]:,})',
+         f'Records removed before screening:\nDuplicate records (n = {n["dup"]})\n'
+         f'OpenAlex-only records in journals\nnot indexed in Scopus (n = {n["e9a"]})'),
+        ('Screening', f'Records screened\n(n = {n["screened"]})',
+         f'Records excluded (n = {n["ta_ex"]})\n' + ta),
+        ('Screening', f'Reports sought for retrieval\n(n = {n["sought"]})',
+         f'Reports not retrieved\n(n = {n["not_ret"]})'),
+        ('Screening', f'Reports assessed for eligibility\n(n = {n["assessed"]})',
+         f'Reports excluded (n = {n["ft_ex"].sum()})\n' + ft),
+    ]
+    other = (f'Identified via other methods:\narticle from an earlier search\n'
+             f'not matched by the search strings\n(n = {n["other"]})')
+    incl = f'Studies included in review\n(n = {n["included"]})'
+
+    total = (sum(max(box_h(a), box_h(b)) for _, a, b in rows) + box_h(other) + box_h(incl)
+             + GAP * (len(rows) + 1))
+    fig, ax = plt.subplots(figsize=(8.4, 8.4 * (total + 4) / 100))
+    ax.set_xlim(0, 100)
+    ax.set_ylim(0, total + 4)
     ax.axis('off')
-    L, R, W, WR = 4, 54, 42, 42          # left column x, right column x, widths
-    ta_lines = '\n'.join(f'{EXCL_LABELS[c]}: {k}' for c, k in sorted(n['ta_codes'].items()))
-    ft_lines = '\n'.join(f'{EXCL_LABELS[c]}: {k}' for c, k in sorted(n['ft_ex'].items()))
 
-    # stage headers
-    for y, h, lab in [(88, 15, 'Identification'), (26, 60, 'Screening'), (3, 15, 'Included')]:
-        ax.text(1.2, y + h / 2, lab, rotation=90, ha='center', va='center', fontsize=8.5, color=MUTED,
-                fontweight='bold')
+    y, bands, prev_bottom = total + 2, {}, None
+    for stage, left, right in rows:
+        h = max(box_h(left), box_h(right))
+        bottom = box(ax, L, y, W, left, h=h)
+        box(ax, R, y, WR, right, h=h)
+        arrow(ax, L + W, y - h / 2, R, y - h / 2)
+        if prev_bottom is not None:
+            arrow(ax, L + W / 2, prev_bottom, L + W / 2, y)
+        top = bands.get(stage, (y, None))[0]
+        bands[stage] = (top, bottom)
+        prev_bottom, y = bottom, bottom - GAP
 
-    box(ax, L, 90, W, 13, f'Records identified from databases\n(n = {n["scopus"] + n["openalex"]:,})\n'
-                          f'Scopus (n = {n["scopus"]})\nOpenAlex (n = {n["openalex"]:,})')
-    box(ax, R, 90, WR, 13, f'Records removed before screening:\nDuplicate records (n = {n["dup"]})\n'
-                           f'OpenAlex-only records in journals\nnot indexed in Scopus (n = {n["e9a"]})')
-    arrow(ax, L + W, 96.5, R, 96.5)
+    other_bottom = box(ax, R, y, WR, other, fill='#F3F4F6')
+    y = other_bottom - GAP
+    inc_bottom = box(ax, L, y, W, incl, bold=True)
+    arrow(ax, L + W / 2, prev_bottom, L + W / 2, y)
+    arrow(ax, R + WR / 2, other_bottom, L + W, y - box_h(incl) / 2)
+    bands['Included'] = (y, inc_bottom)
 
-    box(ax, L, 74, W, 8, f'Records screened\n(n = {n["screened"]})')
-    box(ax, R, 68, WR, 20, f'Records excluded (n = {n["ta_ex"]})\n' + ta_lines)
-    arrow(ax, L + W / 2, 90, L + W / 2, 82)
-    arrow(ax, L + W, 78, R, 78)
-
-    box(ax, L, 54, W, 8, f'Reports sought for retrieval\n(n = {n["sought"]})')
-    box(ax, R, 54, WR, 8, f'Reports not retrieved\n(n = {n["not_ret"]})')
-    arrow(ax, L + W / 2, 74, L + W / 2, 62)
-    arrow(ax, L + W, 58, R, 58)
-
-    box(ax, L, 36, W, 10, f'Reports assessed for eligibility\n(n = {n["assessed"]})')
-    box(ax, R, 36, WR, 10, f'Reports excluded (n = {n["ft_ex"].sum()})\n' + ft_lines)
-    arrow(ax, L + W / 2, 54, L + W / 2, 46)
-    arrow(ax, L + W, 41, R, 41)
-
-    box(ax, R, 20, WR, 9, f'Identified via other methods:\narticle from an earlier search not\n'
-                          f'matched by the search strings (n = {n["other"]})', fill='#F3F4F6')
-    box(ax, L, 5, W, 8, f'Studies included in review\n(n = {n["included"]})', bold=True)
-    arrow(ax, L + W / 2, 36, L + W / 2, 13)
-    arrow(ax, R + WR / 2, 20, L + W, 9)
+    for stage, (top, bottom) in bands.items():      # stage labels in a shaded side band
+        ax.add_patch(FancyBboxPatch((1, bottom), 4.5, top - bottom, boxstyle='square,pad=0',
+                                    fc='#E4E7EB', ec='none'))
+        ax.text(3.25, (top + bottom) / 2, stage, rotation=90, ha='center', va='center', fontsize=7.2,
+                color=INK, fontweight='bold')
 
     fig.savefig(OUT / 'Figure1_PRISMA.png', dpi=300, bbox_inches='tight', facecolor='white')
     plt.close(fig)
