@@ -251,6 +251,8 @@ def main():
     (MS / 'manuscript_full.txt').write_text(compiled + '\n\n' + disclosure + '\n\n' + ref_text + '\n', encoding='utf-8')
     (MS / 'reference_list.txt').write_text(ref_text + '\n', encoding='utf-8')
     pd.DataFrame(checks).to_csv(OUT / 'reference_check.csv', index=False, encoding='utf-8-sig')
+    pd.DataFrame([{'tag': t, 'citation': f'{r["intext"]} ({r["ylabel"]})'} for t, r in refs.items()]) \
+        .to_csv(OUT / 'citation_labels.csv', index=False, encoding='utf-8-sig')   # used for Table 3
 
     ck = pd.DataFrame(checks)
     print(f'Citation tags: {len(tags)} ({sum(t.startswith("P") for t in tags)} corpus, '

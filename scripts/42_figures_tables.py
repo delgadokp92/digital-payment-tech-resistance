@@ -1,0 +1,189 @@
+"""
+Figures and tables for the Financial Innovation manuscript (Search 2, 98 articles).
+
+Outputs (results/search2/):
+  Figure1_PRISMA.png            PRISMA 2020 flow diagram (numbers from results/prisma_search2.txt logic)
+  Figure4_bertopic_themes.png   articles reached per BERTopic theme (single series)
+  table3_extraction.csv         Appendix Table 3: one row per article, author-year citation
+  table3_extraction_full.csv    same plus key findings (supplementary material)
+  table4_themes.csv             Table 4: BERTopic theme summary
+"""
+
+import sys, re
+from pathlib import Path
+import pandas as pd
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+from matplotlib.patches import FancyBboxPatch
+
+sys.stdout.reconfigure(encoding='utf-8')
+
+BASE = Path(Path(__file__).resolve().parent.parent)
+OUT  = BASE / 'results' / 'search2'
+INK, MUTED, BAR = '#1F2933', '#52606D', '#2F5D8A'
+plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 9})
+
+EXCL_LABELS = {'E1': 'Adoption-only focus (E1)', 'E2': 'Technical paper (E2)', 'E3': 'Supply-side perspective (E3)',
+               'E4': 'Off-topic or not in English (E4)', 'E5': 'Not a journal article (E5)',
+               'E7': 'Secondary study (E7)', 'E9': 'Unranked journal (E9)'}
+
+
+TERMS = {
+    'IRT framework & barrier typology': 'barrier, risk barrier, image, resistance theory, inhibitors',
+    'Adoption-model framing (TAM/UTAUT/value)': 'unified theory, acceptance, utaut, adoption, value, readiness',
+    'Financial inclusion, equity & exclusion': 'financial inclusion, unbanked, digital wallets, transit, entrepreneurs',
+    'Risk, trust, privacy & security': 'privacy concerns, privacy fatigue, initial trust, privacy paradox',
+    'Status quo, inertia & switching from cash': 'status quo, incumbent, inertia, mooring, switching intention',
+    'Post-adoption resistance: continuance & service failure': 'continuance, discontinuance, local digital, failure',
+    'Cash persistence, partial resistance & full adoption': 'cash, demand, fully adopt, bank customers',
+    'Biometric payment & technology anxiety': 'facial recognition, frmps, stressors, overload',
+    'Contextual shocks & institutions (pandemic, policy, religion)': 'covid, pandemic, demonetization, zakat',
+    'Demographic barriers (age, gender)': 'gender, moderating effect, females',
+}
+
+
+def prisma_numbers():
+    fd = pd.read_csv(BASE / 'corpus' / 'search2_final_decisions.csv')
+    es = pd.read_excel(BASE / 'corpus' / 'eligibility_review.xlsx', sheet_name='Eligibility Search2')
+    scopus, openalex = 389, 1437
+    dup = scopus + openalex - len(fd) + (fd.decided_by == 'Duplicate').sum()
+    e9a = (fd.decided_by == 'E9 journal filter').sum()
+    screened = len(fd) - (fd.decided_by == 'Duplicate').sum() - e9a
+    ta = fd[(fd.final == 'no') & ~fd.decided_by.isin(['E9 journal filter', 'Duplicate'])]
+    ta_codes = ta.final_code.replace({'E2, E3': 'E2'}).value_counts()
+    sought = es[es.ta_decision == 'yes']
+    not_ret = (sought.ft_decision == 'pending').sum()
+    ft_ex = sought[sought.ft_decision == 'no'].ft_code.value_counts()
+    other = 1
+    included = (sought.ft_decision == 'yes').sum() + other
+    return dict(scopus=scopus, openalex=openalex, dup=dup, e9a=e9a, screened=screened, ta_ex=len(ta),
+                ta_codes=ta_codes, sought=len(sought), not_ret=not_ret, assessed=len(sought) - not_ret,
+                ft_ex=ft_ex, other=other, included=included)
+
+
+def box(ax, x, y, w, h, text, fill='white', bold=False):
+    ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle='square,pad=0', fc=fill, ec=INK, lw=0.9))
+    ax.text(x + w / 2, y + h / 2, text, ha='center', va='center', fontsize=8.3, color=INK, wrap=True,
+            fontweight='bold' if bold else 'normal', linespacing=1.35)
+
+
+def arrow(ax, x1, y1, x2, y2):
+    ax.annotate('', xy=(x2, y2), xytext=(x1, y1), arrowprops=dict(arrowstyle='-|>', color=INK, lw=0.9))
+
+
+def figure1(n):
+    fig, ax = plt.subplots(figsize=(8.6, 9.2))
+    ax.set_xlim(0, 60)
+    ax.set_ylim(0, 108)
+    ax.axis('off')
+    L, R, W, WR = 4, 54, 42, 42          # left column x, right column x, widths
+    ta_lines = '\n'.join(f'{EXCL_LABELS[c]}: {k}' for c, k in sorted(n['ta_codes'].items()))
+    ft_lines = '\n'.join(f'{EXCL_LABELS[c]}: {k}' for c, k in sorted(n['ft_ex'].items()))
+
+    # stage headers
+    for y, h, lab in [(88, 15, 'Identification'), (26, 60, 'Screening'), (3, 15, 'Included')]:
+        ax.text(1.2, y + h / 2, lab, rotation=90, ha='center', va='center', fontsize=8.5, color=MUTED,
+                fontweight='bold')
+
+    box(ax, L, 90, W, 13, f'Records identified from databases\n(n = {n["scopus"] + n["openalex"]:,})\n'
+                          f'Scopus (n = {n["scopus"]})\nOpenAlex (n = {n["openalex"]:,})')
+    box(ax, R, 90, WR, 13, f'Records removed before screening:\nDuplicate records (n = {n["dup"]})\n'
+                           f'OpenAlex-only records in journals\nnot indexed in Scopus (n = {n["e9a"]})')
+    arrow(ax, L + W, 96.5, R, 96.5)
+
+    box(ax, L, 74, W, 8, f'Records screened\n(n = {n["screened"]})')
+    box(ax, R, 68, WR, 20, f'Records excluded (n = {n["ta_ex"]})\n' + ta_lines)
+    arrow(ax, L + W / 2, 90, L + W / 2, 82)
+    arrow(ax, L + W, 78, R, 78)
+
+    box(ax, L, 54, W, 8, f'Reports sought for retrieval\n(n = {n["sought"]})')
+    box(ax, R, 54, WR, 8, f'Reports not retrieved\n(n = {n["not_ret"]})')
+    arrow(ax, L + W / 2, 74, L + W / 2, 62)
+    arrow(ax, L + W, 58, R, 58)
+
+    box(ax, L, 36, W, 10, f'Reports assessed for eligibility\n(n = {n["assessed"]})')
+    box(ax, R, 36, WR, 10, f'Reports excluded (n = {n["ft_ex"].sum()})\n' + ft_lines)
+    arrow(ax, L + W / 2, 54, L + W / 2, 46)
+    arrow(ax, L + W, 41, R, 41)
+
+    box(ax, R, 20, WR, 9, f'Identified via other methods:\narticle from an earlier search not\n'
+                          f'matched by the search strings (n = {n["other"]})', fill='#F3F4F6')
+    box(ax, L, 5, W, 8, f'Studies included in review\n(n = {n["included"]})', bold=True)
+    arrow(ax, L + W / 2, 36, L + W / 2, 13)
+    arrow(ax, R + WR / 2, 20, L + W, 9)
+
+    fig.savefig(OUT / 'Figure1_PRISMA.png', dpi=300, bbox_inches='tight', facecolor='white')
+    plt.close(fig)
+
+
+def figure4():
+    t = pd.read_csv(OUT / 'theme_summary.csv').sort_values('Papers')
+    fig, ax = plt.subplots(figsize=(7.6, 4.4))
+    bars = ax.barh(t.Theme, t.Papers, height=0.62, color=BAR, zorder=3)
+    for b, v in zip(bars, t.Papers):
+        ax.text(v + 0.8, b.get_y() + b.get_height() / 2, str(v), va='center', ha='left', fontsize=8.5, color=INK)
+    ax.set_xlabel('Articles with at least one sentence in the theme (of 98)', fontsize=9, color=MUTED)
+    ax.set_xlim(0, 60)
+    ax.grid(axis='x', color='#E4E7EB', lw=0.8, zorder=0)
+    for s in ['top', 'right', 'left']:
+        ax.spines[s].set_visible(False)
+    ax.spines['bottom'].set_color('#9AA5B1')
+    ax.tick_params(axis='y', length=0, labelsize=8.5, colors=INK)
+    ax.tick_params(axis='x', colors=MUTED, labelsize=8)
+    fig.tight_layout()
+    fig.savefig(OUT / 'Figure4_bertopic_themes.png', dpi=300, bbox_inches='tight', facecolor='white')
+    plt.close(fig)
+
+
+def tables():
+    ex = pd.read_excel(BASE / 'corpus' / 'eligibility_review.xlsx', sheet_name='Data Extraction')
+    ex = ex[ex['Search 2 status'].astype(str).str.startswith('included')].copy()
+    cite = dict(pd.read_csv(OUT / 'citation_labels.csv').values)
+    prof = pd.read_csv(OUT / 'paper_profile.csv').set_index('ID')
+    ex['Citation'] = ex.ID.map(cite)
+    ex['Form of resistance'] = ex.ID.map(prof.forms)
+    ex['Country'] = ex.ID.map(prof.countries).fillna('')
+    ex.loc[ex.Country == '', 'Country'] = ex['Country Context']
+    ex['sortkey'] = ex.Citation.str.lower()
+    cols = ['Citation', 'Country', 'Method', 'Sample Size', 'Payment Type', 'Theory Framework',
+            'Form of resistance', 'Resistance Drivers']
+    t3 = ex.sort_values('sortkey')[cols + ['Key Finding']].rename(columns={
+        'Sample Size': 'N', 'Payment Type': 'Payment type', 'Theory Framework': 'Theory',
+        'Resistance Drivers': 'Resistance drivers', 'Key Finding': 'Key finding'})
+    t3 = t3.fillna('').astype(str).replace({'nan': ''})
+    t3.drop(columns=['Key finding']).to_csv(OUT / 'table3_extraction.csv', index=False, encoding='utf-8-sig')
+    t3.to_csv(OUT / 'table3_extraction_full.csv', index=False, encoding='utf-8-sig')
+
+    s = pd.read_csv(OUT / 'theme_summary.csv')
+    # top terms as quoted in Section 4.2; each must occur in the top-12 words of one of the theme's topics
+    tm = pd.read_csv(OUT / 'theme_map.csv')
+    top12 = dict(pd.read_csv(OUT / 'bertopic_topics.csv')[['Topic', 'Top_12_words']].values)
+    for th, words in TERMS.items():
+        vocab = ' | '.join(top12[t] for t in tm[tm.Theme == th].Topic)
+        missing = [w for w in words.split(', ') if w.lower() not in vocab.lower()]
+        assert not missing, f'{th}: terms not in its topics: {missing}'
+    terms = TERMS
+    primary = pd.read_csv(OUT / 'paper_profile.csv').primary_theme.value_counts()
+    t4 = pd.DataFrame({
+        'Theme': s.Theme, 'Topics (n)': s.Topics.str.count(',') + 1, 'Sentences (n)': s.Sentences,
+        'Share of content sentences (%)': s.Pct_content_sentences, 'Articles (n)': s.Papers,
+        'Articles, primary theme (n)': s.Theme.map(primary).fillna(0).astype(int),
+        'Top terms': s.Theme.map(terms)}).sort_values('Articles (n)', ascending=False)
+    t4.to_csv(OUT / 'table4_themes.csv', index=False, encoding='utf-8-sig')
+    return t3, t4
+
+
+def main():
+    n = prisma_numbers()
+    assert n['screened'] - n['ta_ex'] == n['sought'] and n['assessed'] - n['ft_ex'].sum() + n['other'] == n['included'], n
+    figure1(n)
+    figure4()
+    t3, t4 = tables()
+    print({k: (v if not hasattr(v, 'to_dict') else v.to_dict()) for k, v in n.items()})
+    print(f'Table 3: {len(t3)} rows | Table 4: {len(t4)} themes')
+    print(t4.to_string(index=False, max_colwidth=60))
+
+
+if __name__ == '__main__':
+    main()
