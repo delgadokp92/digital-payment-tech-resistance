@@ -1,0 +1,935 @@
+﻿Paper_ID,Sentence_no,Topic,Topic_Label,Theme
+P01,1,8,"covid, 19, covid 19, pandemic, 19 pandemic, payments","Contextual shocks & institutions (pandemic, policy, religion)"
+P01,2,8,"covid, 19, covid 19, pandemic, 19 pandemic, payments","Contextual shocks & institutions (pandemic, policy, religion)"
+P01,3,8,"covid, 19, covid 19, pandemic, 19 pandemic, payments","Contextual shocks & institutions (pandemic, policy, religion)"
+P01,4,-1,Outlier,Outlier
+P01,5,-1,Outlier,Outlier
+P01,6,11,"resistance theory, resistance, innovation resistance, innovation, theory irt, theory",IRT framework & barrier typology
+P01,7,-1,Outlier,Outlier
+P01,8,-1,Outlier,Outlier
+P01,9,12,"limitations, research limitations, limitations implications, studies, implications, implications study",Methodological / generic (not synthesised)
+P02,1,-1,Outlier,Outlier
+P02,2,53,"wallet, innovation, innovation resistance, ann, resistance, barrier",IRT framework & barrier typology
+P02,3,53,"wallet, innovation, innovation resistance, ann, resistance, barrier",IRT framework & barrier typology
+P02,4,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P02,5,53,"wallet, innovation, innovation resistance, ann, resistance, barrier",IRT framework & barrier typology
+P02,6,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P02,7,53,"wallet, innovation, innovation resistance, ann, resistance, barrier",IRT framework & barrier typology
+P02,8,53,"wallet, innovation, innovation resistance, ann, resistance, barrier",IRT framework & barrier typology
+P02,9,53,"wallet, innovation, innovation resistance, ann, resistance, barrier",IRT framework & barrier typology
+P03,1,16,"mobile wallet, wallets, wallet, inhibitors, new technology, inhibitors mobile",IRT framework & barrier typology
+P03,2,16,"mobile wallet, wallets, wallet, inhibitors, new technology, inhibitors mobile",IRT framework & barrier typology
+P03,3,16,"mobile wallet, wallets, wallet, inhibitors, new technology, inhibitors mobile",IRT framework & barrier typology
+P03,4,56,"decision, consumer decision, continued use, consumer, continued, consumers decision",Post-adoption resistance: continuance & service failure
+P03,5,-1,Outlier,Outlier
+P03,6,16,"mobile wallet, wallets, wallet, inhibitors, new technology, inhibitors mobile",IRT framework & barrier typology
+P03,7,-1,Outlier,Outlier
+P04,1,41,"divide, includes, adopt digital, digital, intention fully, mediating","Cash persistence, partial resistance & full adoption"
+P04,2,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P04,3,6,"barrier, barriers, risk barrier, ism, image, value barrier",IRT framework & barrier typology
+P04,4,9,"dpms, adopters, fully adopt, dps, barrier, fully","Cash persistence, partial resistance & full adoption"
+P04,5,45,"bank, attitude, non adoption, adoption intention, adopters, bank customers","Cash persistence, partial resistance & full adoption"
+P04,6,45,"bank, attitude, non adoption, adoption intention, adopters, bank customers","Cash persistence, partial resistance & full adoption"
+P05,1,17,"adoption mobile, mobile, mobile payments, adoption, mobile payment, payments",Adoption-model framing (TAM/UTAUT/value)
+P05,2,39,"unified theory, unified, acceptance, acceptance use, theory acceptance, theory",Adoption-model framing (TAM/UTAUT/value)
+P05,3,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P05,4,46,"structural, structural equation, equation, equation modeling, modeling, data",Methodological / generic (not synthesised)
+P05,5,-1,Outlier,Outlier
+P05,6,-1,Outlier,Outlier
+P05,7,-1,Outlier,Outlier
+P06,1,54,"medical, mobile payment, transactions, payment services, services, mobile",Adoption-model framing (TAM/UTAUT/value)
+P06,2,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P06,3,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P06,4,11,"resistance theory, resistance, innovation resistance, innovation, theory irt, theory",IRT framework & barrier typology
+P06,5,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P06,6,6,"barrier, barriers, risk barrier, ism, image, value barrier",IRT framework & barrier typology
+P06,7,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P06,8,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P06,9,51,"market, educational, increasing, stakeholders, understand, user",Methodological / generic (not synthesised)
+P07,1,23,"cashless, cashless payment, readiness, embrace, purpose research, structures",Adoption-model framing (TAM/UTAUT/value)
+P07,2,23,"cashless, cashless payment, readiness, embrace, purpose research, structures",Adoption-model framing (TAM/UTAUT/value)
+P07,3,28,"demonetization, payment systems, systems, digital payment, au, dps","Contextual shocks & institutions (pandemic, policy, religion)"
+P07,4,28,"demonetization, payment systems, systems, digital payment, au, dps","Contextual shocks & institutions (pandemic, policy, religion)"
+P07,5,9,"dpms, adopters, fully adopt, dps, barrier, fully","Cash persistence, partial resistance & full adoption"
+P07,6,28,"demonetization, payment systems, systems, digital payment, au, dps","Contextual shocks & institutions (pandemic, policy, religion)"
+P08,1,34,"commerce, innovation resistance, innovation, applications, resistance, mobile users",IRT framework & barrier typology
+P08,2,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P08,3,46,"structural, structural equation, equation, equation modeling, modeling, data",Methodological / generic (not synthesised)
+P08,4,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P08,5,8,"covid, 19, covid 19, pandemic, 19 pandemic, payments","Contextual shocks & institutions (pandemic, policy, religion)"
+P08,6,8,"covid, 19, covid 19, pandemic, 19 pandemic, payments","Contextual shocks & institutions (pandemic, policy, religion)"
+P08,7,11,"resistance theory, resistance, innovation resistance, innovation, theory irt, theory",IRT framework & barrier typology
+P09,1,54,"medical, mobile payment, transactions, payment services, services, mobile",Adoption-model framing (TAM/UTAUT/value)
+P09,2,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P09,3,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P09,4,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P09,5,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P09,6,11,"resistance theory, resistance, innovation resistance, innovation, theory irt, theory",IRT framework & barrier typology
+P09,7,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P09,8,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P09,9,5,"adoption, adoption intention, 001, rural, perceived, fit",IRT framework & barrier typology
+P09,10,12,"limitations, research limitations, limitations implications, studies, implications, implications study",Methodological / generic (not synthesised)
+P11,1,8,"covid, 19, covid 19, pandemic, 19 pandemic, payments","Contextual shocks & institutions (pandemic, policy, religion)"
+P11,2,8,"covid, 19, covid 19, pandemic, 19 pandemic, payments","Contextual shocks & institutions (pandemic, policy, religion)"
+P11,3,11,"resistance theory, resistance, innovation resistance, innovation, theory irt, theory",IRT framework & barrier typology
+P11,4,3,"digital, digital payment, digital payments, indonesia, government, payment","Financial inclusion, equity & exclusion"
+P11,5,36,"mixed, qualitative, interviews, approach, semi, semi structured",Methodological / generic (not synthesised)
+P11,6,3,"digital, digital payment, digital payments, indonesia, government, payment","Financial inclusion, equity & exclusion"
+P11,7,6,"barrier, barriers, risk barrier, ism, image, value barrier",IRT framework & barrier typology
+P11,8,40,"irt, development, paper, different, sc, incorporated",IRT framework & barrier typology
+P11,9,3,"digital, digital payment, digital payments, indonesia, government, payment","Financial inclusion, equity & exclusion"
+P12,1,8,"covid, 19, covid 19, pandemic, 19 pandemic, payments","Contextual shocks & institutions (pandemic, policy, religion)"
+P12,2,-1,Outlier,Outlier
+P12,3,17,"adoption mobile, mobile, mobile payments, adoption, mobile payment, payments",Adoption-model framing (TAM/UTAUT/value)
+P12,4,17,"adoption mobile, mobile, mobile payments, adoption, mobile payment, payments",Adoption-model framing (TAM/UTAUT/value)
+P12,5,11,"resistance theory, resistance, innovation resistance, innovation, theory irt, theory",IRT framework & barrier typology
+P12,6,40,"irt, development, paper, different, sc, incorporated",IRT framework & barrier typology
+P12,7,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P12,8,6,"barrier, barriers, risk barrier, ism, image, value barrier",IRT framework & barrier typology
+P12,9,6,"barrier, barriers, risk barrier, ism, image, value barrier",IRT framework & barrier typology
+P12,10,6,"barrier, barriers, risk barrier, ism, image, value barrier",IRT framework & barrier typology
+P12,11,6,"barrier, barriers, risk barrier, ism, image, value barrier",IRT framework & barrier typology
+P12,12,6,"barrier, barriers, risk barrier, ism, image, value barrier",IRT framework & barrier typology
+P12,13,6,"barrier, barriers, risk barrier, ism, image, value barrier",IRT framework & barrier typology
+P12,14,6,"barrier, barriers, risk barrier, ism, image, value barrier",IRT framework & barrier typology
+P12,15,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P12,16,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P12,17,6,"barrier, barriers, risk barrier, ism, image, value barrier",IRT framework & barrier typology
+P12,18,40,"irt, development, paper, different, sc, incorporated",IRT framework & barrier typology
+P13,1,18,"mobile, payment, mobile payment, payment payment, advancement, offer",Adoption-model framing (TAM/UTAUT/value)
+P13,2,4,"continuance, continuance intention, intention, valence, ecrm, opposing",Post-adoption resistance: continuance & service failure
+P13,3,-1,Outlier,Outlier
+P13,4,-1,Outlier,Outlier
+P13,5,11,"resistance theory, resistance, innovation resistance, innovation, theory irt, theory",IRT framework & barrier typology
+P13,6,57,"survey, pay, conducted, mobile payment, currently, payment users",Methodological / generic (not synthesised)
+P13,7,40,"irt, development, paper, different, sc, incorporated",IRT framework & barrier typology
+P13,8,-1,Outlier,Outlier
+P13,9,40,"irt, development, paper, different, sc, incorporated",IRT framework & barrier typology
+P13,10,40,"irt, development, paper, different, sc, incorporated",IRT framework & barrier typology
+P14,1,18,"mobile, payment, mobile payment, payment payment, advancement, offer",Adoption-model framing (TAM/UTAUT/value)
+P14,2,-1,Outlier,Outlier
+P14,3,-1,Outlier,Outlier
+P14,4,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P14,5,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P14,6,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P14,7,34,"commerce, innovation resistance, innovation, applications, resistance, mobile users",IRT framework & barrier typology
+P14,8,11,"resistance theory, resistance, innovation resistance, innovation, theory irt, theory",IRT framework & barrier typology
+P14,9,-1,Outlier,Outlier
+P15,1,34,"commerce, innovation resistance, innovation, applications, resistance, mobile users",IRT framework & barrier typology
+P15,2,35,"india, weavers, participants, collected, states, provinces",Methodological / generic (not synthesised)
+P15,3,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P15,4,-1,Outlier,Outlier
+P15,5,48,"switching, mooring, pull, pull mooring, payment pmp, push pull","Status quo, inertia & switching from cash"
+P15,6,-1,Outlier,Outlier
+P15,7,26,"adopt payment, intention adopt, adoption research, impact, payment, drivers",IRT framework & barrier typology
+P16,1,26,"adopt payment, intention adopt, adoption research, impact, payment, drivers",IRT framework & barrier typology
+P16,2,26,"adopt payment, intention adopt, adoption research, impact, payment, drivers",IRT framework & barrier typology
+P16,3,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P16,4,-1,Outlier,Outlier
+P16,5,39,"unified theory, unified, acceptance, acceptance use, theory acceptance, theory",Adoption-model framing (TAM/UTAUT/value)
+P16,6,35,"india, weavers, participants, collected, states, provinces",Methodological / generic (not synthesised)
+P16,7,57,"survey, pay, conducted, mobile payment, currently, payment users",Methodological / generic (not synthesised)
+P16,8,26,"adopt payment, intention adopt, adoption research, impact, payment, drivers",IRT framework & barrier typology
+P16,9,26,"adopt payment, intention adopt, adoption research, impact, payment, drivers",IRT framework & barrier typology
+P17,1,18,"mobile, payment, mobile payment, payment payment, advancement, offer",Adoption-model framing (TAM/UTAUT/value)
+P17,2,-1,Outlier,Outlier
+P17,3,39,"unified theory, unified, acceptance, acceptance use, theory acceptance, theory",Adoption-model framing (TAM/UTAUT/value)
+P17,4,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P17,5,-1,Outlier,Outlier
+P17,6,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P17,7,59,"interesting, revealed, hypotheses, accepted, internal, investigation",Methodological / generic (not synthesised)
+P17,8,39,"unified theory, unified, acceptance, acceptance use, theory acceptance, theory",Adoption-model framing (TAM/UTAUT/value)
+P17,9,50,"variable, bi, au, utaut, kfz, utaut irt",Adoption-model framing (TAM/UTAUT/value)
+P17,10,-1,Outlier,Outlier
+P18,1,-1,Outlier,Outlier
+P18,2,6,"barrier, barriers, risk barrier, ism, image, value barrier",IRT framework & barrier typology
+P18,3,-1,Outlier,Outlier
+P18,4,35,"india, weavers, participants, collected, states, provinces",Methodological / generic (not synthesised)
+P18,5,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P18,6,-1,Outlier,Outlier
+P18,7,38,"usage image, image, mobile, lack, like, barriers",IRT framework & barrier typology
+P18,8,5,"adoption, adoption intention, 001, rural, perceived, fit",IRT framework & barrier typology
+P18,9,38,"usage image, image, mobile, lack, like, barriers",IRT framework & barrier typology
+P18,10,5,"adoption, adoption intention, 001, rural, perceived, fit",IRT framework & barrier typology
+P18,11,-1,Outlier,Outlier
+P18,12,6,"barrier, barriers, risk barrier, ism, image, value barrier",IRT framework & barrier typology
+P18,13,54,"medical, mobile payment, transactions, payment services, services, mobile",Adoption-model framing (TAM/UTAUT/value)
+P19,1,3,"digital, digital payment, digital payments, indonesia, government, payment","Financial inclusion, equity & exclusion"
+P19,2,3,"digital, digital payment, digital payments, indonesia, government, payment","Financial inclusion, equity & exclusion"
+P19,3,5,"adoption, adoption intention, 001, rural, perceived, fit",IRT framework & barrier typology
+P19,4,3,"digital, digital payment, digital payments, indonesia, government, payment","Financial inclusion, equity & exclusion"
+P19,5,3,"digital, digital payment, digital payments, indonesia, government, payment","Financial inclusion, equity & exclusion"
+P19,6,41,"divide, includes, adopt digital, digital, intention fully, mediating","Cash persistence, partial resistance & full adoption"
+P19,7,3,"digital, digital payment, digital payments, indonesia, government, payment","Financial inclusion, equity & exclusion"
+P19,8,3,"digital, digital payment, digital payments, indonesia, government, payment","Financial inclusion, equity & exclusion"
+P22,1,17,"adoption mobile, mobile, mobile payments, adoption, mobile payment, payments",Adoption-model framing (TAM/UTAUT/value)
+P22,2,38,"usage image, image, mobile, lack, like, barriers",IRT framework & barrier typology
+P22,3,25,"trust, digital payment, initial trust, systems, initial, payment","Risk, trust, privacy & security"
+P22,4,25,"trust, digital payment, initial trust, systems, initial, payment","Risk, trust, privacy & security"
+P22,5,26,"adopt payment, intention adopt, adoption research, impact, payment, drivers",IRT framework & barrier typology
+P22,6,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P22,7,43,"trust, initial trust, initial, quality, perceived, using structural","Risk, trust, privacy & security"
+P22,8,-1,Outlier,Outlier
+P22,9,43,"trust, initial trust, initial, quality, perceived, using structural","Risk, trust, privacy & security"
+P22,10,29,"reasons, continuance, use payment, continuance intention, payment services, reasons continuance",Post-adoption resistance: continuance & service failure
+P22,11,26,"adopt payment, intention adopt, adoption research, impact, payment, drivers",IRT framework & barrier typology
+P23,1,18,"mobile, payment, mobile payment, payment payment, advancement, offer",Adoption-model framing (TAM/UTAUT/value)
+P23,2,-1,Outlier,Outlier
+P23,3,11,"resistance theory, resistance, innovation resistance, innovation, theory irt, theory",IRT framework & barrier typology
+P23,4,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P23,5,-1,Outlier,Outlier
+P23,6,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P23,7,-1,Outlier,Outlier
+P23,8,40,"irt, development, paper, different, sc, incorporated",IRT framework & barrier typology
+P23,9,30,"inertia, mp, effect, intention use, moderating, bias","Status quo, inertia & switching from cash"
+P23,10,-1,Outlier,Outlier
+P23,11,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P23,12,4,"continuance, continuance intention, intention, valence, ecrm, opposing",Post-adoption resistance: continuance & service failure
+P25,1,41,"divide, includes, adopt digital, digital, intention fully, mediating","Cash persistence, partial resistance & full adoption"
+P25,2,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P25,3,45,"bank, attitude, non adoption, adoption intention, adopters, bank customers","Cash persistence, partial resistance & full adoption"
+P25,4,9,"dpms, adopters, fully adopt, dps, barrier, fully","Cash persistence, partial resistance & full adoption"
+P25,5,9,"dpms, adopters, fully adopt, dps, barrier, fully","Cash persistence, partial resistance & full adoption"
+P25,6,9,"dpms, adopters, fully adopt, dps, barrier, fully","Cash persistence, partial resistance & full adoption"
+P25,7,9,"dpms, adopters, fully adopt, dps, barrier, fully","Cash persistence, partial resistance & full adoption"
+P25,8,9,"dpms, adopters, fully adopt, dps, barrier, fully","Cash persistence, partial resistance & full adoption"
+P25,9,9,"dpms, adopters, fully adopt, dps, barrier, fully","Cash persistence, partial resistance & full adoption"
+P26,1,17,"adoption mobile, mobile, mobile payments, adoption, mobile payment, payments",Adoption-model framing (TAM/UTAUT/value)
+P26,2,4,"continuance, continuance intention, intention, valence, ecrm, opposing",Post-adoption resistance: continuance & service failure
+P26,3,29,"reasons, continuance, use payment, continuance intention, payment services, reasons continuance",Post-adoption resistance: continuance & service failure
+P26,4,-1,Outlier,Outlier
+P26,5,58,"data, pls sem, pls, empirically, analysis carried, collect data",Methodological / generic (not synthesised)
+P26,6,4,"continuance, continuance intention, intention, valence, ecrm, opposing",Post-adoption resistance: continuance & service failure
+P26,7,4,"continuance, continuance intention, intention, valence, ecrm, opposing",Post-adoption resistance: continuance & service failure
+P26,8,29,"reasons, continuance, use payment, continuance intention, payment services, reasons continuance",Post-adoption resistance: continuance & service failure
+P27,1,-1,Outlier,Outlier
+P27,2,23,"cashless, cashless payment, readiness, embrace, purpose research, structures",Adoption-model framing (TAM/UTAUT/value)
+P27,3,-1,Outlier,Outlier
+P27,4,-1,Outlier,Outlier
+P27,5,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P27,6,23,"cashless, cashless payment, readiness, embrace, purpose research, structures",Adoption-model framing (TAM/UTAUT/value)
+P27,7,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P27,8,6,"barrier, barriers, risk barrier, ism, image, value barrier",IRT framework & barrier typology
+P27,9,6,"barrier, barriers, risk barrier, ism, image, value barrier",IRT framework & barrier typology
+P27,10,6,"barrier, barriers, risk barrier, ism, image, value barrier",IRT framework & barrier typology
+P27,11,-1,Outlier,Outlier
+P27,12,3,"digital, digital payment, digital payments, indonesia, government, payment","Financial inclusion, equity & exclusion"
+P27,13,3,"digital, digital payment, digital payments, indonesia, government, payment","Financial inclusion, equity & exclusion"
+P29,1,31,"fintech, rural, digitalization, contexts, education, global","Financial inclusion, equity & exclusion"
+P29,2,13,"inclusion, financial inclusion, financial, development, economic, reducing","Financial inclusion, equity & exclusion"
+P29,3,7,"digital, digital wallets, digital wallet, wallets, financial, unbanked","Financial inclusion, equity & exclusion"
+P29,4,31,"fintech, rural, digitalization, contexts, education, global","Financial inclusion, equity & exclusion"
+P29,5,31,"fintech, rural, digitalization, contexts, education, global","Financial inclusion, equity & exclusion"
+P29,6,-1,Outlier,Outlier
+P29,7,31,"fintech, rural, digitalization, contexts, education, global","Financial inclusion, equity & exclusion"
+P29,8,31,"fintech, rural, digitalization, contexts, education, global","Financial inclusion, equity & exclusion"
+P29,9,3,"digital, digital payment, digital payments, indonesia, government, payment","Financial inclusion, equity & exclusion"
+P29,10,31,"fintech, rural, digitalization, contexts, education, global","Financial inclusion, equity & exclusion"
+P29,11,13,"inclusion, financial inclusion, financial, development, economic, reducing","Financial inclusion, equity & exclusion"
+P30,1,25,"trust, digital payment, initial trust, systems, initial, payment","Risk, trust, privacy & security"
+P30,2,-1,Outlier,Outlier
+P30,3,-1,Outlier,Outlier
+P30,4,43,"trust, initial trust, initial, quality, perceived, using structural","Risk, trust, privacy & security"
+P30,5,-1,Outlier,Outlier
+P30,6,43,"trust, initial trust, initial, quality, perceived, using structural","Risk, trust, privacy & security"
+P30,7,-1,Outlier,Outlier
+P30,8,7,"digital, digital wallets, digital wallet, wallets, financial, unbanked","Financial inclusion, equity & exclusion"
+P31,1,3,"digital, digital payment, digital payments, indonesia, government, payment","Financial inclusion, equity & exclusion"
+P31,2,25,"trust, digital payment, initial trust, systems, initial, payment","Risk, trust, privacy & security"
+P31,3,44,"entrepreneurs, malaysia, low, women, technology adoption, low income","Financial inclusion, equity & exclusion"
+P31,4,3,"digital, digital payment, digital payments, indonesia, government, payment","Financial inclusion, equity & exclusion"
+P31,5,3,"digital, digital payment, digital payments, indonesia, government, payment","Financial inclusion, equity & exclusion"
+P31,6,39,"unified theory, unified, acceptance, acceptance use, theory acceptance, theory",Adoption-model framing (TAM/UTAUT/value)
+P31,7,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P31,8,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P31,9,25,"trust, digital payment, initial trust, systems, initial, payment","Risk, trust, privacy & security"
+P31,10,3,"digital, digital payment, digital payments, indonesia, government, payment","Financial inclusion, equity & exclusion"
+P31,11,3,"digital, digital payment, digital payments, indonesia, government, payment","Financial inclusion, equity & exclusion"
+P32,1,44,"entrepreneurs, malaysia, low, women, technology adoption, low income","Financial inclusion, equity & exclusion"
+P32,2,44,"entrepreneurs, malaysia, low, women, technology adoption, low income","Financial inclusion, equity & exclusion"
+P32,3,44,"entrepreneurs, malaysia, low, women, technology adoption, low income","Financial inclusion, equity & exclusion"
+P32,4,44,"entrepreneurs, malaysia, low, women, technology adoption, low income","Financial inclusion, equity & exclusion"
+P32,5,-1,Outlier,Outlier
+P32,6,44,"entrepreneurs, malaysia, low, women, technology adoption, low income","Financial inclusion, equity & exclusion"
+P32,7,-1,Outlier,Outlier
+P32,8,8,"covid, 19, covid 19, pandemic, 19 pandemic, payments","Contextual shocks & institutions (pandemic, policy, religion)"
+P32,9,-1,Outlier,Outlier
+P32,10,38,"usage image, image, mobile, lack, like, barriers",IRT framework & barrier typology
+P32,11,44,"entrepreneurs, malaysia, low, women, technology adoption, low income","Financial inclusion, equity & exclusion"
+P32,12,44,"entrepreneurs, malaysia, low, women, technology adoption, low income","Financial inclusion, equity & exclusion"
+P33,1,-1,Outlier,Outlier
+P33,2,16,"mobile wallet, wallets, wallet, inhibitors, new technology, inhibitors mobile",IRT framework & barrier typology
+P33,3,16,"mobile wallet, wallets, wallet, inhibitors, new technology, inhibitors mobile",IRT framework & barrier typology
+P33,4,16,"mobile wallet, wallets, wallet, inhibitors, new technology, inhibitors mobile",IRT framework & barrier typology
+P33,5,16,"mobile wallet, wallets, wallet, inhibitors, new technology, inhibitors mobile",IRT framework & barrier typology
+P33,6,16,"mobile wallet, wallets, wallet, inhibitors, new technology, inhibitors mobile",IRT framework & barrier typology
+P33,7,16,"mobile wallet, wallets, wallet, inhibitors, new technology, inhibitors mobile",IRT framework & barrier typology
+P33,8,16,"mobile wallet, wallets, wallet, inhibitors, new technology, inhibitors mobile",IRT framework & barrier typology
+P34,1,37,"contactless payment, contactless, paradox, privacy paradox, personalization privacy, personalization","Risk, trust, privacy & security"
+P34,2,37,"contactless payment, contactless, paradox, privacy paradox, personalization privacy, personalization","Risk, trust, privacy & security"
+P34,3,37,"contactless payment, contactless, paradox, privacy paradox, personalization privacy, personalization","Risk, trust, privacy & security"
+P34,4,37,"contactless payment, contactless, paradox, privacy paradox, personalization privacy, personalization","Risk, trust, privacy & security"
+P34,5,21,"privacy, privacy concerns, privacy fatigue, control, concerns privacy, fatigue","Risk, trust, privacy & security"
+P34,6,21,"privacy, privacy concerns, privacy fatigue, control, concerns privacy, fatigue","Risk, trust, privacy & security"
+P34,7,21,"privacy, privacy concerns, privacy fatigue, control, concerns privacy, fatigue","Risk, trust, privacy & security"
+P34,8,12,"limitations, research limitations, limitations implications, studies, implications, implications study",Methodological / generic (not synthesised)
+P34,9,37,"contactless payment, contactless, paradox, privacy paradox, personalization privacy, personalization","Risk, trust, privacy & security"
+P34,10,37,"contactless payment, contactless, paradox, privacy paradox, personalization privacy, personalization","Risk, trust, privacy & security"
+P34,11,-1,Outlier,Outlier
+P34,12,-1,Outlier,Outlier
+P34,13,37,"contactless payment, contactless, paradox, privacy paradox, personalization privacy, personalization","Risk, trust, privacy & security"
+P34,14,37,"contactless payment, contactless, paradox, privacy paradox, personalization privacy, personalization","Risk, trust, privacy & security"
+P35,1,-1,Outlier,Outlier
+P35,2,-1,Outlier,Outlier
+P35,3,55,"risk barriers, risk, functional, facilitators barriers, psychological, functional psychological",IRT framework & barrier typology
+P35,4,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P35,5,55,"risk barriers, risk, functional, facilitators barriers, psychological, functional psychological",IRT framework & barrier typology
+P35,6,14,"mobile payment, mobile, quo, status quo, status, incumbent","Status quo, inertia & switching from cash"
+P35,7,38,"usage image, image, mobile, lack, like, barriers",IRT framework & barrier typology
+P35,8,14,"mobile payment, mobile, quo, status quo, status, incumbent","Status quo, inertia & switching from cash"
+P35,9,52,"smartphone, probability, rely, internet, impacts, adults","Financial inclusion, equity & exclusion"
+P36,1,3,"digital, digital payment, digital payments, indonesia, government, payment","Financial inclusion, equity & exclusion"
+P36,2,5,"adoption, adoption intention, 001, rural, perceived, fit",IRT framework & barrier typology
+P36,3,5,"adoption, adoption intention, 001, rural, perceived, fit",IRT framework & barrier typology
+P36,4,5,"adoption, adoption intention, 001, rural, perceived, fit",IRT framework & barrier typology
+P36,5,5,"adoption, adoption intention, 001, rural, perceived, fit",IRT framework & barrier typology
+P36,6,51,"market, educational, increasing, stakeholders, understand, user",Methodological / generic (not synthesised)
+P37,1,-1,Outlier,Outlier
+P37,2,39,"unified theory, unified, acceptance, acceptance use, theory acceptance, theory",Adoption-model framing (TAM/UTAUT/value)
+P37,3,-1,Outlier,Outlier
+P37,4,46,"structural, structural equation, equation, equation modeling, modeling, data",Methodological / generic (not synthesised)
+P37,5,43,"trust, initial trust, initial, quality, perceived, using structural","Risk, trust, privacy & security"
+P37,6,31,"fintech, rural, digitalization, contexts, education, global","Financial inclusion, equity & exclusion"
+P37,7,43,"trust, initial trust, initial, quality, perceived, using structural","Risk, trust, privacy & security"
+P37,8,31,"fintech, rural, digitalization, contexts, education, global","Financial inclusion, equity & exclusion"
+P37,9,7,"digital, digital wallets, digital wallet, wallets, financial, unbanked","Financial inclusion, equity & exclusion"
+P38,1,-1,Outlier,Outlier
+P38,2,41,"divide, includes, adopt digital, digital, intention fully, mediating","Cash persistence, partial resistance & full adoption"
+P38,3,45,"bank, attitude, non adoption, adoption intention, adopters, bank customers","Cash persistence, partial resistance & full adoption"
+P38,4,58,"data, pls sem, pls, empirically, analysis carried, collect data",Methodological / generic (not synthesised)
+P38,5,6,"barrier, barriers, risk barrier, ism, image, value barrier",IRT framework & barrier typology
+P38,6,9,"dpms, adopters, fully adopt, dps, barrier, fully","Cash persistence, partial resistance & full adoption"
+P38,7,-1,Outlier,Outlier
+P38,8,28,"demonetization, payment systems, systems, digital payment, au, dps","Contextual shocks & institutions (pandemic, policy, religion)"
+P38,9,9,"dpms, adopters, fully adopt, dps, barrier, fully","Cash persistence, partial resistance & full adoption"
+P39,1,15,"facial, recognition, facial recognition, payment frp, frp, payment",Biometric payment & technology anxiety
+P39,2,19,"frp, frp use, privacy, privacy risk, resistance frp, information","Risk, trust, privacy & security"
+P39,3,-1,Outlier,Outlier
+P39,4,-1,Outlier,Outlier
+P39,5,-1,Outlier,Outlier
+P39,6,3,"digital, digital payment, digital payments, indonesia, government, payment","Financial inclusion, equity & exclusion"
+P39,7,5,"adoption, adoption intention, 001, rural, perceived, fit",IRT framework & barrier typology
+P40,1,15,"facial, recognition, facial recognition, payment frp, frp, payment",Biometric payment & technology anxiety
+P40,2,18,"mobile, payment, mobile payment, payment payment, advancement, offer",Adoption-model framing (TAM/UTAUT/value)
+P40,3,4,"continuance, continuance intention, intention, valence, ecrm, opposing",Post-adoption resistance: continuance & service failure
+P40,4,4,"continuance, continuance intention, intention, valence, ecrm, opposing",Post-adoption resistance: continuance & service failure
+P40,5,-1,Outlier,Outlier
+P40,6,-1,Outlier,Outlier
+P40,7,19,"frp, frp use, privacy, privacy risk, resistance frp, information","Risk, trust, privacy & security"
+P40,8,4,"continuance, continuance intention, intention, valence, ecrm, opposing",Post-adoption resistance: continuance & service failure
+P40,9,-1,Outlier,Outlier
+P40,10,19,"frp, frp use, privacy, privacy risk, resistance frp, information","Risk, trust, privacy & security"
+P40,11,-1,Outlier,Outlier
+P40,12,-1,Outlier,Outlier
+P41,1,18,"mobile, payment, mobile payment, payment payment, advancement, offer",Adoption-model framing (TAM/UTAUT/value)
+P41,2,8,"covid, 19, covid 19, pandemic, 19 pandemic, payments","Contextual shocks & institutions (pandemic, policy, religion)"
+P41,3,55,"risk barriers, risk, functional, facilitators barriers, psychological, functional psychological",IRT framework & barrier typology
+P41,4,55,"risk barriers, risk, functional, facilitators barriers, psychological, functional psychological",IRT framework & barrier typology
+P41,5,10,"cash, electronic, additional, consumers, demand, option","Cash persistence, partial resistance & full adoption"
+P41,6,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P41,7,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P41,8,55,"risk barriers, risk, functional, facilitators barriers, psychological, functional psychological",IRT framework & barrier typology
+P41,9,45,"bank, attitude, non adoption, adoption intention, adopters, bank customers","Cash persistence, partial resistance & full adoption"
+P41,10,45,"bank, attitude, non adoption, adoption intention, adopters, bank customers","Cash persistence, partial resistance & full adoption"
+P41,11,55,"risk barriers, risk, functional, facilitators barriers, psychological, functional psychological",IRT framework & barrier typology
+P41,12,45,"bank, attitude, non adoption, adoption intention, adopters, bank customers","Cash persistence, partial resistance & full adoption"
+P42,1,60,"weavers, digital banking, banking, small, responsible, smartphones","Financial inclusion, equity & exclusion"
+P42,2,25,"trust, digital payment, initial trust, systems, initial, payment","Risk, trust, privacy & security"
+P42,3,60,"weavers, digital banking, banking, small, responsible, smartphones","Financial inclusion, equity & exclusion"
+P42,4,60,"weavers, digital banking, banking, small, responsible, smartphones","Financial inclusion, equity & exclusion"
+P42,5,60,"weavers, digital banking, banking, small, responsible, smartphones","Financial inclusion, equity & exclusion"
+P42,6,35,"india, weavers, participants, collected, states, provinces",Methodological / generic (not synthesised)
+P42,7,60,"weavers, digital banking, banking, small, responsible, smartphones","Financial inclusion, equity & exclusion"
+P43,1,54,"medical, mobile payment, transactions, payment services, services, mobile",Adoption-model framing (TAM/UTAUT/value)
+P43,2,8,"covid, 19, covid 19, pandemic, 19 pandemic, payments","Contextual shocks & institutions (pandemic, policy, religion)"
+P43,3,8,"covid, 19, covid 19, pandemic, 19 pandemic, payments","Contextual shocks & institutions (pandemic, policy, religion)"
+P43,4,23,"cashless, cashless payment, readiness, embrace, purpose research, structures",Adoption-model framing (TAM/UTAUT/value)
+P43,5,4,"continuance, continuance intention, intention, valence, ecrm, opposing",Post-adoption resistance: continuance & service failure
+P43,6,4,"continuance, continuance intention, intention, valence, ecrm, opposing",Post-adoption resistance: continuance & service failure
+P43,7,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P43,8,-1,Outlier,Outlier
+P43,9,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P43,10,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P43,11,56,"decision, consumer decision, continued use, consumer, continued, consumers decision",Post-adoption resistance: continuance & service failure
+P43,12,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P43,13,56,"decision, consumer decision, continued use, consumer, continued, consumers decision",Post-adoption resistance: continuance & service failure
+P44,1,41,"divide, includes, adopt digital, digital, intention fully, mediating","Cash persistence, partial resistance & full adoption"
+P44,2,45,"bank, attitude, non adoption, adoption intention, adopters, bank customers","Cash persistence, partial resistance & full adoption"
+P44,3,42,"regression, hypotheses, responses, sample, analysis, data",Methodological / generic (not synthesised)
+P44,4,9,"dpms, adopters, fully adopt, dps, barrier, fully","Cash persistence, partial resistance & full adoption"
+P44,5,9,"dpms, adopters, fully adopt, dps, barrier, fully","Cash persistence, partial resistance & full adoption"
+P44,6,9,"dpms, adopters, fully adopt, dps, barrier, fully","Cash persistence, partial resistance & full adoption"
+P44,7,9,"dpms, adopters, fully adopt, dps, barrier, fully","Cash persistence, partial resistance & full adoption"
+P44,8,9,"dpms, adopters, fully adopt, dps, barrier, fully","Cash persistence, partial resistance & full adoption"
+P49,1,22,"transit, riders, fare, cash, use cash, number","Financial inclusion, equity & exclusion"
+P49,2,52,"smartphone, probability, rely, internet, impacts, adults","Financial inclusion, equity & exclusion"
+P49,3,22,"transit, riders, fare, cash, use cash, number","Financial inclusion, equity & exclusion"
+P49,4,22,"transit, riders, fare, cash, use cash, number","Financial inclusion, equity & exclusion"
+P49,5,22,"transit, riders, fare, cash, use cash, number","Financial inclusion, equity & exclusion"
+P49,6,22,"transit, riders, fare, cash, use cash, number","Financial inclusion, equity & exclusion"
+P49,7,22,"transit, riders, fare, cash, use cash, number","Financial inclusion, equity & exclusion"
+P49,8,-1,Outlier,Outlier
+P49,9,52,"smartphone, probability, rely, internet, impacts, adults","Financial inclusion, equity & exclusion"
+P49,10,22,"transit, riders, fare, cash, use cash, number","Financial inclusion, equity & exclusion"
+P57,1,61,"academic, push pull, push, intention switch, switch mobile, students","Status quo, inertia & switching from cash"
+P57,2,24,"switching, switching intention, factors, mooring, pull, pull factors","Status quo, inertia & switching from cash"
+P57,3,35,"india, weavers, participants, collected, states, provinces",Methodological / generic (not synthesised)
+P57,4,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P57,5,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P57,6,61,"academic, push pull, push, intention switch, switch mobile, students","Status quo, inertia & switching from cash"
+P57,7,61,"academic, push pull, push, intention switch, switch mobile, students","Status quo, inertia & switching from cash"
+P57,8,61,"academic, push pull, push, intention switch, switch mobile, students","Status quo, inertia & switching from cash"
+P58,1,10,"cash, electronic, additional, consumers, demand, option","Cash persistence, partial resistance & full adoption"
+P58,2,10,"cash, electronic, additional, consumers, demand, option","Cash persistence, partial resistance & full adoption"
+P58,3,10,"cash, electronic, additional, consumers, demand, option","Cash persistence, partial resistance & full adoption"
+P58,4,10,"cash, electronic, additional, consumers, demand, option","Cash persistence, partial resistance & full adoption"
+P58,5,10,"cash, electronic, additional, consumers, demand, option","Cash persistence, partial resistance & full adoption"
+P58,6,42,"regression, hypotheses, responses, sample, analysis, data",Methodological / generic (not synthesised)
+P58,7,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P58,8,10,"cash, electronic, additional, consumers, demand, option","Cash persistence, partial resistance & full adoption"
+P58,9,10,"cash, electronic, additional, consumers, demand, option","Cash persistence, partial resistance & full adoption"
+P58,10,3,"digital, digital payment, digital payments, indonesia, government, payment","Financial inclusion, equity & exclusion"
+P58,11,10,"cash, electronic, additional, consumers, demand, option","Cash persistence, partial resistance & full adoption"
+P59,1,7,"digital, digital wallets, digital wallet, wallets, financial, unbanked","Financial inclusion, equity & exclusion"
+P59,2,7,"digital, digital wallets, digital wallet, wallets, financial, unbanked","Financial inclusion, equity & exclusion"
+P59,3,25,"trust, digital payment, initial trust, systems, initial, payment","Risk, trust, privacy & security"
+P59,4,-1,Outlier,Outlier
+P59,5,-1,Outlier,Outlier
+P59,6,-1,Outlier,Outlier
+P59,7,5,"adoption, adoption intention, 001, rural, perceived, fit",IRT framework & barrier typology
+P59,8,24,"switching, switching intention, factors, mooring, pull, pull factors","Status quo, inertia & switching from cash"
+P60,1,16,"mobile wallet, wallets, wallet, inhibitors, new technology, inhibitors mobile",IRT framework & barrier typology
+P60,2,16,"mobile wallet, wallets, wallet, inhibitors, new technology, inhibitors mobile",IRT framework & barrier typology
+P60,3,16,"mobile wallet, wallets, wallet, inhibitors, new technology, inhibitors mobile",IRT framework & barrier typology
+P60,4,32,"gender, moderating effect, mobile wallet, females, moderating, women","Demographic barriers (age, gender)"
+P60,5,12,"limitations, research limitations, limitations implications, studies, implications, implications study",Methodological / generic (not synthesised)
+P60,6,35,"india, weavers, participants, collected, states, provinces",Methodological / generic (not synthesised)
+P60,7,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P60,8,30,"inertia, mp, effect, intention use, moderating, bias","Status quo, inertia & switching from cash"
+P60,9,16,"mobile wallet, wallets, wallet, inhibitors, new technology, inhibitors mobile",IRT framework & barrier typology
+P60,10,32,"gender, moderating effect, mobile wallet, females, moderating, women","Demographic barriers (age, gender)"
+P60,11,32,"gender, moderating effect, mobile wallet, females, moderating, women","Demographic barriers (age, gender)"
+P61,1,-1,Outlier,Outlier
+P61,2,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P61,3,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P61,4,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P61,5,36,"mixed, qualitative, interviews, approach, semi, semi structured",Methodological / generic (not synthesised)
+P61,6,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P61,7,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P61,8,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P61,9,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P61,10,5,"adoption, adoption intention, 001, rural, perceived, fit",IRT framework & barrier typology
+P61,11,40,"irt, development, paper, different, sc, incorporated",IRT framework & barrier typology
+P61,12,13,"inclusion, financial inclusion, financial, development, economic, reducing","Financial inclusion, equity & exclusion"
+P62,1,-1,Outlier,Outlier
+P62,2,47,"phase, transaction, negative, user experience, failure, recommendation",Post-adoption resistance: continuance & service failure
+P62,3,-1,Outlier,Outlier
+P62,4,47,"phase, transaction, negative, user experience, failure, recommendation",Post-adoption resistance: continuance & service failure
+P62,5,47,"phase, transaction, negative, user experience, failure, recommendation",Post-adoption resistance: continuance & service failure
+P62,6,47,"phase, transaction, negative, user experience, failure, recommendation",Post-adoption resistance: continuance & service failure
+P62,7,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P62,8,47,"phase, transaction, negative, user experience, failure, recommendation",Post-adoption resistance: continuance & service failure
+P63,1,-1,Outlier,Outlier
+P63,2,-1,Outlier,Outlier
+P63,3,35,"india, weavers, participants, collected, states, provinces",Methodological / generic (not synthesised)
+P63,4,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P63,5,-1,Outlier,Outlier
+P63,6,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P63,7,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P63,8,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P63,9,8,"covid, 19, covid 19, pandemic, 19 pandemic, payments","Contextual shocks & institutions (pandemic, policy, religion)"
+P63,10,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P63,11,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P63,12,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P64,1,14,"mobile payment, mobile, quo, status quo, status, incumbent","Status quo, inertia & switching from cash"
+P64,2,30,"inertia, mp, effect, intention use, moderating, bias","Status quo, inertia & switching from cash"
+P64,3,30,"inertia, mp, effect, intention use, moderating, bias","Status quo, inertia & switching from cash"
+P64,4,30,"inertia, mp, effect, intention use, moderating, bias","Status quo, inertia & switching from cash"
+P64,5,30,"inertia, mp, effect, intention use, moderating, bias","Status quo, inertia & switching from cash"
+P64,6,14,"mobile payment, mobile, quo, status quo, status, incumbent","Status quo, inertia & switching from cash"
+P65,1,15,"facial, recognition, facial recognition, payment frp, frp, payment",Biometric payment & technology anxiety
+P65,2,5,"adoption, adoption intention, 001, rural, perceived, fit",IRT framework & barrier typology
+P65,3,56,"decision, consumer decision, continued use, consumer, continued, consumers decision",Post-adoption resistance: continuance & service failure
+P65,4,-1,Outlier,Outlier
+P65,5,36,"mixed, qualitative, interviews, approach, semi, semi structured",Methodological / generic (not synthesised)
+P65,6,-1,Outlier,Outlier
+P65,7,51,"market, educational, increasing, stakeholders, understand, user",Methodological / generic (not synthesised)
+P66,1,61,"academic, push pull, push, intention switch, switch mobile, students","Status quo, inertia & switching from cash"
+P66,2,48,"switching, mooring, pull, pull mooring, payment pmp, push pull","Status quo, inertia & switching from cash"
+P66,3,58,"data, pls sem, pls, empirically, analysis carried, collect data",Methodological / generic (not synthesised)
+P66,4,-1,Outlier,Outlier
+P66,5,25,"trust, digital payment, initial trust, systems, initial, payment","Risk, trust, privacy & security"
+P66,6,-1,Outlier,Outlier
+P66,7,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P67,1,32,"gender, moderating effect, mobile wallet, females, moderating, women","Demographic barriers (age, gender)"
+P67,2,32,"gender, moderating effect, mobile wallet, females, moderating, women","Demographic barriers (age, gender)"
+P67,3,5,"adoption, adoption intention, 001, rural, perceived, fit",IRT framework & barrier typology
+P67,4,32,"gender, moderating effect, mobile wallet, females, moderating, women","Demographic barriers (age, gender)"
+P67,5,32,"gender, moderating effect, mobile wallet, females, moderating, women","Demographic barriers (age, gender)"
+P67,6,32,"gender, moderating effect, mobile wallet, females, moderating, women","Demographic barriers (age, gender)"
+P68,1,15,"facial, recognition, facial recognition, payment frp, frp, payment",Biometric payment & technology anxiety
+P68,2,19,"frp, frp use, privacy, privacy risk, resistance frp, information","Risk, trust, privacy & security"
+P68,3,-1,Outlier,Outlier
+P68,4,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P68,5,-1,Outlier,Outlier
+P68,6,-1,Outlier,Outlier
+P68,7,19,"frp, frp use, privacy, privacy risk, resistance frp, information","Risk, trust, privacy & security"
+P69,1,15,"facial, recognition, facial recognition, payment frp, frp, payment",Biometric payment & technology anxiety
+P69,2,21,"privacy, privacy concerns, privacy fatigue, control, concerns privacy, fatigue","Risk, trust, privacy & security"
+P69,3,36,"mixed, qualitative, interviews, approach, semi, semi structured",Methodological / generic (not synthesised)
+P69,4,21,"privacy, privacy concerns, privacy fatigue, control, concerns privacy, fatigue","Risk, trust, privacy & security"
+P69,5,42,"regression, hypotheses, responses, sample, analysis, data",Methodological / generic (not synthesised)
+P69,6,21,"privacy, privacy concerns, privacy fatigue, control, concerns privacy, fatigue","Risk, trust, privacy & security"
+P69,7,19,"frp, frp use, privacy, privacy risk, resistance frp, information","Risk, trust, privacy & security"
+P70,1,3,"digital, digital payment, digital payments, indonesia, government, payment","Financial inclusion, equity & exclusion"
+P70,2,36,"mixed, qualitative, interviews, approach, semi, semi structured",Methodological / generic (not synthesised)
+P70,3,9,"dpms, adopters, fully adopt, dps, barrier, fully","Cash persistence, partial resistance & full adoption"
+P70,4,41,"divide, includes, adopt digital, digital, intention fully, mediating","Cash persistence, partial resistance & full adoption"
+P70,5,12,"limitations, research limitations, limitations implications, studies, implications, implications study",Methodological / generic (not synthesised)
+P70,6,9,"dpms, adopters, fully adopt, dps, barrier, fully","Cash persistence, partial resistance & full adoption"
+P70,7,-1,Outlier,Outlier
+P70,8,-1,Outlier,Outlier
+P70,9,-1,Outlier,Outlier
+P70,10,9,"dpms, adopters, fully adopt, dps, barrier, fully","Cash persistence, partial resistance & full adoption"
+P71,1,15,"facial, recognition, facial recognition, payment frp, frp, payment",Biometric payment & technology anxiety
+P71,2,-1,Outlier,Outlier
+P71,3,21,"privacy, privacy concerns, privacy fatigue, control, concerns privacy, fatigue","Risk, trust, privacy & security"
+P71,4,-1,Outlier,Outlier
+P71,5,15,"facial, recognition, facial recognition, payment frp, frp, payment",Biometric payment & technology anxiety
+P71,6,30,"inertia, mp, effect, intention use, moderating, bias","Status quo, inertia & switching from cash"
+P72,1,17,"adoption mobile, mobile, mobile payments, adoption, mobile payment, payments",Adoption-model framing (TAM/UTAUT/value)
+P72,2,-1,Outlier,Outlier
+P72,3,11,"resistance theory, resistance, innovation resistance, innovation, theory irt, theory",IRT framework & barrier typology
+P72,4,6,"barrier, barriers, risk barrier, ism, image, value barrier",IRT framework & barrier typology
+P72,5,6,"barrier, barriers, risk barrier, ism, image, value barrier",IRT framework & barrier typology
+P72,6,42,"regression, hypotheses, responses, sample, analysis, data",Methodological / generic (not synthesised)
+P72,7,59,"interesting, revealed, hypotheses, accepted, internal, investigation",Methodological / generic (not synthesised)
+P72,8,38,"usage image, image, mobile, lack, like, barriers",IRT framework & barrier typology
+P72,9,6,"barrier, barriers, risk barrier, ism, image, value barrier",IRT framework & barrier typology
+P72,10,38,"usage image, image, mobile, lack, like, barriers",IRT framework & barrier typology
+P72,11,5,"adoption, adoption intention, 001, rural, perceived, fit",IRT framework & barrier typology
+P72,12,17,"adoption mobile, mobile, mobile payments, adoption, mobile payment, payments",Adoption-model framing (TAM/UTAUT/value)
+P72,13,-1,Outlier,Outlier
+P72,14,17,"adoption mobile, mobile, mobile payments, adoption, mobile payment, payments",Adoption-model framing (TAM/UTAUT/value)
+P72,15,-1,Outlier,Outlier
+P72,16,34,"commerce, innovation resistance, innovation, applications, resistance, mobile users",IRT framework & barrier typology
+P72,17,32,"gender, moderating effect, mobile wallet, females, moderating, women","Demographic barriers (age, gender)"
+P73,1,15,"facial, recognition, facial recognition, payment frp, frp, payment",Biometric payment & technology anxiety
+P73,2,15,"facial, recognition, facial recognition, payment frp, frp, payment",Biometric payment & technology anxiety
+P73,3,62,"frmps, mechanism, stressors, overload, underlying, outcome",Biometric payment & technology anxiety
+P73,4,62,"frmps, mechanism, stressors, overload, underlying, outcome",Biometric payment & technology anxiety
+P73,5,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P73,6,62,"frmps, mechanism, stressors, overload, underlying, outcome",Biometric payment & technology anxiety
+P73,7,-1,Outlier,Outlier
+P73,8,62,"frmps, mechanism, stressors, overload, underlying, outcome",Biometric payment & technology anxiety
+P73,9,62,"frmps, mechanism, stressors, overload, underlying, outcome",Biometric payment & technology anxiety
+P73,10,47,"phase, transaction, negative, user experience, failure, recommendation",Post-adoption resistance: continuance & service failure
+P73,11,12,"limitations, research limitations, limitations implications, studies, implications, implications study",Methodological / generic (not synthesised)
+P74,1,48,"switching, mooring, pull, pull mooring, payment pmp, push pull","Status quo, inertia & switching from cash"
+P74,2,24,"switching, switching intention, factors, mooring, pull, pull factors","Status quo, inertia & switching from cash"
+P74,3,24,"switching, switching intention, factors, mooring, pull, pull factors","Status quo, inertia & switching from cash"
+P74,4,-1,Outlier,Outlier
+P75,1,-1,Outlier,Outlier
+P75,2,9,"dpms, adopters, fully adopt, dps, barrier, fully","Cash persistence, partial resistance & full adoption"
+P75,3,11,"resistance theory, resistance, innovation resistance, innovation, theory irt, theory",IRT framework & barrier typology
+P75,4,-1,Outlier,Outlier
+P75,5,46,"structural, structural equation, equation, equation modeling, modeling, data",Methodological / generic (not synthesised)
+P75,6,-1,Outlier,Outlier
+P75,7,-1,Outlier,Outlier
+P75,8,9,"dpms, adopters, fully adopt, dps, barrier, fully","Cash persistence, partial resistance & full adoption"
+P76,1,8,"covid, 19, covid 19, pandemic, 19 pandemic, payments","Contextual shocks & institutions (pandemic, policy, religion)"
+P76,2,18,"mobile, payment, mobile payment, payment payment, advancement, offer",Adoption-model framing (TAM/UTAUT/value)
+P76,3,49,"traits, personality, switch mobile, mobile payments, risk, perceptions","Risk, trust, privacy & security"
+P76,4,49,"traits, personality, switch mobile, mobile payments, risk, perceptions","Risk, trust, privacy & security"
+P76,5,12,"limitations, research limitations, limitations implications, studies, implications, implications study",Methodological / generic (not synthesised)
+P77,1,15,"facial, recognition, facial recognition, payment frp, frp, payment",Biometric payment & technology anxiety
+P77,2,51,"market, educational, increasing, stakeholders, understand, user",Methodological / generic (not synthesised)
+P77,3,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P77,4,5,"adoption, adoption intention, 001, rural, perceived, fit",IRT framework & barrier typology
+P77,5,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P77,6,5,"adoption, adoption intention, 001, rural, perceived, fit",IRT framework & barrier typology
+P77,7,15,"facial, recognition, facial recognition, payment frp, frp, payment",Biometric payment & technology anxiety
+P77,8,5,"adoption, adoption intention, 001, rural, perceived, fit",IRT framework & barrier typology
+P77,9,43,"trust, initial trust, initial, quality, perceived, using structural","Risk, trust, privacy & security"
+P77,10,-1,Outlier,Outlier
+P77,11,-1,Outlier,Outlier
+P77,12,15,"facial, recognition, facial recognition, payment frp, frp, payment",Biometric payment & technology anxiety
+P78,1,18,"mobile, payment, mobile payment, payment payment, advancement, offer",Adoption-model framing (TAM/UTAUT/value)
+P78,2,18,"mobile, payment, mobile payment, payment payment, advancement, offer",Adoption-model framing (TAM/UTAUT/value)
+P78,3,5,"adoption, adoption intention, 001, rural, perceived, fit",IRT framework & barrier typology
+P78,4,49,"traits, personality, switch mobile, mobile payments, risk, perceptions","Risk, trust, privacy & security"
+P78,5,49,"traits, personality, switch mobile, mobile payments, risk, perceptions","Risk, trust, privacy & security"
+P78,6,49,"traits, personality, switch mobile, mobile payments, risk, perceptions","Risk, trust, privacy & security"
+P78,7,49,"traits, personality, switch mobile, mobile payments, risk, perceptions","Risk, trust, privacy & security"
+P78,8,49,"traits, personality, switch mobile, mobile payments, risk, perceptions","Risk, trust, privacy & security"
+P79,1,54,"medical, mobile payment, transactions, payment services, services, mobile",Adoption-model framing (TAM/UTAUT/value)
+P79,2,4,"continuance, continuance intention, intention, valence, ecrm, opposing",Post-adoption resistance: continuance & service failure
+P79,3,24,"switching, switching intention, factors, mooring, pull, pull factors","Status quo, inertia & switching from cash"
+P79,4,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P79,5,24,"switching, switching intention, factors, mooring, pull, pull factors","Status quo, inertia & switching from cash"
+P79,6,-1,Outlier,Outlier
+P80,1,7,"digital, digital wallets, digital wallet, wallets, financial, unbanked","Financial inclusion, equity & exclusion"
+P80,2,-1,Outlier,Outlier
+P80,3,7,"digital, digital wallets, digital wallet, wallets, financial, unbanked","Financial inclusion, equity & exclusion"
+P80,4,7,"digital, digital wallets, digital wallet, wallets, financial, unbanked","Financial inclusion, equity & exclusion"
+P80,5,7,"digital, digital wallets, digital wallet, wallets, financial, unbanked","Financial inclusion, equity & exclusion"
+P80,6,7,"digital, digital wallets, digital wallet, wallets, financial, unbanked","Financial inclusion, equity & exclusion"
+P80,7,13,"inclusion, financial inclusion, financial, development, economic, reducing","Financial inclusion, equity & exclusion"
+P80,8,7,"digital, digital wallets, digital wallet, wallets, financial, unbanked","Financial inclusion, equity & exclusion"
+P80,9,13,"inclusion, financial inclusion, financial, development, economic, reducing","Financial inclusion, equity & exclusion"
+P80,10,7,"digital, digital wallets, digital wallet, wallets, financial, unbanked","Financial inclusion, equity & exclusion"
+P80,11,-1,Outlier,Outlier
+P80,12,7,"digital, digital wallets, digital wallet, wallets, financial, unbanked","Financial inclusion, equity & exclusion"
+P80,13,7,"digital, digital wallets, digital wallet, wallets, financial, unbanked","Financial inclusion, equity & exclusion"
+P80,14,7,"digital, digital wallets, digital wallet, wallets, financial, unbanked","Financial inclusion, equity & exclusion"
+P80,15,7,"digital, digital wallets, digital wallet, wallets, financial, unbanked","Financial inclusion, equity & exclusion"
+P81,1,18,"mobile, payment, mobile payment, payment payment, advancement, offer",Adoption-model framing (TAM/UTAUT/value)
+P81,2,17,"adoption mobile, mobile, mobile payments, adoption, mobile payment, payments",Adoption-model framing (TAM/UTAUT/value)
+P81,3,51,"market, educational, increasing, stakeholders, understand, user",Methodological / generic (not synthesised)
+P81,4,47,"phase, transaction, negative, user experience, failure, recommendation",Post-adoption resistance: continuance & service failure
+P81,5,-1,Outlier,Outlier
+P81,6,-1,Outlier,Outlier
+P81,7,-1,Outlier,Outlier
+P81,8,14,"mobile payment, mobile, quo, status quo, status, incumbent","Status quo, inertia & switching from cash"
+P82,1,29,"reasons, continuance, use payment, continuance intention, payment services, reasons continuance",Post-adoption resistance: continuance & service failure
+P82,2,4,"continuance, continuance intention, intention, valence, ecrm, opposing",Post-adoption resistance: continuance & service failure
+P82,3,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P82,4,29,"reasons, continuance, use payment, continuance intention, payment services, reasons continuance",Post-adoption resistance: continuance & service failure
+P82,5,29,"reasons, continuance, use payment, continuance intention, payment services, reasons continuance",Post-adoption resistance: continuance & service failure
+P82,6,4,"continuance, continuance intention, intention, valence, ecrm, opposing",Post-adoption resistance: continuance & service failure
+P82,7,29,"reasons, continuance, use payment, continuance intention, payment services, reasons continuance",Post-adoption resistance: continuance & service failure
+P82,8,29,"reasons, continuance, use payment, continuance intention, payment services, reasons continuance",Post-adoption resistance: continuance & service failure
+P82,9,29,"reasons, continuance, use payment, continuance intention, payment services, reasons continuance",Post-adoption resistance: continuance & service failure
+P82,10,29,"reasons, continuance, use payment, continuance intention, payment services, reasons continuance",Post-adoption resistance: continuance & service failure
+P83,1,17,"adoption mobile, mobile, mobile payments, adoption, mobile payment, payments",Adoption-model framing (TAM/UTAUT/value)
+P83,2,-1,Outlier,Outlier
+P83,3,36,"mixed, qualitative, interviews, approach, semi, semi structured",Methodological / generic (not synthesised)
+P83,4,11,"resistance theory, resistance, innovation resistance, innovation, theory irt, theory",IRT framework & barrier typology
+P83,5,25,"trust, digital payment, initial trust, systems, initial, payment","Risk, trust, privacy & security"
+P83,6,10,"cash, electronic, additional, consumers, demand, option","Cash persistence, partial resistance & full adoption"
+P83,7,-1,Outlier,Outlier
+P83,8,-1,Outlier,Outlier
+P83,9,11,"resistance theory, resistance, innovation resistance, innovation, theory irt, theory",IRT framework & barrier typology
+P83,10,-1,Outlier,Outlier
+P83,11,25,"trust, digital payment, initial trust, systems, initial, payment","Risk, trust, privacy & security"
+P83,12,11,"resistance theory, resistance, innovation resistance, innovation, theory irt, theory",IRT framework & barrier typology
+P83,13,13,"inclusion, financial inclusion, financial, development, economic, reducing","Financial inclusion, equity & exclusion"
+P84,1,52,"smartphone, probability, rely, internet, impacts, adults","Financial inclusion, equity & exclusion"
+P84,2,52,"smartphone, probability, rely, internet, impacts, adults","Financial inclusion, equity & exclusion"
+P84,3,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P84,4,52,"smartphone, probability, rely, internet, impacts, adults","Financial inclusion, equity & exclusion"
+P84,5,38,"usage image, image, mobile, lack, like, barriers",IRT framework & barrier typology
+P85,1,15,"facial, recognition, facial recognition, payment frp, frp, payment",Biometric payment & technology anxiety
+P85,2,-1,Outlier,Outlier
+P85,3,21,"privacy, privacy concerns, privacy fatigue, control, concerns privacy, fatigue","Risk, trust, privacy & security"
+P85,4,19,"frp, frp use, privacy, privacy risk, resistance frp, information","Risk, trust, privacy & security"
+P85,5,-1,Outlier,Outlier
+P85,6,11,"resistance theory, resistance, innovation resistance, innovation, theory irt, theory",IRT framework & barrier typology
+P85,7,12,"limitations, research limitations, limitations implications, studies, implications, implications study",Methodological / generic (not synthesised)
+P86,1,17,"adoption mobile, mobile, mobile payments, adoption, mobile payment, payments",Adoption-model framing (TAM/UTAUT/value)
+P86,2,14,"mobile payment, mobile, quo, status quo, status, incumbent","Status quo, inertia & switching from cash"
+P86,3,46,"structural, structural equation, equation, equation modeling, modeling, data",Methodological / generic (not synthesised)
+P86,4,-1,Outlier,Outlier
+P86,5,30,"inertia, mp, effect, intention use, moderating, bias","Status quo, inertia & switching from cash"
+P86,6,12,"limitations, research limitations, limitations implications, studies, implications, implications study",Methodological / generic (not synthesised)
+P86,7,12,"limitations, research limitations, limitations implications, studies, implications, implications study",Methodological / generic (not synthesised)
+P86,8,-1,Outlier,Outlier
+P86,9,-1,Outlier,Outlier
+P86,10,43,"trust, initial trust, initial, quality, perceived, using structural","Risk, trust, privacy & security"
+P86,11,14,"mobile payment, mobile, quo, status quo, status, incumbent","Status quo, inertia & switching from cash"
+P86,12,13,"inclusion, financial inclusion, financial, development, economic, reducing","Financial inclusion, equity & exclusion"
+P86,13,14,"mobile payment, mobile, quo, status quo, status, incumbent","Status quo, inertia & switching from cash"
+P86,14,14,"mobile payment, mobile, quo, status quo, status, incumbent","Status quo, inertia & switching from cash"
+P87,1,15,"facial, recognition, facial recognition, payment frp, frp, payment",Biometric payment & technology anxiety
+P87,2,19,"frp, frp use, privacy, privacy risk, resistance frp, information","Risk, trust, privacy & security"
+P87,3,19,"frp, frp use, privacy, privacy risk, resistance frp, information","Risk, trust, privacy & security"
+P87,4,36,"mixed, qualitative, interviews, approach, semi, semi structured",Methodological / generic (not synthesised)
+P87,5,-1,Outlier,Outlier
+P87,6,-1,Outlier,Outlier
+P87,7,42,"regression, hypotheses, responses, sample, analysis, data",Methodological / generic (not synthesised)
+P87,8,11,"resistance theory, resistance, innovation resistance, innovation, theory irt, theory",IRT framework & barrier typology
+P87,9,19,"frp, frp use, privacy, privacy risk, resistance frp, information","Risk, trust, privacy & security"
+P87,10,30,"inertia, mp, effect, intention use, moderating, bias","Status quo, inertia & switching from cash"
+P87,11,19,"frp, frp use, privacy, privacy risk, resistance frp, information","Risk, trust, privacy & security"
+P88,1,8,"covid, 19, covid 19, pandemic, 19 pandemic, payments","Contextual shocks & institutions (pandemic, policy, religion)"
+P88,2,7,"digital, digital wallets, digital wallet, wallets, financial, unbanked","Financial inclusion, equity & exclusion"
+P88,3,3,"digital, digital payment, digital payments, indonesia, government, payment","Financial inclusion, equity & exclusion"
+P88,4,8,"covid, 19, covid 19, pandemic, 19 pandemic, payments","Contextual shocks & institutions (pandemic, policy, religion)"
+P88,5,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P88,6,-1,Outlier,Outlier
+P88,7,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P88,8,59,"interesting, revealed, hypotheses, accepted, internal, investigation",Methodological / generic (not synthesised)
+P88,9,8,"covid, 19, covid 19, pandemic, 19 pandemic, payments","Contextual shocks & institutions (pandemic, policy, religion)"
+P89,1,18,"mobile, payment, mobile payment, payment payment, advancement, offer",Adoption-model framing (TAM/UTAUT/value)
+P89,2,26,"adopt payment, intention adopt, adoption research, impact, payment, drivers",IRT framework & barrier typology
+P89,3,34,"commerce, innovation resistance, innovation, applications, resistance, mobile users",IRT framework & barrier typology
+P89,4,57,"survey, pay, conducted, mobile payment, currently, payment users",Methodological / generic (not synthesised)
+P89,5,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P89,6,-1,Outlier,Outlier
+P89,7,26,"adopt payment, intention adopt, adoption research, impact, payment, drivers",IRT framework & barrier typology
+P89,8,-1,Outlier,Outlier
+P89,9,-1,Outlier,Outlier
+P89,10,40,"irt, development, paper, different, sc, incorporated",IRT framework & barrier typology
+P90,1,23,"cashless, cashless payment, readiness, embrace, purpose research, structures",Adoption-model framing (TAM/UTAUT/value)
+P90,2,35,"india, weavers, participants, collected, states, provinces",Methodological / generic (not synthesised)
+P90,3,42,"regression, hypotheses, responses, sample, analysis, data",Methodological / generic (not synthesised)
+P90,4,23,"cashless, cashless payment, readiness, embrace, purpose research, structures",Adoption-model framing (TAM/UTAUT/value)
+P90,5,5,"adoption, adoption intention, 001, rural, perceived, fit",IRT framework & barrier typology
+P90,6,-1,Outlier,Outlier
+P90,7,17,"adoption mobile, mobile, mobile payments, adoption, mobile payment, payments",Adoption-model framing (TAM/UTAUT/value)
+P90,8,5,"adoption, adoption intention, 001, rural, perceived, fit",IRT framework & barrier typology
+P90,9,51,"market, educational, increasing, stakeholders, understand, user",Methodological / generic (not synthesised)
+P91,1,39,"unified theory, unified, acceptance, acceptance use, theory acceptance, theory",Adoption-model framing (TAM/UTAUT/value)
+P91,2,20,"zakat, digital zakat, behaviour, fiqh zakat, fiqh, paying","Contextual shocks & institutions (pandemic, policy, religion)"
+P91,3,20,"zakat, digital zakat, behaviour, fiqh zakat, fiqh, paying","Contextual shocks & institutions (pandemic, policy, religion)"
+P91,4,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P91,5,20,"zakat, digital zakat, behaviour, fiqh zakat, fiqh, paying","Contextual shocks & institutions (pandemic, policy, religion)"
+P91,6,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P91,7,50,"variable, bi, au, utaut, kfz, utaut irt",Adoption-model framing (TAM/UTAUT/value)
+P91,8,50,"variable, bi, au, utaut, kfz, utaut irt",Adoption-model framing (TAM/UTAUT/value)
+P91,9,50,"variable, bi, au, utaut, kfz, utaut irt",Adoption-model framing (TAM/UTAUT/value)
+P91,10,-1,Outlier,Outlier
+P91,11,20,"zakat, digital zakat, behaviour, fiqh zakat, fiqh, paying","Contextual shocks & institutions (pandemic, policy, religion)"
+P91,12,50,"variable, bi, au, utaut, kfz, utaut irt",Adoption-model framing (TAM/UTAUT/value)
+P91,13,50,"variable, bi, au, utaut, kfz, utaut irt",Adoption-model framing (TAM/UTAUT/value)
+P91,14,12,"limitations, research limitations, limitations implications, studies, implications, implications study",Methodological / generic (not synthesised)
+P91,15,20,"zakat, digital zakat, behaviour, fiqh zakat, fiqh, paying","Contextual shocks & institutions (pandemic, policy, religion)"
+P91,16,20,"zakat, digital zakat, behaviour, fiqh zakat, fiqh, paying","Contextual shocks & institutions (pandemic, policy, religion)"
+P91,17,20,"zakat, digital zakat, behaviour, fiqh zakat, fiqh, paying","Contextual shocks & institutions (pandemic, policy, religion)"
+P91,18,20,"zakat, digital zakat, behaviour, fiqh zakat, fiqh, paying","Contextual shocks & institutions (pandemic, policy, religion)"
+P91,19,20,"zakat, digital zakat, behaviour, fiqh zakat, fiqh, paying","Contextual shocks & institutions (pandemic, policy, religion)"
+P91,20,20,"zakat, digital zakat, behaviour, fiqh zakat, fiqh, paying","Contextual shocks & institutions (pandemic, policy, religion)"
+P91,21,20,"zakat, digital zakat, behaviour, fiqh zakat, fiqh, paying","Contextual shocks & institutions (pandemic, policy, religion)"
+P91,22,20,"zakat, digital zakat, behaviour, fiqh zakat, fiqh, paying","Contextual shocks & institutions (pandemic, policy, religion)"
+P91,23,20,"zakat, digital zakat, behaviour, fiqh zakat, fiqh, paying","Contextual shocks & institutions (pandemic, policy, religion)"
+P91,24,50,"variable, bi, au, utaut, kfz, utaut irt",Adoption-model framing (TAM/UTAUT/value)
+P92,1,-1,Outlier,Outlier
+P92,2,14,"mobile payment, mobile, quo, status quo, status, incumbent","Status quo, inertia & switching from cash"
+P92,3,14,"mobile payment, mobile, quo, status quo, status, incumbent","Status quo, inertia & switching from cash"
+P92,4,35,"india, weavers, participants, collected, states, provinces",Methodological / generic (not synthesised)
+P92,5,-1,Outlier,Outlier
+P92,6,-1,Outlier,Outlier
+P92,7,31,"fintech, rural, digitalization, contexts, education, global","Financial inclusion, equity & exclusion"
+P93,1,28,"demonetization, payment systems, systems, digital payment, au, dps","Contextual shocks & institutions (pandemic, policy, religion)"
+P93,2,39,"unified theory, unified, acceptance, acceptance use, theory acceptance, theory",Adoption-model framing (TAM/UTAUT/value)
+P93,3,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P93,4,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P93,5,-1,Outlier,Outlier
+P93,6,28,"demonetization, payment systems, systems, digital payment, au, dps","Contextual shocks & institutions (pandemic, policy, religion)"
+P93,7,28,"demonetization, payment systems, systems, digital payment, au, dps","Contextual shocks & institutions (pandemic, policy, religion)"
+P93,8,28,"demonetization, payment systems, systems, digital payment, au, dps","Contextual shocks & institutions (pandemic, policy, religion)"
+P93,9,28,"demonetization, payment systems, systems, digital payment, au, dps","Contextual shocks & institutions (pandemic, policy, religion)"
+P93,10,28,"demonetization, payment systems, systems, digital payment, au, dps","Contextual shocks & institutions (pandemic, policy, religion)"
+P94,1,4,"continuance, continuance intention, intention, valence, ecrm, opposing",Post-adoption resistance: continuance & service failure
+P94,2,4,"continuance, continuance intention, intention, valence, ecrm, opposing",Post-adoption resistance: continuance & service failure
+P94,3,4,"continuance, continuance intention, intention, valence, ecrm, opposing",Post-adoption resistance: continuance & service failure
+P94,4,57,"survey, pay, conducted, mobile payment, currently, payment users",Methodological / generic (not synthesised)
+P94,5,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P94,6,59,"interesting, revealed, hypotheses, accepted, internal, investigation",Methodological / generic (not synthesised)
+P94,7,4,"continuance, continuance intention, intention, valence, ecrm, opposing",Post-adoption resistance: continuance & service failure
+P94,8,4,"continuance, continuance intention, intention, valence, ecrm, opposing",Post-adoption resistance: continuance & service failure
+P94,9,4,"continuance, continuance intention, intention, valence, ecrm, opposing",Post-adoption resistance: continuance & service failure
+P94,10,4,"continuance, continuance intention, intention, valence, ecrm, opposing",Post-adoption resistance: continuance & service failure
+P94,11,4,"continuance, continuance intention, intention, valence, ecrm, opposing",Post-adoption resistance: continuance & service failure
+P95,1,10,"cash, electronic, additional, consumers, demand, option","Cash persistence, partial resistance & full adoption"
+P95,2,10,"cash, electronic, additional, consumers, demand, option","Cash persistence, partial resistance & full adoption"
+P95,3,10,"cash, electronic, additional, consumers, demand, option","Cash persistence, partial resistance & full adoption"
+P95,4,46,"structural, structural equation, equation, equation modeling, modeling, data",Methodological / generic (not synthesised)
+P95,5,10,"cash, electronic, additional, consumers, demand, option","Cash persistence, partial resistance & full adoption"
+P95,6,10,"cash, electronic, additional, consumers, demand, option","Cash persistence, partial resistance & full adoption"
+P95,7,10,"cash, electronic, additional, consumers, demand, option","Cash persistence, partial resistance & full adoption"
+P95,8,10,"cash, electronic, additional, consumers, demand, option","Cash persistence, partial resistance & full adoption"
+P95,9,10,"cash, electronic, additional, consumers, demand, option","Cash persistence, partial resistance & full adoption"
+P96,1,14,"mobile payment, mobile, quo, status quo, status, incumbent","Status quo, inertia & switching from cash"
+P96,2,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P96,3,14,"mobile payment, mobile, quo, status quo, status, incumbent","Status quo, inertia & switching from cash"
+P96,4,30,"inertia, mp, effect, intention use, moderating, bias","Status quo, inertia & switching from cash"
+P96,5,14,"mobile payment, mobile, quo, status quo, status, incumbent","Status quo, inertia & switching from cash"
+P96,6,18,"mobile, payment, mobile payment, payment payment, advancement, offer",Adoption-model framing (TAM/UTAUT/value)
+P96,7,-1,Outlier,Outlier
+P97,1,10,"cash, electronic, additional, consumers, demand, option","Cash persistence, partial resistance & full adoption"
+P97,2,8,"covid, 19, covid 19, pandemic, 19 pandemic, payments","Contextual shocks & institutions (pandemic, policy, religion)"
+P97,3,8,"covid, 19, covid 19, pandemic, 19 pandemic, payments","Contextual shocks & institutions (pandemic, policy, religion)"
+P97,4,-1,Outlier,Outlier
+P97,5,-1,Outlier,Outlier
+P97,6,6,"barrier, barriers, risk barrier, ism, image, value barrier",IRT framework & barrier typology
+P97,7,3,"digital, digital payment, digital payments, indonesia, government, payment","Financial inclusion, equity & exclusion"
+P98,1,18,"mobile, payment, mobile payment, payment payment, advancement, offer",Adoption-model framing (TAM/UTAUT/value)
+P98,2,-1,Outlier,Outlier
+P98,3,-1,Outlier,Outlier
+P98,4,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P98,5,-1,Outlier,Outlier
+P98,6,14,"mobile payment, mobile, quo, status quo, status, incumbent","Status quo, inertia & switching from cash"
+P99,1,8,"covid, 19, covid 19, pandemic, 19 pandemic, payments","Contextual shocks & institutions (pandemic, policy, religion)"
+P99,2,25,"trust, digital payment, initial trust, systems, initial, payment","Risk, trust, privacy & security"
+P99,3,3,"digital, digital payment, digital payments, indonesia, government, payment","Financial inclusion, equity & exclusion"
+P99,4,33,"cod, pakistani, cod payment, commerce, perceived security, scenario","Status quo, inertia & switching from cash"
+P99,5,-1,Outlier,Outlier
+P99,6,3,"digital, digital payment, digital payments, indonesia, government, payment","Financial inclusion, equity & exclusion"
+P99,7,33,"cod, pakistani, cod payment, commerce, perceived security, scenario","Status quo, inertia & switching from cash"
+P99,8,33,"cod, pakistani, cod payment, commerce, perceived security, scenario","Status quo, inertia & switching from cash"
+P99,9,8,"covid, 19, covid 19, pandemic, 19 pandemic, payments","Contextual shocks & institutions (pandemic, policy, religion)"
+P99,10,3,"digital, digital payment, digital payments, indonesia, government, payment","Financial inclusion, equity & exclusion"
+P99,11,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P100,1,-1,Outlier,Outlier
+P101,1,13,"inclusion, financial inclusion, financial, development, economic, reducing","Financial inclusion, equity & exclusion"
+P101,2,13,"inclusion, financial inclusion, financial, development, economic, reducing","Financial inclusion, equity & exclusion"
+P101,3,13,"inclusion, financial inclusion, financial, development, economic, reducing","Financial inclusion, equity & exclusion"
+P101,4,13,"inclusion, financial inclusion, financial, development, economic, reducing","Financial inclusion, equity & exclusion"
+P101,5,13,"inclusion, financial inclusion, financial, development, economic, reducing","Financial inclusion, equity & exclusion"
+P101,6,13,"inclusion, financial inclusion, financial, development, economic, reducing","Financial inclusion, equity & exclusion"
+P101,7,36,"mixed, qualitative, interviews, approach, semi, semi structured",Methodological / generic (not synthesised)
+P101,8,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P101,9,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P101,10,-1,Outlier,Outlier
+P101,11,-1,Outlier,Outlier
+P101,12,58,"data, pls sem, pls, empirically, analysis carried, collect data",Methodological / generic (not synthesised)
+P101,13,-1,Outlier,Outlier
+P101,14,-1,Outlier,Outlier
+P101,15,13,"inclusion, financial inclusion, financial, development, economic, reducing","Financial inclusion, equity & exclusion"
+P101,16,37,"contactless payment, contactless, paradox, privacy paradox, personalization privacy, personalization","Risk, trust, privacy & security"
+P101,17,13,"inclusion, financial inclusion, financial, development, economic, reducing","Financial inclusion, equity & exclusion"
+P101,18,13,"inclusion, financial inclusion, financial, development, economic, reducing","Financial inclusion, equity & exclusion"
+P102,1,27,"digital wallet, local digital, local, digital wallets, discontinuance, wallet",Post-adoption resistance: continuance & service failure
+P102,2,27,"digital wallet, local digital, local, digital wallets, discontinuance, wallet",Post-adoption resistance: continuance & service failure
+P102,3,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P102,4,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P102,5,11,"resistance theory, resistance, innovation resistance, innovation, theory irt, theory",IRT framework & barrier typology
+P102,6,42,"regression, hypotheses, responses, sample, analysis, data",Methodological / generic (not synthesised)
+P102,7,7,"digital, digital wallets, digital wallet, wallets, financial, unbanked","Financial inclusion, equity & exclusion"
+P102,8,11,"resistance theory, resistance, innovation resistance, innovation, theory irt, theory",IRT framework & barrier typology
+P102,9,6,"barrier, barriers, risk barrier, ism, image, value barrier",IRT framework & barrier typology
+P102,10,12,"limitations, research limitations, limitations implications, studies, implications, implications study",Methodological / generic (not synthesised)
+P102,11,12,"limitations, research limitations, limitations implications, studies, implications, implications study",Methodological / generic (not synthesised)
+P102,12,7,"digital, digital wallets, digital wallet, wallets, financial, unbanked","Financial inclusion, equity & exclusion"
+P102,13,7,"digital, digital wallets, digital wallet, wallets, financial, unbanked","Financial inclusion, equity & exclusion"
+P102,14,-1,Outlier,Outlier
+P102,15,6,"barrier, barriers, risk barrier, ism, image, value barrier",IRT framework & barrier typology
+P102,16,51,"market, educational, increasing, stakeholders, understand, user",Methodological / generic (not synthesised)
+P102,17,7,"digital, digital wallets, digital wallet, wallets, financial, unbanked","Financial inclusion, equity & exclusion"
+P102,18,27,"digital wallet, local digital, local, digital wallets, discontinuance, wallet",Post-adoption resistance: continuance & service failure
+P103,1,33,"cod, pakistani, cod payment, commerce, perceived security, scenario","Status quo, inertia & switching from cash"
+P103,2,33,"cod, pakistani, cod payment, commerce, perceived security, scenario","Status quo, inertia & switching from cash"
+P103,3,33,"cod, pakistani, cod payment, commerce, perceived security, scenario","Status quo, inertia & switching from cash"
+P103,4,-1,Outlier,Outlier
+P103,5,2,"sem, partial, equation, structural equation, structural, equation modeling",Methodological / generic (not synthesised)
+P103,6,59,"interesting, revealed, hypotheses, accepted, internal, investigation",Methodological / generic (not synthesised)
+P103,7,5,"adoption, adoption intention, 001, rural, perceived, fit",IRT framework & barrier typology
+P103,8,33,"cod, pakistani, cod payment, commerce, perceived security, scenario","Status quo, inertia & switching from cash"
+P103,9,5,"adoption, adoption intention, 001, rural, perceived, fit",IRT framework & barrier typology
+P103,10,33,"cod, pakistani, cod payment, commerce, perceived security, scenario","Status quo, inertia & switching from cash"
+P103,11,3,"digital, digital payment, digital payments, indonesia, government, payment","Financial inclusion, equity & exclusion"
+P103,12,33,"cod, pakistani, cod payment, commerce, perceived security, scenario","Status quo, inertia & switching from cash"
+P104,1,22,"transit, riders, fare, cash, use cash, number","Financial inclusion, equity & exclusion"
+P104,2,22,"transit, riders, fare, cash, use cash, number","Financial inclusion, equity & exclusion"
+P104,3,22,"transit, riders, fare, cash, use cash, number","Financial inclusion, equity & exclusion"
+P104,4,-1,Outlier,Outlier
+P104,5,22,"transit, riders, fare, cash, use cash, number","Financial inclusion, equity & exclusion"
+P104,6,-1,Outlier,Outlier
+P104,7,41,"divide, includes, adopt digital, digital, intention fully, mediating","Cash persistence, partial resistance & full adoption"
+P104,8,23,"cashless, cashless payment, readiness, embrace, purpose research, structures",Adoption-model framing (TAM/UTAUT/value)
+P104,9,-1,Outlier,Outlier
+P104,10,22,"transit, riders, fare, cash, use cash, number","Financial inclusion, equity & exclusion"
+P105,1,-1,Outlier,Outlier
+P105,2,-1,Outlier,Outlier
+P105,3,-1,Outlier,Outlier
+P105,4,57,"survey, pay, conducted, mobile payment, currently, payment users",Methodological / generic (not synthesised)
+P105,5,14,"mobile payment, mobile, quo, status quo, status, incumbent","Status quo, inertia & switching from cash"
+P106,1,17,"adoption mobile, mobile, mobile payments, adoption, mobile payment, payments",Adoption-model framing (TAM/UTAUT/value)
+P106,2,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P106,3,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P106,4,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P106,5,0,"mps, mpss, mp, usage, value, pb",Adoption-model framing (TAM/UTAUT/value)
+P106,6,-1,Outlier,Outlier
+P107,1,23,"cashless, cashless payment, readiness, embrace, purpose research, structures",Adoption-model framing (TAM/UTAUT/value)
+P107,2,23,"cashless, cashless payment, readiness, embrace, purpose research, structures",Adoption-model framing (TAM/UTAUT/value)
+P107,3,39,"unified theory, unified, acceptance, acceptance use, theory acceptance, theory",Adoption-model framing (TAM/UTAUT/value)
+P107,4,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P107,5,23,"cashless, cashless payment, readiness, embrace, purpose research, structures",Adoption-model framing (TAM/UTAUT/value)
+P107,6,41,"divide, includes, adopt digital, digital, intention fully, mediating","Cash persistence, partial resistance & full adoption"
+P107,7,12,"limitations, research limitations, limitations implications, studies, implications, implications study",Methodological / generic (not synthesised)
+P107,8,3,"digital, digital payment, digital payments, indonesia, government, payment","Financial inclusion, equity & exclusion"
+P108,1,27,"digital wallet, local digital, local, digital wallets, discontinuance, wallet",Post-adoption resistance: continuance & service failure
+P108,2,36,"mixed, qualitative, interviews, approach, semi, semi structured",Methodological / generic (not synthesised)
+P108,3,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P108,4,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P108,5,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P108,6,-1,Outlier,Outlier
+P108,7,42,"regression, hypotheses, responses, sample, analysis, data",Methodological / generic (not synthesised)
+P108,8,27,"digital wallet, local digital, local, digital wallets, discontinuance, wallet",Post-adoption resistance: continuance & service failure
+P108,9,-1,Outlier,Outlier
+P108,10,12,"limitations, research limitations, limitations implications, studies, implications, implications study",Methodological / generic (not synthesised)
+P108,11,-1,Outlier,Outlier
+P108,12,12,"limitations, research limitations, limitations implications, studies, implications, implications study",Methodological / generic (not synthesised)
+P108,13,27,"digital wallet, local digital, local, digital wallets, discontinuance, wallet",Post-adoption resistance: continuance & service failure
+P108,14,27,"digital wallet, local digital, local, digital wallets, discontinuance, wallet",Post-adoption resistance: continuance & service failure
+P108,15,-1,Outlier,Outlier
+P108,16,-1,Outlier,Outlier
+P108,17,5,"adoption, adoption intention, 001, rural, perceived, fit",IRT framework & barrier typology
+P108,18,27,"digital wallet, local digital, local, digital wallets, discontinuance, wallet",Post-adoption resistance: continuance & service failure
+P108,19,7,"digital, digital wallets, digital wallet, wallets, financial, unbanked","Financial inclusion, equity & exclusion"
+P108,20,7,"digital, digital wallets, digital wallet, wallets, financial, unbanked","Financial inclusion, equity & exclusion"
+P108,21,27,"digital wallet, local digital, local, digital wallets, discontinuance, wallet",Post-adoption resistance: continuance & service failure
+P108,22,27,"digital wallet, local digital, local, digital wallets, discontinuance, wallet",Post-adoption resistance: continuance & service failure
+P108,23,4,"continuance, continuance intention, intention, valence, ecrm, opposing",Post-adoption resistance: continuance & service failure
+P108,24,31,"fintech, rural, digitalization, contexts, education, global","Financial inclusion, equity & exclusion"
+P109,1,34,"commerce, innovation resistance, innovation, applications, resistance, mobile users",IRT framework & barrier typology
+P109,2,34,"commerce, innovation resistance, innovation, applications, resistance, mobile users",IRT framework & barrier typology
+P109,3,34,"commerce, innovation resistance, innovation, applications, resistance, mobile users",IRT framework & barrier typology
+P109,4,1,"sampling, survey, online survey, online, sub, questionnaires",Methodological / generic (not synthesised)
+P109,5,34,"commerce, innovation resistance, innovation, applications, resistance, mobile users",IRT framework & barrier typology
+P109,6,-1,Outlier,Outlier
+P110,1,38,"usage image, image, mobile, lack, like, barriers",IRT framework & barrier typology
+P110,2,-1,Outlier,Outlier
+P110,3,4,"continuance, continuance intention, intention, valence, ecrm, opposing",Post-adoption resistance: continuance & service failure
+P110,4,46,"structural, structural equation, equation, equation modeling, modeling, data",Methodological / generic (not synthesised)
+P110,5,4,"continuance, continuance intention, intention, valence, ecrm, opposing",Post-adoption resistance: continuance & service failure
+P110,6,4,"continuance, continuance intention, intention, valence, ecrm, opposing",Post-adoption resistance: continuance & service failure
+P111,1,15,"facial, recognition, facial recognition, payment frp, frp, payment",Biometric payment & technology anxiety
+P111,2,15,"facial, recognition, facial recognition, payment frp, frp, payment",Biometric payment & technology anxiety
+P111,3,19,"frp, frp use, privacy, privacy risk, resistance frp, information","Risk, trust, privacy & security"
+P111,4,21,"privacy, privacy concerns, privacy fatigue, control, concerns privacy, fatigue","Risk, trust, privacy & security"
+P111,5,21,"privacy, privacy concerns, privacy fatigue, control, concerns privacy, fatigue","Risk, trust, privacy & security"
+P111,6,19,"frp, frp use, privacy, privacy risk, resistance frp, information","Risk, trust, privacy & security"
+P111,7,21,"privacy, privacy concerns, privacy fatigue, control, concerns privacy, fatigue","Risk, trust, privacy & security"
+P111,8,21,"privacy, privacy concerns, privacy fatigue, control, concerns privacy, fatigue","Risk, trust, privacy & security"
+P111,9,12,"limitations, research limitations, limitations implications, studies, implications, implications study",Methodological / generic (not synthesised)
+P112,1,18,"mobile, payment, mobile payment, payment payment, advancement, offer",Adoption-model framing (TAM/UTAUT/value)
+P112,2,26,"adopt payment, intention adopt, adoption research, impact, payment, drivers",IRT framework & barrier typology
+P112,3,26,"adopt payment, intention adopt, adoption research, impact, payment, drivers",IRT framework & barrier typology
+P112,4,48,"switching, mooring, pull, pull mooring, payment pmp, push pull","Status quo, inertia & switching from cash"
+P112,5,58,"data, pls sem, pls, empirically, analysis carried, collect data",Methodological / generic (not synthesised)
+P112,6,24,"switching, switching intention, factors, mooring, pull, pull factors","Status quo, inertia & switching from cash"
+P112,7,-1,Outlier,Outlier
+P113,1,-1,Outlier,Outlier
+P113,2,54,"medical, mobile payment, transactions, payment services, services, mobile",Adoption-model framing (TAM/UTAUT/value)
+P113,3,17,"adoption mobile, mobile, mobile payments, adoption, mobile payment, payments",Adoption-model framing (TAM/UTAUT/value)
+P113,4,48,"switching, mooring, pull, pull mooring, payment pmp, push pull","Status quo, inertia & switching from cash"
+P113,5,48,"switching, mooring, pull, pull mooring, payment pmp, push pull","Status quo, inertia & switching from cash"
+P113,6,48,"switching, mooring, pull, pull mooring, payment pmp, push pull","Status quo, inertia & switching from cash"
+P113,7,46,"structural, structural equation, equation, equation modeling, modeling, data",Methodological / generic (not synthesised)
+P113,8,-1,Outlier,Outlier
+P113,9,24,"switching, switching intention, factors, mooring, pull, pull factors","Status quo, inertia & switching from cash"
+P113,10,24,"switching, switching intention, factors, mooring, pull, pull factors","Status quo, inertia & switching from cash"
+P113,11,24,"switching, switching intention, factors, mooring, pull, pull factors","Status quo, inertia & switching from cash"
+P113,12,24,"switching, switching intention, factors, mooring, pull, pull factors","Status quo, inertia & switching from cash"
+P113,13,17,"adoption mobile, mobile, mobile payments, adoption, mobile payment, payments",Adoption-model framing (TAM/UTAUT/value)
+P113,14,-1,Outlier,Outlier
+P114,1,-1,Outlier,Outlier
+P114,2,-1,Outlier,Outlier
+P114,3,-1,Outlier,Outlier
+P114,4,-1,Outlier,Outlier
+P114,5,-1,Outlier,Outlier
+P114,6,-1,Outlier,Outlier
+P114,7,56,"decision, consumer decision, continued use, consumer, continued, consumers decision",Post-adoption resistance: continuance & service failure
+P114,8,-1,Outlier,Outlier

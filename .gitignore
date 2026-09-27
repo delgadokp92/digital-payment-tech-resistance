@@ -24,3 +24,32 @@ corpus/*_backup*.xlsx
 
 # Financial Innovation upload folder (manuscript under review)
 for_submission_FI/
+
+# Working files containing abstracts or abstract sentences: local only (public copies in public_data/)
+corpus/raw/mainsearch_scopus.csv
+corpus/raw/mainsearch_scopus.bib
+corpus/raw/mainsearch_scopus.txt
+corpus/raw/mainsearch_ieee_part1.bib
+corpus/raw/mainsearch_ieee_part2.bib
+corpus/raw/mainsearch_ieee_part3.bib
+corpus/raw/mainsearch_ieee_part4.bib
+corpus/raw/mainsearch_sciencedirect.ris
+corpus/raw/mainsearch_ebsco.bibtex
+corpus/raw/string1_top50cited.csv
+corpus/raw/string2_165.csv
+corpus/raw/string3_200.csv
+corpus/raw/string4.txt
+corpus/raw/string5.txt
+corpus/raw/search2_scopus.bib
+corpus/raw/search2_openalex.csv
+corpus/screen_pass.csv
+corpus/screen_fail.csv
+corpus/search2_merged.csv
+corpus/eligibility_review.xlsx
+corpus/search2_screening.xlsx
+results/bertopic_doc_topics.csv
+results/bertopic_topics.csv
+results/search2/bertopic_doc_topics.csv
+results/search2/bertopic_topics.csv
+results/search2/theme_map.csv
+results/vosviewer_scopus_yes.csv

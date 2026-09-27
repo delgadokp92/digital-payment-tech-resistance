@@ -1,0 +1,455 @@
+﻿Paper_ID,Sentence_no,Topic,Topic_Label,Manual Determined Theme
+P01,1,-1,Outlier,Pandemic context
+P01,2,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P01,3,-1,Outlier,Pandemic context
+P01,4,11,"perceived, nwom, perceived uncertainty, pwom, findings, 2020",Adoption resistance
+P01,5,11,"perceived, nwom, perceived uncertainty, pwom, findings, 2020",Adoption resistance
+P01,6,20,"irt, theory irt, resistance, resistance theory, innovation resistance, theory",IRT framework / barrier typology
+P01,7,5,"payment, intention, resist, intention adopt, impact, users intention",Adoption resistance
+P01,8,5,"payment, intention, resist, intention adopt, impact, users intention",Adoption resistance
+P01,9,11,"perceived, nwom, perceived uncertainty, pwom, findings, 2020",Adoption resistance
+P02,1,1,"wallet, wallets, mobile, inhibitors, adoption mobile, adoption",IRT framework / barrier typology
+P02,2,1,"wallet, wallets, mobile, inhibitors, adoption mobile, adoption",IRT framework / barrier typology
+P03,1,1,"wallet, wallets, mobile, inhibitors, adoption mobile, adoption",IRT framework / barrier typology
+P03,2,1,"wallet, wallets, mobile, inhibitors, adoption mobile, adoption",IRT framework / barrier typology
+P03,3,1,"wallet, wallets, mobile, inhibitors, adoption mobile, adoption",IRT framework / barrier typology
+P03,4,15,"valence, consumer, perceived, attitudes, consumers, inertia",Adoption resistance
+P03,5,11,"perceived, nwom, perceived uncertainty, pwom, findings, 2020",Adoption resistance
+P03,6,1,"wallet, wallets, mobile, inhibitors, adoption mobile, adoption",IRT framework / barrier typology
+P03,7,11,"perceived, nwom, perceived uncertainty, pwom, findings, 2020",Adoption resistance
+P04,1,12,"inhibitors, digital payment, purpose, digital, payment methods, adopt digital",IRT framework / barrier typology
+P04,2,2,"survey, data, questionnaire, conducted, frp, collected",Adoption resistance
+P04,3,4,"trust, perceived, privacy, initial trust, initial, security","Trust, privacy, security"
+P04,4,7,"dpms, adopters, fully adopt, barrier, fully, adopt",Adoption resistance
+P04,5,8,"social media, qris, media, indonesian, topic, positive",Sentiment & NLP methods
+P04,6,8,"social media, qris, media, indonesian, topic, positive",Sentiment & NLP methods
+P04,7,15,"valence, consumer, perceived, attitudes, consumers, inertia",Adoption resistance
+P05,1,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P05,2,25,"theory, unified theory, unified, constructs, resistance theory, acceptance use",Adoption resistance
+P05,3,2,"survey, data, questionnaire, conducted, frp, collected",Adoption resistance
+P05,4,13,"structural, equation, structural equation, pls, equation modeling, modeling",Adoption resistance
+P05,5,-1,Outlier,Adoption resistance
+P05,6,-1,Outlier,Adoption resistance
+P05,7,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P06,1,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P06,2,6,"mps, mpss, mps adoption, retail, use, present study",Adoption resistance
+P06,3,6,"mps, mpss, mps adoption, retail, use, present study",Adoption resistance
+P06,4,-1,Outlier,IRT framework / barrier typology
+P06,5,-1,Outlier,Demographic / age barriers
+P06,6,10,"image, barrier, barriers, value, value barriers, image barrier",IRT framework / barrier typology
+P06,7,10,"image, barrier, barriers, value, value barriers, image barrier",IRT framework / barrier typology
+P06,8,6,"mps, mpss, mps adoption, retail, use, present study",Adoption resistance
+P06,9,14,"technology, technology anxiety, technology acceptance, anxiety, acceptance, theoretical",Technology anxiety & acceptance
+P07,1,17,"qris, cashless, licensee, smes, cash, addresses",Financial inclusion & equity
+P07,2,17,"qris, cashless, licensee, smes, cash, addresses",Financial inclusion & equity
+P07,3,-1,Outlier,Financial inclusion & equity
+P07,4,-1,Outlier,Financial inclusion & equity
+P07,5,7,"dpms, adopters, fully adopt, barrier, fully, adopt",Adoption resistance
+P07,6,-1,Outlier,Adoption resistance
+P08,1,23,"innovation, innovation resistance, resistance, theory, resistance theory, theory irt",IRT framework / barrier typology
+P08,2,10,"image, barrier, barriers, value, value barriers, image barrier",IRT framework / barrier typology
+P08,3,13,"structural, equation, structural equation, pls, equation modeling, modeling",Adoption resistance
+P08,4,10,"image, barrier, barriers, value, value barriers, image barrier",IRT framework / barrier typology
+P08,5,10,"image, barrier, barriers, value, value barriers, image barrier",IRT framework / barrier typology
+P08,6,28,"covid, digital payments, digital, covid 19, 19, payments",Pandemic context
+P08,7,20,"irt, theory irt, resistance, resistance theory, innovation resistance, theory",IRT framework / barrier typology
+P09,1,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P09,2,6,"mps, mpss, mps adoption, retail, use, present study",Adoption resistance
+P09,3,6,"mps, mpss, mps adoption, retail, use, present study",Adoption resistance
+P09,4,6,"mps, mpss, mps adoption, retail, use, present study",Adoption resistance
+P09,5,6,"mps, mpss, mps adoption, retail, use, present study",Adoption resistance
+P09,6,20,"irt, theory irt, resistance, resistance theory, innovation resistance, theory",IRT framework / barrier typology
+P09,7,6,"mps, mpss, mps adoption, retail, use, present study",Adoption resistance
+P09,8,6,"mps, mpss, mps adoption, retail, use, present study",Adoption resistance
+P09,9,10,"image, barrier, barriers, value, value barriers, image barrier",IRT framework / barrier typology
+P09,10,11,"perceived, nwom, perceived uncertainty, pwom, findings, 2020",Adoption resistance
+P10,1,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P10,2,23,"innovation, innovation resistance, resistance, theory, resistance theory, theory irt",IRT framework / barrier typology
+P10,3,2,"survey, data, questionnaire, conducted, frp, collected",Adoption resistance
+P10,4,13,"structural, equation, structural equation, pls, equation modeling, modeling",Adoption resistance
+P10,5,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P10,6,15,"valence, consumer, perceived, attitudes, consumers, inertia",Adoption resistance
+P10,7,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P11,1,19,"usage, continued, continuance, technology usage, period, extended",Adoption resistance
+P11,2,28,"covid, digital payments, digital, covid 19, 19, payments",Pandemic context
+P11,3,20,"irt, theory irt, resistance, resistance theory, innovation resistance, theory",IRT framework / barrier typology
+P11,4,-1,Outlier,Demographic / age barriers
+P11,5,2,"survey, data, questionnaire, conducted, frp, collected",Adoption resistance
+P11,6,-1,Outlier,Financial inclusion & equity
+P11,7,4,"trust, perceived, privacy, initial trust, initial, security","Trust, privacy, security"
+P11,8,29,"irt, different, especially context, clusters, actual use, impact",IRT framework / barrier typology
+P11,9,24,"digital, digital payment, key, payment solutions, solutions, government",Financial inclusion & equity
+P12,1,-1,Outlier,Pandemic context
+P12,2,-1,Outlier,Adoption resistance
+P12,3,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P12,4,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P12,5,20,"irt, theory irt, resistance, resistance theory, innovation resistance, theory",IRT framework / barrier typology
+P12,6,29,"irt, different, especially context, clusters, actual use, impact",IRT framework / barrier typology
+P12,7,6,"mps, mpss, mps adoption, retail, use, present study",Adoption resistance
+P12,8,16,"ism, micmac, expert, analysis, promethee, power",MCDM & expert-based methods
+P12,9,16,"ism, micmac, expert, analysis, promethee, power",MCDM & expert-based methods
+P12,10,16,"ism, micmac, expert, analysis, promethee, power",MCDM & expert-based methods
+P12,11,10,"image, barrier, barriers, value, value barriers, image barrier",IRT framework / barrier typology
+P12,12,-1,Outlier,IRT framework / barrier typology
+P12,13,16,"ism, micmac, expert, analysis, promethee, power",MCDM & expert-based methods
+P12,14,16,"ism, micmac, expert, analysis, promethee, power",MCDM & expert-based methods
+P12,15,-1,Outlier,Pandemic context
+P12,16,6,"mps, mpss, mps adoption, retail, use, present study",Adoption resistance
+P12,17,16,"ism, micmac, expert, analysis, promethee, power",MCDM & expert-based methods
+P12,18,20,"irt, theory irt, resistance, resistance theory, innovation resistance, theory",IRT framework / barrier typology
+P12,19,17,"qris, cashless, licensee, smes, cash, addresses",Financial inclusion & equity
+P13,1,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P13,2,19,"usage, continued, continuance, technology usage, period, extended",Adoption resistance
+P13,3,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P13,4,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P13,5,20,"irt, theory irt, resistance, resistance theory, innovation resistance, theory",IRT framework / barrier typology
+P13,6,2,"survey, data, questionnaire, conducted, frp, collected",Adoption resistance
+P13,7,29,"irt, different, especially context, clusters, actual use, impact",IRT framework / barrier typology
+P13,8,15,"valence, consumer, perceived, attitudes, consumers, inertia",Adoption resistance
+P13,9,29,"irt, different, especially context, clusters, actual use, impact",IRT framework / barrier typology
+P13,10,29,"irt, different, especially context, clusters, actual use, impact",IRT framework / barrier typology
+P14,1,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P14,2,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P14,3,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P14,4,30,"factor, sem used, modeling sem, analysis, used, sem",Adoption resistance
+P14,5,13,"structural, equation, structural equation, pls, equation modeling, modeling",Adoption resistance
+P14,6,2,"survey, data, questionnaire, conducted, frp, collected",Adoption resistance
+P14,7,23,"innovation, innovation resistance, resistance, theory, resistance theory, theory irt",IRT framework / barrier typology
+P14,8,25,"theory, unified theory, unified, constructs, resistance theory, acceptance use",Adoption resistance
+P14,9,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P14,10,17,"qris, cashless, licensee, smes, cash, addresses",Financial inclusion & equity
+P15,1,23,"innovation, innovation resistance, resistance, theory, resistance theory, theory irt",IRT framework / barrier typology
+P15,2,2,"survey, data, questionnaire, conducted, frp, collected",Adoption resistance
+P15,3,13,"structural, equation, structural equation, pls, equation modeling, modeling",Adoption resistance
+P15,4,5,"payment, intention, resist, intention adopt, impact, users intention",Adoption resistance
+P15,5,5,"payment, intention, resist, intention adopt, impact, users intention",Adoption resistance
+P15,6,5,"payment, intention, resist, intention adopt, impact, users intention",Adoption resistance
+P15,7,5,"payment, intention, resist, intention adopt, impact, users intention",Adoption resistance
+P16,1,5,"payment, intention, resist, intention adopt, impact, users intention",Adoption resistance
+P16,2,5,"payment, intention, resist, intention adopt, impact, users intention",Adoption resistance
+P16,3,13,"structural, equation, structural equation, pls, equation modeling, modeling",Adoption resistance
+P16,4,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P16,5,14,"technology, technology anxiety, technology acceptance, anxiety, acceptance, theoretical",Technology anxiety & acceptance
+P16,6,2,"survey, data, questionnaire, conducted, frp, collected",Adoption resistance
+P16,7,2,"survey, data, questionnaire, conducted, frp, collected",Adoption resistance
+P16,8,5,"payment, intention, resist, intention adopt, impact, users intention",Adoption resistance
+P16,9,5,"payment, intention, resist, intention adopt, impact, users intention",Adoption resistance
+P17,1,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P17,2,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P17,3,25,"theory, unified theory, unified, constructs, resistance theory, acceptance use",Adoption resistance
+P17,4,-1,Outlier,Demographic / age barriers
+P17,5,2,"survey, data, questionnaire, conducted, frp, collected",Adoption resistance
+P17,6,13,"structural, equation, structural equation, pls, equation modeling, modeling",Adoption resistance
+P17,7,11,"perceived, nwom, perceived uncertainty, pwom, findings, 2020",Adoption resistance
+P17,8,25,"theory, unified theory, unified, constructs, resistance theory, acceptance use",Adoption resistance
+P17,9,25,"theory, unified theory, unified, constructs, resistance theory, acceptance use",Adoption resistance
+P17,10,-1,Outlier,Demographic / age barriers
+P18,1,-1,Outlier,Demographic / age barriers
+P18,2,-1,Outlier,IRT framework / barrier typology
+P18,3,-1,Outlier,Demographic / age barriers
+P18,4,-1,Outlier,Demographic / age barriers
+P18,5,13,"structural, equation, structural equation, pls, equation modeling, modeling",Adoption resistance
+P18,6,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P18,7,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P18,8,10,"image, barrier, barriers, value, value barriers, image barrier",IRT framework / barrier typology
+P18,9,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P18,10,-1,Outlier,Demographic / age barriers
+P18,11,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P18,12,-1,Outlier,Demographic / age barriers
+P18,13,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P19,1,26,"little, policymakers, digital, adoption digital, digital payment, digital payments",Financial inclusion & equity
+P19,2,24,"digital, digital payment, key, payment solutions, solutions, government",Financial inclusion & equity
+P19,3,10,"image, barrier, barriers, value, value barriers, image barrier",IRT framework / barrier typology
+P19,4,26,"little, policymakers, digital, adoption digital, digital payment, digital payments",Financial inclusion & equity
+P19,5,26,"little, policymakers, digital, adoption digital, digital payment, digital payments",Financial inclusion & equity
+P19,6,-1,Outlier,Adoption resistance
+P19,7,26,"little, policymakers, digital, adoption digital, digital payment, digital payments",Financial inclusion & equity
+P19,8,24,"digital, digital payment, key, payment solutions, solutions, government",Financial inclusion & equity
+P19,9,-1,Outlier,Adoption resistance
+P20,1,18,"low, women, technology, technology adoption, income, fostering",Demographic / age barriers
+P20,2,3,"financial, fintech, services, inclusion, digital, financial services",Financial inclusion & equity
+P20,3,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P20,4,9,"recognition, face recognition, face, facial, facial recognition, recognition payment",Technology anxiety & acceptance
+P20,5,9,"recognition, face recognition, face, facial, facial recognition, recognition payment",Technology anxiety & acceptance
+P20,6,9,"recognition, face recognition, face, facial, facial recognition, recognition payment",Technology anxiety & acceptance
+P20,7,9,"recognition, face recognition, face, facial, facial recognition, recognition payment",Technology anxiety & acceptance
+P20,8,-1,Outlier,Technology anxiety & acceptance
+P20,9,9,"recognition, face recognition, face, facial, facial recognition, recognition payment",Technology anxiety & acceptance
+P20,10,-1,Outlier,Technology anxiety & acceptance
+P20,11,9,"recognition, face recognition, face, facial, facial recognition, recognition payment",Technology anxiety & acceptance
+P20,12,9,"recognition, face recognition, face, facial, facial recognition, recognition payment",Technology anxiety & acceptance
+P20,13,9,"recognition, face recognition, face, facial, facial recognition, recognition payment",Technology anxiety & acceptance
+P20,14,9,"recognition, face recognition, face, facial, facial recognition, recognition payment",Technology anxiety & acceptance
+P20,15,15,"valence, consumer, perceived, attitudes, consumers, inertia",Adoption resistance
+P20,16,23,"innovation, innovation resistance, resistance, theory, resistance theory, theory irt",IRT framework / barrier typology
+P20,17,15,"valence, consumer, perceived, attitudes, consumers, inertia",Adoption resistance
+P20,18,2,"survey, data, questionnaire, conducted, frp, collected",Adoption resistance
+P21,1,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P22,1,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P22,2,1,"wallet, wallets, mobile, inhibitors, adoption mobile, adoption",IRT framework / barrier typology
+P22,3,-1,Outlier,"Trust, privacy, security"
+P22,4,5,"payment, intention, resist, intention adopt, impact, users intention",Adoption resistance
+P22,5,5,"payment, intention, resist, intention adopt, impact, users intention",Adoption resistance
+P22,6,13,"structural, equation, structural equation, pls, equation modeling, modeling",Adoption resistance
+P22,7,4,"trust, perceived, privacy, initial trust, initial, security","Trust, privacy, security"
+P22,8,-1,Outlier,"Trust, privacy, security"
+P22,9,4,"trust, perceived, privacy, initial trust, initial, security","Trust, privacy, security"
+P22,10,5,"payment, intention, resist, intention adopt, impact, users intention",Adoption resistance
+P22,11,5,"payment, intention, resist, intention adopt, impact, users intention",Adoption resistance
+P23,1,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P23,2,25,"theory, unified theory, unified, constructs, resistance theory, acceptance use",Adoption resistance
+P25,1,12,"inhibitors, digital payment, purpose, digital, payment methods, adopt digital",IRT framework / barrier typology
+P25,2,2,"survey, data, questionnaire, conducted, frp, collected",Adoption resistance
+P25,3,-1,Outlier,Adoption resistance
+P25,4,7,"dpms, adopters, fully adopt, barrier, fully, adopt",Adoption resistance
+P25,5,7,"dpms, adopters, fully adopt, barrier, fully, adopt",Adoption resistance
+P25,6,7,"dpms, adopters, fully adopt, barrier, fully, adopt",Adoption resistance
+P25,7,7,"dpms, adopters, fully adopt, barrier, fully, adopt",Adoption resistance
+P25,8,7,"dpms, adopters, fully adopt, barrier, fully, adopt",Adoption resistance
+P25,9,7,"dpms, adopters, fully adopt, barrier, fully, adopt",Adoption resistance
+P26,1,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P26,2,19,"usage, continued, continuance, technology usage, period, extended",Adoption resistance
+P26,3,5,"payment, intention, resist, intention adopt, impact, users intention",Adoption resistance
+P26,4,5,"payment, intention, resist, intention adopt, impact, users intention",Adoption resistance
+P26,5,2,"survey, data, questionnaire, conducted, frp, collected",Adoption resistance
+P26,6,19,"usage, continued, continuance, technology usage, period, extended",Adoption resistance
+P26,7,19,"usage, continued, continuance, technology usage, period, extended",Adoption resistance
+P26,8,5,"payment, intention, resist, intention adopt, impact, users intention",Adoption resistance
+P26,9,17,"qris, cashless, licensee, smes, cash, addresses",Financial inclusion & equity
+P27,1,12,"inhibitors, digital payment, purpose, digital, payment methods, adopt digital",IRT framework / barrier typology
+P27,2,14,"technology, technology anxiety, technology acceptance, anxiety, acceptance, theoretical",Technology anxiety & acceptance
+P27,3,2,"survey, data, questionnaire, conducted, frp, collected",Adoption resistance
+P27,4,30,"factor, sem used, modeling sem, analysis, used, sem",Adoption resistance
+P27,5,30,"factor, sem used, modeling sem, analysis, used, sem",Adoption resistance
+P27,6,14,"technology, technology anxiety, technology acceptance, anxiety, acceptance, theoretical",Technology anxiety & acceptance
+P27,7,-1,Outlier,Adoption resistance
+P27,8,10,"image, barrier, barriers, value, value barriers, image barrier",IRT framework / barrier typology
+P27,9,10,"image, barrier, barriers, value, value barriers, image barrier",IRT framework / barrier typology
+P27,10,10,"image, barrier, barriers, value, value barriers, image barrier",IRT framework / barrier typology
+P27,11,11,"perceived, nwom, perceived uncertainty, pwom, findings, 2020",Adoption resistance
+P27,12,3,"financial, fintech, services, inclusion, digital, financial services",Financial inclusion & equity
+P27,13,3,"financial, fintech, services, inclusion, digital, financial services",Financial inclusion & equity
+P29,1,3,"financial, fintech, services, inclusion, digital, financial services",Financial inclusion & equity
+P29,2,3,"financial, fintech, services, inclusion, digital, financial services",Financial inclusion & equity
+P29,3,3,"financial, fintech, services, inclusion, digital, financial services",Financial inclusion & equity
+P29,4,3,"financial, fintech, services, inclusion, digital, financial services",Financial inclusion & equity
+P29,5,3,"financial, fintech, services, inclusion, digital, financial services",Financial inclusion & equity
+P29,6,3,"financial, fintech, services, inclusion, digital, financial services",Financial inclusion & equity
+P29,7,3,"financial, fintech, services, inclusion, digital, financial services",Financial inclusion & equity
+P29,8,3,"financial, fintech, services, inclusion, digital, financial services",Financial inclusion & equity
+P29,9,-1,Outlier,Financial inclusion & equity
+P29,10,3,"financial, fintech, services, inclusion, digital, financial services",Financial inclusion & equity
+P29,11,3,"financial, fintech, services, inclusion, digital, financial services",Financial inclusion & equity
+P30,1,24,"digital, digital payment, key, payment solutions, solutions, government",Financial inclusion & equity
+P30,2,-1,Outlier,"Trust, privacy, security"
+P30,3,2,"survey, data, questionnaire, conducted, frp, collected",Adoption resistance
+P30,4,4,"trust, perceived, privacy, initial trust, initial, security","Trust, privacy, security"
+P30,5,-1,Outlier,"Trust, privacy, security"
+P30,6,4,"trust, perceived, privacy, initial trust, initial, security","Trust, privacy, security"
+P30,7,4,"trust, perceived, privacy, initial trust, initial, security","Trust, privacy, security"
+P30,8,3,"financial, fintech, services, inclusion, digital, financial services",Financial inclusion & equity
+P31,1,-1,Outlier,Financial inclusion & equity
+P31,2,28,"covid, digital payments, digital, covid 19, 19, payments",Pandemic context
+P31,3,18,"low, women, technology, technology adoption, income, fostering",Demographic / age barriers
+P31,4,24,"digital, digital payment, key, payment solutions, solutions, government",Financial inclusion & equity
+P31,5,-1,Outlier,Adoption resistance
+P31,6,14,"technology, technology anxiety, technology acceptance, anxiety, acceptance, theoretical",Technology anxiety & acceptance
+P31,7,2,"survey, data, questionnaire, conducted, frp, collected",Adoption resistance
+P31,8,13,"structural, equation, structural equation, pls, equation modeling, modeling",Adoption resistance
+P31,9,-1,Outlier,"Trust, privacy, security"
+P31,10,-1,Outlier,Adoption resistance
+P31,11,26,"little, policymakers, digital, adoption digital, digital payment, digital payments",Financial inclusion & equity
+P32,1,18,"low, women, technology, technology adoption, income, fostering",Demographic / age barriers
+P32,2,18,"low, women, technology, technology adoption, income, fostering",Demographic / age barriers
+P32,3,18,"low, women, technology, technology adoption, income, fostering",Demographic / age barriers
+P32,4,18,"low, women, technology, technology adoption, income, fostering",Demographic / age barriers
+P32,5,14,"technology, technology anxiety, technology acceptance, anxiety, acceptance, theoretical",Technology anxiety & acceptance
+P32,6,18,"low, women, technology, technology adoption, income, fostering",Demographic / age barriers
+P32,7,-1,Outlier,Demographic / age barriers
+P32,8,18,"low, women, technology, technology adoption, income, fostering",Demographic / age barriers
+P32,9,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P32,10,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P32,11,18,"low, women, technology, technology adoption, income, fostering",Demographic / age barriers
+P32,12,18,"low, women, technology, technology adoption, income, fostering",Demographic / age barriers
+P33,1,1,"wallet, wallets, mobile, inhibitors, adoption mobile, adoption",IRT framework / barrier typology
+P33,2,1,"wallet, wallets, mobile, inhibitors, adoption mobile, adoption",IRT framework / barrier typology
+P33,3,1,"wallet, wallets, mobile, inhibitors, adoption mobile, adoption",IRT framework / barrier typology
+P33,4,1,"wallet, wallets, mobile, inhibitors, adoption mobile, adoption",IRT framework / barrier typology
+P33,5,1,"wallet, wallets, mobile, inhibitors, adoption mobile, adoption",IRT framework / barrier typology
+P33,6,1,"wallet, wallets, mobile, inhibitors, adoption mobile, adoption",IRT framework / barrier typology
+P33,7,1,"wallet, wallets, mobile, inhibitors, adoption mobile, adoption",IRT framework / barrier typology
+P33,8,1,"wallet, wallets, mobile, inhibitors, adoption mobile, adoption",IRT framework / barrier typology
+P34,1,22,"contactless payment, contactless, paradox, privacy paradox, personalization, personalization privacy","Trust, privacy, security"
+P34,2,22,"contactless payment, contactless, paradox, privacy paradox, personalization, personalization privacy","Trust, privacy, security"
+P34,3,22,"contactless payment, contactless, paradox, privacy paradox, personalization, personalization privacy","Trust, privacy, security"
+P34,4,22,"contactless payment, contactless, paradox, privacy paradox, personalization, personalization privacy","Trust, privacy, security"
+P34,5,4,"trust, perceived, privacy, initial trust, initial, security","Trust, privacy, security"
+P34,6,4,"trust, perceived, privacy, initial trust, initial, security","Trust, privacy, security"
+P34,7,4,"trust, perceived, privacy, initial trust, initial, security","Trust, privacy, security"
+P34,8,11,"perceived, nwom, perceived uncertainty, pwom, findings, 2020",Adoption resistance
+P34,9,22,"contactless payment, contactless, paradox, privacy paradox, personalization, personalization privacy","Trust, privacy, security"
+P34,10,22,"contactless payment, contactless, paradox, privacy paradox, personalization, personalization privacy","Trust, privacy, security"
+P34,11,4,"trust, perceived, privacy, initial trust, initial, security","Trust, privacy, security"
+P34,12,12,"inhibitors, digital payment, purpose, digital, payment methods, adopt digital",IRT framework / barrier typology
+P34,13,22,"contactless payment, contactless, paradox, privacy paradox, personalization, personalization privacy","Trust, privacy, security"
+P34,14,22,"contactless payment, contactless, paradox, privacy paradox, personalization, personalization privacy","Trust, privacy, security"
+P35,1,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P35,2,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P35,3,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P35,4,2,"survey, data, questionnaire, conducted, frp, collected",Adoption resistance
+P35,5,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P35,6,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P35,7,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P35,8,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P35,9,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P35,10,17,"qris, cashless, licensee, smes, cash, addresses",Financial inclusion & equity
+P36,1,26,"little, policymakers, digital, adoption digital, digital payment, digital payments",Financial inclusion & equity
+P36,2,11,"perceived, nwom, perceived uncertainty, pwom, findings, 2020",Adoption resistance
+P36,3,11,"perceived, nwom, perceived uncertainty, pwom, findings, 2020",Adoption resistance
+P36,4,10,"image, barrier, barriers, value, value barriers, image barrier",IRT framework / barrier typology
+P36,5,11,"perceived, nwom, perceived uncertainty, pwom, findings, 2020",Adoption resistance
+P36,6,4,"trust, perceived, privacy, initial trust, initial, security","Trust, privacy, security"
+P37,1,-1,Outlier,Demographic / age barriers
+P37,2,14,"technology, technology anxiety, technology acceptance, anxiety, acceptance, theoretical",Technology anxiety & acceptance
+P37,3,-1,Outlier,"Trust, privacy, security"
+P37,4,13,"structural, equation, structural equation, pls, equation modeling, modeling",Adoption resistance
+P37,5,4,"trust, perceived, privacy, initial trust, initial, security","Trust, privacy, security"
+P37,6,3,"financial, fintech, services, inclusion, digital, financial services",Financial inclusion & equity
+P37,7,4,"trust, perceived, privacy, initial trust, initial, security","Trust, privacy, security"
+P37,8,3,"financial, fintech, services, inclusion, digital, financial services",Financial inclusion & equity
+P37,9,3,"financial, fintech, services, inclusion, digital, financial services",Financial inclusion & equity
+P38,1,3,"financial, fintech, services, inclusion, digital, financial services",Financial inclusion & equity
+P38,2,12,"inhibitors, digital payment, purpose, digital, payment methods, adopt digital",IRT framework / barrier typology
+P38,3,8,"social media, qris, media, indonesian, topic, positive",Sentiment & NLP methods
+P38,4,-1,Outlier,Sentiment & NLP methods
+P38,5,16,"ism, micmac, expert, analysis, promethee, power",MCDM & expert-based methods
+P38,6,7,"dpms, adopters, fully adopt, barrier, fully, adopt",Adoption resistance
+P38,7,7,"dpms, adopters, fully adopt, barrier, fully, adopt",Adoption resistance
+P38,8,3,"financial, fintech, services, inclusion, digital, financial services",Financial inclusion & equity
+P38,9,7,"dpms, adopters, fully adopt, barrier, fully, adopt",Adoption resistance
+P39,1,14,"technology, technology anxiety, technology acceptance, anxiety, acceptance, theoretical",Technology anxiety & acceptance
+P39,2,2,"survey, data, questionnaire, conducted, frp, collected",Adoption resistance
+P39,3,14,"technology, technology anxiety, technology acceptance, anxiety, acceptance, theoretical",Technology anxiety & acceptance
+P39,4,14,"technology, technology anxiety, technology acceptance, anxiety, acceptance, theoretical",Technology anxiety & acceptance
+P39,5,14,"technology, technology anxiety, technology acceptance, anxiety, acceptance, theoretical",Technology anxiety & acceptance
+P39,6,24,"digital, digital payment, key, payment solutions, solutions, government",Financial inclusion & equity
+P39,7,2,"survey, data, questionnaire, conducted, frp, collected",Adoption resistance
+P40,1,9,"recognition, face recognition, face, facial, facial recognition, recognition payment",Technology anxiety & acceptance
+P40,2,-1,Outlier,Technology anxiety & acceptance
+P40,3,15,"valence, consumer, perceived, attitudes, consumers, inertia",Adoption resistance
+P40,4,23,"innovation, innovation resistance, resistance, theory, resistance theory, theory irt",IRT framework / barrier typology
+P40,5,2,"survey, data, questionnaire, conducted, frp, collected",Adoption resistance
+P40,6,-1,Outlier,Technology anxiety & acceptance
+P40,7,2,"survey, data, questionnaire, conducted, frp, collected",Adoption resistance
+P40,8,15,"valence, consumer, perceived, attitudes, consumers, inertia",Adoption resistance
+P40,9,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P40,10,2,"survey, data, questionnaire, conducted, frp, collected",Adoption resistance
+P40,11,12,"inhibitors, digital payment, purpose, digital, payment methods, adopt digital",IRT framework / barrier typology
+P40,12,15,"valence, consumer, perceived, attitudes, consumers, inertia",Adoption resistance
+P42,1,27,"india, digital banking, banking, small, hesitation, smartphones",Demographic / age barriers
+P42,2,28,"covid, digital payments, digital, covid 19, 19, payments",Pandemic context
+P42,3,27,"india, digital banking, banking, small, hesitation, smartphones",Demographic / age barriers
+P42,4,27,"india, digital banking, banking, small, hesitation, smartphones",Demographic / age barriers
+P42,5,27,"india, digital banking, banking, small, hesitation, smartphones",Demographic / age barriers
+P42,6,27,"india, digital banking, banking, small, hesitation, smartphones",Demographic / age barriers
+P42,7,27,"india, digital banking, banking, small, hesitation, smartphones",Demographic / age barriers
+P43,1,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P43,2,28,"covid, digital payments, digital, covid 19, 19, payments",Pandemic context
+P43,3,19,"usage, continued, continuance, technology usage, period, extended",Adoption resistance
+P43,4,6,"mps, mpss, mps adoption, retail, use, present study",Adoption resistance
+P43,5,19,"usage, continued, continuance, technology usage, period, extended",Adoption resistance
+P43,6,19,"usage, continued, continuance, technology usage, period, extended",Adoption resistance
+P43,7,6,"mps, mpss, mps adoption, retail, use, present study",Adoption resistance
+P43,8,19,"usage, continued, continuance, technology usage, period, extended",Adoption resistance
+P43,9,6,"mps, mpss, mps adoption, retail, use, present study",Adoption resistance
+P43,10,6,"mps, mpss, mps adoption, retail, use, present study",Adoption resistance
+P43,11,15,"valence, consumer, perceived, attitudes, consumers, inertia",Adoption resistance
+P43,12,6,"mps, mpss, mps adoption, retail, use, present study",Adoption resistance
+P43,13,15,"valence, consumer, perceived, attitudes, consumers, inertia",Adoption resistance
+P44,1,12,"inhibitors, digital payment, purpose, digital, payment methods, adopt digital",IRT framework / barrier typology
+P44,2,-1,Outlier,Adoption resistance
+P44,3,13,"structural, equation, structural equation, pls, equation modeling, modeling",Adoption resistance
+P44,4,7,"dpms, adopters, fully adopt, barrier, fully, adopt",Adoption resistance
+P44,5,7,"dpms, adopters, fully adopt, barrier, fully, adopt",Adoption resistance
+P44,6,7,"dpms, adopters, fully adopt, barrier, fully, adopt",Adoption resistance
+P44,7,7,"dpms, adopters, fully adopt, barrier, fully, adopt",Adoption resistance
+P44,8,7,"dpms, adopters, fully adopt, barrier, fully, adopt",Adoption resistance
+P46,1,1,"wallet, wallets, mobile, inhibitors, adoption mobile, adoption",IRT framework / barrier typology
+P46,2,1,"wallet, wallets, mobile, inhibitors, adoption mobile, adoption",IRT framework / barrier typology
+P46,3,1,"wallet, wallets, mobile, inhibitors, adoption mobile, adoption",IRT framework / barrier typology
+P46,4,16,"ism, micmac, expert, analysis, promethee, power",MCDM & expert-based methods
+P46,5,3,"financial, fintech, services, inclusion, digital, financial services",Financial inclusion & equity
+P46,6,16,"ism, micmac, expert, analysis, promethee, power",MCDM & expert-based methods
+P46,7,1,"wallet, wallets, mobile, inhibitors, adoption mobile, adoption",IRT framework / barrier typology
+P46,8,10,"image, barrier, barriers, value, value barriers, image barrier",IRT framework / barrier typology
+P46,9,1,"wallet, wallets, mobile, inhibitors, adoption mobile, adoption",IRT framework / barrier typology
+P46,10,16,"ism, micmac, expert, analysis, promethee, power",MCDM & expert-based methods
+P46,11,1,"wallet, wallets, mobile, inhibitors, adoption mobile, adoption",IRT framework / barrier typology
+P47,1,8,"social media, qris, media, indonesian, topic, positive",Sentiment & NLP methods
+P47,2,8,"social media, qris, media, indonesian, topic, positive",Sentiment & NLP methods
+P47,3,8,"social media, qris, media, indonesian, topic, positive",Sentiment & NLP methods
+P47,4,8,"social media, qris, media, indonesian, topic, positive",Sentiment & NLP methods
+P47,5,8,"social media, qris, media, indonesian, topic, positive",Sentiment & NLP methods
+P47,6,8,"social media, qris, media, indonesian, topic, positive",Sentiment & NLP methods
+P47,7,8,"social media, qris, media, indonesian, topic, positive",Sentiment & NLP methods
+P47,8,8,"social media, qris, media, indonesian, topic, positive",Sentiment & NLP methods
+P48,1,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P48,2,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P48,3,23,"innovation, innovation resistance, resistance, theory, resistance theory, theory irt",IRT framework / barrier typology
+P48,4,4,"trust, perceived, privacy, initial trust, initial, security","Trust, privacy, security"
+P48,5,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P49,1,21,"cash, number, able, access, analysis reveals, findings suggest",Financial inclusion & equity
+P49,2,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P49,3,21,"cash, number, able, access, analysis reveals, findings suggest",Financial inclusion & equity
+P49,4,21,"cash, number, able, access, analysis reveals, findings suggest",Financial inclusion & equity
+P49,5,21,"cash, number, able, access, analysis reveals, findings suggest",Financial inclusion & equity
+P49,6,21,"cash, number, able, access, analysis reveals, findings suggest",Financial inclusion & equity
+P49,7,21,"cash, number, able, access, analysis reveals, findings suggest",Financial inclusion & equity
+P49,8,21,"cash, number, able, access, analysis reveals, findings suggest",Financial inclusion & equity
+P49,9,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P49,10,21,"cash, number, able, access, analysis reveals, findings suggest",Financial inclusion & equity
+P50,1,12,"inhibitors, digital payment, purpose, digital, payment methods, adopt digital",IRT framework / barrier typology
+P50,2,12,"inhibitors, digital payment, purpose, digital, payment methods, adopt digital",IRT framework / barrier typology
+P50,3,16,"ism, micmac, expert, analysis, promethee, power",MCDM & expert-based methods
+P50,4,12,"inhibitors, digital payment, purpose, digital, payment methods, adopt digital",IRT framework / barrier typology
+P50,5,12,"inhibitors, digital payment, purpose, digital, payment methods, adopt digital",IRT framework / barrier typology
+P50,6,12,"inhibitors, digital payment, purpose, digital, payment methods, adopt digital",IRT framework / barrier typology
+P51,1,17,"qris, cashless, licensee, smes, cash, addresses",Financial inclusion & equity
+P51,2,17,"qris, cashless, licensee, smes, cash, addresses",Financial inclusion & equity
+P51,3,20,"irt, theory irt, resistance, resistance theory, innovation resistance, theory",IRT framework / barrier typology
+P51,4,2,"survey, data, questionnaire, conducted, frp, collected",Adoption resistance
+P51,5,10,"image, barrier, barriers, value, value barriers, image barrier",IRT framework / barrier typology
+P51,6,17,"qris, cashless, licensee, smes, cash, addresses",Financial inclusion & equity
+P51,7,17,"qris, cashless, licensee, smes, cash, addresses",Financial inclusion & equity
+P52,1,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P52,2,0,"mobile, mobile payment, payment, mobile payments, payments, use mobile",Adoption resistance
+P53,1,9,"recognition, face recognition, face, facial, facial recognition, recognition payment",Technology anxiety & acceptance
+P53,2,9,"recognition, face recognition, face, facial, facial recognition, recognition payment",Technology anxiety & acceptance
+P53,3,4,"trust, perceived, privacy, initial trust, initial, security","Trust, privacy, security"
+P53,4,9,"recognition, face recognition, face, facial, facial recognition, recognition payment",Technology anxiety & acceptance
+P53,5,9,"recognition, face recognition, face, facial, facial recognition, recognition payment",Technology anxiety & acceptance
+P53,6,9,"recognition, face recognition, face, facial, facial recognition, recognition payment",Technology anxiety & acceptance
+P54,1,1,"wallet, wallets, mobile, inhibitors, adoption mobile, adoption",IRT framework / barrier typology
+P54,2,2,"survey, data, questionnaire, conducted, frp, collected",Adoption resistance
+P54,3,30,"factor, sem used, modeling sem, analysis, used, sem",Adoption resistance
+P54,4,1,"wallet, wallets, mobile, inhibitors, adoption mobile, adoption",IRT framework / barrier typology
+P54,5,1,"wallet, wallets, mobile, inhibitors, adoption mobile, adoption",IRT framework / barrier typology
+P54,6,1,"wallet, wallets, mobile, inhibitors, adoption mobile, adoption",IRT framework / barrier typology
+P55,1,1,"wallet, wallets, mobile, inhibitors, adoption mobile, adoption",IRT framework / barrier typology
+P55,2,12,"inhibitors, digital payment, purpose, digital, payment methods, adopt digital",IRT framework / barrier typology
+P55,3,30,"factor, sem used, modeling sem, analysis, used, sem",Adoption resistance
+P55,4,2,"survey, data, questionnaire, conducted, frp, collected",Adoption resistance
+P55,5,11,"perceived, nwom, perceived uncertainty, pwom, findings, 2020",Adoption resistance
+P55,6,3,"financial, fintech, services, inclusion, digital, financial services",Financial inclusion & equity
+P55,7,14,"technology, technology anxiety, technology acceptance, anxiety, acceptance, theoretical",Technology anxiety & acceptance
+P55,8,3,"financial, fintech, services, inclusion, digital, financial services",Financial inclusion & equity
+P56,1,3,"financial, fintech, services, inclusion, digital, financial services",Financial inclusion & equity
+P56,2,1,"wallet, wallets, mobile, inhibitors, adoption mobile, adoption",IRT framework / barrier typology
+P56,3,8,"social media, qris, media, indonesian, topic, positive",Sentiment & NLP methods
+P56,4,8,"social media, qris, media, indonesian, topic, positive",Sentiment & NLP methods
+P56,5,8,"social media, qris, media, indonesian, topic, positive",Sentiment & NLP methods
+P56,6,1,"wallet, wallets, mobile, inhibitors, adoption mobile, adoption",IRT framework / barrier typology
+P56,7,4,"trust, perceived, privacy, initial trust, initial, security","Trust, privacy, security"
+P56,8,8,"social media, qris, media, indonesian, topic, positive",Sentiment & NLP methods
+P56,9,3,"financial, fintech, services, inclusion, digital, financial services",Financial inclusion & equity
+P56,10,24,"digital, digital payment, key, payment solutions, solutions, government",Financial inclusion & equity
