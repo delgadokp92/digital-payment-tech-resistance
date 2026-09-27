@@ -104,13 +104,21 @@ def initials(given):
     return ''.join(p[0].upper() for p in parts if p)
 
 
+FAMILY_FIX = {'AI-Tabbaa': 'Al-Tabbaa'}   # Crossref typo (capital I for lower-case l)
+
+
+def fix_family(f):
+    f = FAMILY_FIX.get(f, f)
+    return f.title() if f.isupper() and len(f) > 3 else f   # 'MEHER' -> 'Meher'
+
+
 def from_crossref(m):
     """-> dict(families, intext_authors, year, ref_without_year, title) in Springer basic style."""
     authors = m.get('author') or []
     if any(a.get('family') for a in authors):          # drop organisation entries listed as authors
         authors = [a for a in authors if a.get('family')]
-    fams = [a.get('family') or a.get('name', '') for a in authors]
-    names = [f"{a.get('family') or a.get('name', '')} {initials(a.get('given'))}".strip() for a in authors]
+    fams = [fix_family(a.get('family') or a.get('name', '')) for a in authors]
+    names = [f"{f} {initials(a.get('given'))}".strip() for f, a in zip(fams, authors)]
     # year of the journal issue where known, otherwise first publication (online-first)
     year = (m.get('published-print') or m.get('issued') or m.get('published') or {}).get('date-parts', [[None]])[0][0]
     title = re.sub(r'<[^>]+>', '', (m.get('title') or [''])[0]).strip()
@@ -248,7 +256,12 @@ def main():
                   'During the preparation of this work the authors used Claude Code (Anthropic) to assist with '
                   'language editing and code development. The authors reviewed and edited all content and take '
                   'full responsibility for the content of the published article.')
-    (MS / 'manuscript_full.txt').write_text(compiled + '\n\n' + disclosure + '\n\n' + ref_text + '\n', encoding='utf-8')
+    # declarations: identifying passages are marked <<ID>>...<</ID>> and removed from the blind version
+    decl = re.split(r'\n---', (MS / 'declarations.txt').read_text(encoding='utf-8'))[0].strip()
+    full_decl = re.sub(r'<</?ID>>', '', decl)
+    blind_decl = re.sub(r'<<ID>>.*?<</ID>>', '[Removed for blind review]', decl, flags=re.S)
+    for name, d in [('manuscript_full.txt', full_decl), ('manuscript_blind.txt', blind_decl)]:
+        (MS / name).write_text(compiled + '\n\n' + d + '\n\n' + disclosure + '\n\n' + ref_text + '\n', encoding='utf-8')
     (MS / 'reference_list.txt').write_text(ref_text + '\n', encoding='utf-8')
     pd.DataFrame(checks).to_csv(OUT / 'reference_check.csv', index=False, encoding='utf-8-sig')
     pd.DataFrame([{'tag': t, 'citation': f'{r["intext"]} ({r["ylabel"]})'} for t, r in refs.items()]) \

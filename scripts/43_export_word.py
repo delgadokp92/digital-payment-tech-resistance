@@ -7,7 +7,7 @@ paragraph that first cites them; Tables 1, 2, 5 and 6 are already in the text as
 Table 3 goes in an appendix after the references.
 
 Inputs:  manuscript/manuscript_full.txt (41_compile_manuscript.py), results/search2/* (42_figures_tables.py)
-Outputs: manuscript/manuscript_FI_blind.md, manuscript/manuscript_FI_blind.docx
+Outputs: manuscript/manuscript_FI.docx (full) and manuscript/manuscript_FI_blind.docx (for blind review)
 """
 
 import sys, re, csv, subprocess
@@ -17,9 +17,10 @@ sys.stdout.reconfigure(encoding='utf-8')
 
 BASE = Path(Path(__file__).resolve().parent.parent)
 R2   = BASE / 'results' / 'search2'
-SRC  = BASE / 'manuscript' / 'manuscript_full.txt'
-MD   = BASE / 'manuscript' / 'manuscript_FI_blind.md'
-DOCX = BASE / 'manuscript' / 'manuscript_FI_blind.docx'
+# compiled text -> output stem (blind: identifying passages removed by 41_compile_manuscript.py)
+VARIANTS = {'manuscript_full.txt': 'manuscript_FI', 'manuscript_blind.txt': 'manuscript_FI_blind'}
+DECL_SUBHEADS = ('Availability of data and materials', 'Competing interests', 'Funding',
+                 "Authors' contributions", 'Acknowledgements')
 REF_DOCX = BASE / 'manuscript' / 'reference_style.docx'
 
 # (phrase in the paragraph after which the item goes, markdown to insert)
@@ -49,8 +50,10 @@ def headings(text):
     out = []
     for line in text.split('\n'):
         s = line.strip()
-        if s in ('ABSTRACT', 'AI DISCLOSURE', 'REFERENCES'):
-            out.append(f'# {s.title() if s != "AI DISCLOSURE" else "AI Disclosure"}')
+        if s in ('ABSTRACT', 'AI DISCLOSURE', 'REFERENCES', 'LIST OF ABBREVIATIONS', 'DECLARATIONS'):
+            out.append('# ' + {'AI DISCLOSURE': 'AI Disclosure'}.get(s, s.capitalize()))
+        elif s in DECL_SUBHEADS:
+            out.append(f'## {s}')
         elif re.match(r'^\d+\.\d+\.\d+\.?\s+\S', s):
             out.append(f'### {s}')
         elif re.match(r'^\d+\.\d+\.?\s+[A-Z]', s) and len(s) < 110:
@@ -76,8 +79,9 @@ def insert_after_paragraph(text, phrase, block):
     return text[:end] + '\n\n' + block + text[end:]
 
 
-def main():
-    text = SRC.read_text(encoding='utf-8')
+def export(src, stem):
+    MD, DOCX = BASE / 'manuscript' / f'{stem}.md', BASE / 'manuscript' / f'{stem}.docx'
+    text = src.read_text(encoding='utf-8')
     body, refs = text.split('\nREFERENCES\n', 1)
     md = headings(body)
 
@@ -101,6 +105,11 @@ def main():
     if r.stderr.strip():
         print('pandoc:', r.stderr.strip())
     print(f'Written: {DOCX.relative_to(BASE)}')
+
+
+def main():
+    for src, stem in VARIANTS.items():
+        export(BASE / 'manuscript' / src, stem)
     print('Manual step in Word: Layout -> Line Numbers -> Continuous')
 
 
